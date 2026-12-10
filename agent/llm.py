@@ -11,14 +11,19 @@ import re
 
 import requests
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+# Tried in order. Google retires model names for new keys, so a 404 moves on to the next one
+# ("-latest" aliases track the current model).
+MODEL_CANDIDATES = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite",
+                    "gemini-flash-lite-latest", "gemini-2.5-flash"]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 
 class LLM:
     def __init__(self, api_key: str | None = None, model: str | None = None) -> None:
         self.api_key = api_key or os.getenv("GEMINI_API_KEY") or ""
-        self.model = model or os.getenv("GEMINI_MODEL") or DEFAULT_MODEL
+        pinned = model or os.getenv("GEMINI_MODEL")
+        self.candidates = [pinned] + MODEL_CANDIDATES if pinned else list(MODEL_CANDIDATES)
+        self.model = self.candidates[0]
         self.last_error: str | None = None
 
     @property
@@ -38,19 +43,29 @@ class LLM:
             body["systemInstruction"] = {"parts": [{"text": system}]}
         if json_mode:
             body["generationConfig"]["responseMimeType"] = "application/json"
-        try:
-            r = requests.post(URL.format(model=self.model), json=body, timeout=timeout,
-                              headers={"x-goog-api-key": self.api_key})
-            if r.status_code != 200:
-                self.last_error = f"HTTP {r.status_code}: {r.text[:200]}"
+        tried = 0
+        while True:
+            try:
+                r = requests.post(URL.format(model=self.model), json=body, timeout=timeout,
+                                  headers={"x-goog-api-key": self.api_key})
+            except Exception as e:  # network
+                self.last_error = str(e)[:200]
                 return None
-            data = r.json()
-            parts = data["candidates"][0]["content"]["parts"]
+            tried += 1
+            # 404 = model retired for this key, 429 = quota, 5xx = overloaded -> try the next model
+            if r.status_code in (404, 429, 500, 503) and tried < len(self.candidates):
+                self.model = self.candidates[(self.candidates.index(self.model) + 1) % len(self.candidates)]
+                continue
+            if r.status_code != 200:
+                self.last_error = f"HTTP {r.status_code} ({self.model}): {r.text[:160]}"
+                return None
+            try:
+                parts = r.json()["candidates"][0]["content"]["parts"]
+            except Exception as e:  # blocked / empty response / schema change
+                self.last_error = f"bad response: {str(e)[:120]}"
+                return None
             self.last_error = None
-            return "".join(p.get("text", "") for p in parts).strip()
-        except Exception as e:  # network, quota, schema change...
-            self.last_error = str(e)[:200]
-            return None
+            return "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
 
     def chat_json(self, messages, system="") -> dict | None:
         txt = self.chat(messages, system, json_mode=True)

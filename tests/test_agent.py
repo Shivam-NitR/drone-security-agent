@@ -254,3 +254,30 @@ def test_llm_failure_falls_back_to_rules(day):
     fake = FakeLLM([None])
     r = Analyst(day, fake).ask("What objects were in the video?")
     assert r["mode"] == "rules" and "pickup truck" in r["answer"]
+
+
+def test_llm_client_skips_retired_and_busy_models(monkeypatch):
+    """Real failure seen in testing: default model 404 (retired for new keys), next one 503 (overloaded)."""
+    from agent import llm as llm_mod
+
+    class Resp:
+        def __init__(self, code, payload=None):
+            self.status_code, self._p, self.text = code, payload, str(payload)
+
+        def json(self):
+            return self._p
+
+    calls = []
+
+    def fake_post(url, **kw):
+        calls.append(url.split("/models/")[1].split(":")[0])
+        if len(calls) == 1:
+            return Resp(404, {"error": "retired"})
+        if len(calls) == 2:
+            return Resp(503, {"error": "busy"})
+        return Resp(200, {"candidates": [{"content": {"parts": [{"text": "OK"}]}}]})
+
+    monkeypatch.setattr(llm_mod.requests, "post", fake_post)
+    c = llm_mod.LLM(api_key="test")
+    assert c.chat([{"role": "user", "text": "hi"}]) == "OK"
+    assert len(set(calls)) == 3 and c.model == calls[-1]

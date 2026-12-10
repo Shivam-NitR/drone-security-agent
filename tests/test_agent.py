@@ -281,3 +281,26 @@ def test_llm_client_skips_retired_and_busy_models(monkeypatch):
     c = llm_mod.LLM(api_key="test")
     assert c.chat([{"role": "user", "text": "hi"}]) == "OK"
     assert len(set(calls)) == 3 and c.model == calls[-1]
+
+
+def test_llm_client_retries_empty_reply_then_parses(monkeypatch):
+    """Seen on the deployed app: a reply with no text made the agent fall back silently."""
+    from agent import llm as llm_mod
+
+    class Resp:
+        status_code, text = 200, ""
+
+        def __init__(self, parts):
+            self._p = {"candidates": [{"content": {"parts": parts}, "finishReason": "STOP"}]}
+
+        def json(self):
+            return self._p
+
+    replies = [Resp([]), Resp([{"text": '{"answer": "ok"}'}])]
+    monkeypatch.setattr(llm_mod.requests, "post", lambda url, **kw: replies.pop(0))
+    assert llm_mod.LLM(api_key="test").chat_json([{"role": "user", "text": "q"}]) == {"answer": "ok"}
+
+
+def test_fallback_always_explains_itself(day):
+    r = Analyst(day, FakeLLM([None])).ask("What objects were in the video?")
+    assert r["mode"] == "rules" and "rule-based router" in r["note"]

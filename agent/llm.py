@@ -60,22 +60,43 @@ class LLM:
                 self.last_error = f"HTTP {r.status_code} ({self.model}): {r.text[:160]}"
                 return None
             try:
-                parts = r.json()["candidates"][0]["content"]["parts"]
-            except Exception as e:  # blocked / empty response / schema change
-                self.last_error = f"bad response: {str(e)[:120]}"
+                cand = r.json()["candidates"][0]
+                parts = cand.get("content", {}).get("parts", [])
+            except Exception as e:  # blocked / schema change
+                self.last_error = f"bad response from {self.model}: {str(e)[:120]}"
+                return None
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
+            if not text:
+                self.last_error = f"empty response from {self.model} (finishReason={cand.get('finishReason')})"
                 return None
             self.last_error = None
-            return "".join(p.get("text", "") for p in parts if not p.get("thought")).strip()
+            return text
 
     def chat_json(self, messages, system="") -> dict | None:
-        txt = self.chat(messages, system, json_mode=True)
-        if not txt:
-            return None
-        try:
-            return json.loads(txt)
-        except json.JSONDecodeError:
-            m = re.search(r"\{.*\}", txt, re.S)
-            try:
-                return json.loads(m.group(0)) if m else None
-            except json.JSONDecodeError:
+        """JSON reply as a dict. One retry with a nudge if the model returns empty or unparseable text."""
+        for attempt in range(2):
+            msgs = messages if attempt == 0 else messages + [
+                {"role": "user", "text": "Your last reply was not valid JSON. Reply with one JSON object only."}]
+            txt = self.chat(msgs, system, json_mode=True)
+            if txt is None:
+                if self.last_error and self.last_error.startswith("empty response"):
+                    continue
                 return None
+            obj = _parse_json(txt)
+            if isinstance(obj, list) and obj and isinstance(obj[0], dict):
+                obj = obj[0]
+            if isinstance(obj, dict):
+                return obj
+            self.last_error = f"unparseable JSON from {self.model}: {txt[:80]!r}"
+        return None
+
+
+def _parse_json(txt: str):
+    try:
+        return json.loads(txt)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", txt, re.S)
+        try:
+            return json.loads(m.group(0)) if m else None
+        except json.JSONDecodeError:
+            return None

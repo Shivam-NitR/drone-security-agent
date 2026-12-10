@@ -136,8 +136,9 @@ question is about risk, end with one practical recommendation."""
             if res:
                 return res
         res = self._ask_rules(question)
-        if self.llm.available and self.llm.last_error:
-            res["note"] = f"LLM unavailable ({self.llm.last_error[:80]}), answered with rule-based router."
+        if self.llm.available:   # never fall back silently: say why
+            why = (self.llm.last_error or "no usable answer within the tool budget")[:120]
+            res["note"] = f"LLM agent unavailable ({why}); answered with the rule-based router."
         return res
 
     def _ask_llm(self, question: str, history: list[dict]) -> dict | None:
@@ -152,7 +153,7 @@ question is about risk, end with one practical recommendation."""
             out = self.llm.chat_json(msgs, self.system_prompt())
             if out is None:
                 return None
-            if "answer" in out:
+            if out.get("answer"):
                 return {"answer": str(out["answer"]), "frames": out.get("frames", []), "trace": trace, "mode": "llm"}
             if "tool" in out and len(trace) < 4:
                 result = self.call_tool(out["tool"], out.get("args", {}))

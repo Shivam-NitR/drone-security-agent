@@ -135,15 +135,15 @@ st.markdown(f"""<div class="hero"><h1>🛰️ Drone Security Analyst Agent</h1>
 <div class="sub">{SITE_NAME} · {DAY} · {STATS['frames']} frames indexed ({STATS['first_ts']}–{STATS['last_ts']})</div>
 <div class="summary">{mode}{html.escape(summ['text'])}</div></div>""", unsafe_allow_html=True)
 
-k = st.columns(6)
 kpis = [(STATS["frames"], "frames processed"), (STATS["objects"], "objects tracked"),
         (STATS["vehicles"], "unique vehicles"), (STATS["people"], "unique people"),
         (STATS["alerts"], "alerts raised"), (STATS["critical"], "critical alerts")]
-for col, (v, l) in zip(k, kpis):
-    color = "#ff4d4f" if "critical" in l and v else "#e6edf3"
-    col.markdown(f'<div class="kpi"><div class="v" style="color:{color}">{v}</div><div class="l">{l}</div></div>',
-                 unsafe_allow_html=True)
-st.write("")
+tiles = "".join(
+    f'<div class="kpi"><div class="v" style="color:{"#ff4d4f" if "critical" in l and v else "#e6edf3"}">{v}</div>'
+    f'<div class="l">{l}</div></div>' for v, l in kpis)
+# CSS grid wraps tiles onto new rows on narrow screens instead of squeezing the digits
+st.markdown(f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;'
+            f'margin-bottom:14px">{tiles}</div>', unsafe_allow_html=True)
 
 tabs = st.tabs(["📋 Briefing", "🎞️ Live replay", "🚨 Alerts", "📜 Event log", "🗂️ Frame index",
                 "🧠 Agent memory", "💬 Ask the agent", "🧪 Test a scenario", "📐 How it works"])

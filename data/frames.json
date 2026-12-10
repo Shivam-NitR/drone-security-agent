@@ -1,0 +1,7184 @@
+[
+ {
+  "frame_id": 1,
+  "timestamp": "2026-12-10T00:00:00",
+  "description": "Main gate closed, area lit by floodlight, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -122.1,
+   "y_m": -84.2,
+   "lat": 18.559244,
+   "lon": 73.898843,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 4.3,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 2,
+  "timestamp": "2026-12-10T00:01:00",
+  "description": "Person in dark hoodie standing near the main gate, looking at the keypad",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -116.1,
+   "y_m": -84.9,
+   "lat": 18.559238,
+   "lon": 73.898899,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 4.0,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 3,
+  "timestamp": "2026-12-10T00:02:00",
+  "description": "Person in dark hoodie still standing at the main gate, pacing slowly",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -123.4,
+   "y_m": -85.0,
+   "lat": 18.559237,
+   "lon": 73.89883,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 3.5,
+   "heading_deg": 150
+  }
+ },
+ {
+  "frame_id": 4,
+  "timestamp": "2026-12-10T00:03:00",
+  "description": "Person in dark hoodie lingering at the main gate, checking the lock",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -124.9,
+   "y_m": -80.9,
+   "lat": 18.559273,
+   "lon": 73.898816,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.9,
+   "heading_deg": 75
+  }
+ },
+ {
+  "frame_id": 5,
+  "timestamp": "2026-12-10T00:04:00",
+  "description": "Person in dark hoodie waiting near the main gate, using a phone",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -114.6,
+   "y_m": -78.4,
+   "lat": 18.559295,
+   "lon": 73.898914,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 4.0,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 6,
+  "timestamp": "2026-12-10T00:05:00",
+  "description": "Person in dark hoodie loitering at the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -119.1,
+   "y_m": -81.2,
+   "lat": 18.55927,
+   "lon": 73.898872,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 5.4,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 7,
+  "timestamp": "2026-12-10T00:06:00",
+  "description": "Person in dark hoodie standing at the main gate, looking toward the warehouse",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -119.3,
+   "y_m": -84.4,
+   "lat": 18.559242,
+   "lon": 73.898869,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 3.5,
+   "heading_deg": 345
+  }
+ },
+ {
+  "frame_id": 8,
+  "timestamp": "2026-12-10T00:07:00",
+  "description": "Person in dark hoodie walking away from the main gate toward the north fence",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -124.6,
+   "y_m": -82.3,
+   "lat": 18.559261,
+   "lon": 73.898819,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 4.9,
+   "heading_deg": 115
+  }
+ },
+ {
+  "frame_id": 9,
+  "timestamp": "2026-12-10T00:08:00",
+  "description": "Person in dark hoodie walking along the north perimeter fence",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": -4.8,
+   "y_m": 115.9,
+   "lat": 18.561041,
+   "lon": 73.899955,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 2.7,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 10,
+  "timestamp": "2026-12-10T00:09:00",
+  "description": "Person in dark hoodie climbing the north perimeter fence",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": 0.6,
+   "y_m": 109.8,
+   "lat": 18.560986,
+   "lon": 73.900005,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 2.2,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 11,
+  "timestamp": "2026-12-10T00:10:00",
+  "description": "Person in dark hoodie climbing over the fence, carrying a backpack",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": -0.0,
+   "y_m": 115.4,
+   "lat": 18.561036,
+   "lon": 73.9,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 4.7,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 12,
+  "timestamp": "2026-12-10T00:11:00",
+  "description": "Person in dark hoodie running away from the fence, outside the property",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": 1.0,
+   "y_m": 114.4,
+   "lat": 18.561028,
+   "lon": 73.90001,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 3.0,
+   "heading_deg": 115
+  }
+ },
+ {
+  "frame_id": 13,
+  "timestamp": "2026-12-10T00:12:00",
+  "description": "Damaged section of the north perimeter fence, no people visible",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": 2.4,
+   "y_m": 111.9,
+   "lat": 18.561005,
+   "lon": 73.900023,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 4.0,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 14,
+  "timestamp": "2026-12-10T00:13:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -115.5,
+   "y_m": -77.2,
+   "lat": 18.559306,
+   "lon": 73.898906,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 3.0,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 15,
+  "timestamp": "2026-12-10T00:14:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "main_gate",
+   "x_m": -119.9,
+   "y_m": -84.0,
+   "lat": 18.559245,
+   "lon": 73.898864,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 3.2,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 16,
+  "timestamp": "2026-12-10T00:15:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": -5.5,
+   "y_m": 117.0,
+   "lat": 18.561051,
+   "lon": 73.899948,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 4.7,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 17,
+  "timestamp": "2026-12-10T00:16:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": 2.3,
+   "y_m": 116.1,
+   "lat": 18.561043,
+   "lon": 73.900022,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 4.0,
+   "heading_deg": 290
+  }
+ },
+ {
+  "frame_id": 18,
+  "timestamp": "2026-12-10T00:17:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_north",
+   "x_m": 4.1,
+   "y_m": 120.3,
+   "lat": 18.561081,
+   "lon": 73.900039,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 3.7,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 19,
+  "timestamp": "2026-12-10T00:18:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol A",
+   "zone": "perimeter_east",
+   "x_m": 147.8,
+   "y_m": 17.7,
+   "lat": 18.560159,
+   "lon": 73.9014,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 4.0,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 20,
+  "timestamp": "2026-12-10T02:00:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 147.6,
+   "y_m": 24.6,
+   "lat": 18.560221,
+   "lon": 73.901399,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 3.2,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 21,
+  "timestamp": "2026-12-10T02:01:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 141.0,
+   "y_m": 15.4,
+   "lat": 18.560138,
+   "lon": 73.901336,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 2.2,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 22,
+  "timestamp": "2026-12-10T02:02:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 147.9,
+   "y_m": 18.8,
+   "lat": 18.560169,
+   "lon": 73.901401,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 5.2,
+   "heading_deg": 315
+  }
+ },
+ {
+  "frame_id": 23,
+  "timestamp": "2026-12-10T02:03:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "fuel_storage",
+   "x_m": 111.0,
+   "y_m": -86.2,
+   "lat": 18.559226,
+   "lon": 73.901052,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 3.0,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 24,
+  "timestamp": "2026-12-10T02:04:00",
+  "description": "Fox crossing near the east perimeter fence",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 148.8,
+   "y_m": 24.4,
+   "lat": 18.560219,
+   "lon": 73.90141,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 3.0,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 25,
+  "timestamp": "2026-12-10T02:05:00",
+  "description": "Fox sniffing along the east perimeter fence",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 150.8,
+   "y_m": 22.2,
+   "lat": 18.560199,
+   "lon": 73.901429,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 3.3,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 26,
+  "timestamp": "2026-12-10T02:06:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "loading_dock",
+   "x_m": 65.0,
+   "y_m": -24.2,
+   "lat": 18.559783,
+   "lon": 73.900616,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 4.3,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 27,
+  "timestamp": "2026-12-10T02:07:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "loading_dock",
+   "x_m": 74.0,
+   "y_m": -23.8,
+   "lat": 18.559786,
+   "lon": 73.900701,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 3.0,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 28,
+  "timestamp": "2026-12-10T02:08:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "loading_dock",
+   "x_m": 70.4,
+   "y_m": -18.7,
+   "lat": 18.559832,
+   "lon": 73.900667,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 3.1,
+   "heading_deg": 80
+  }
+ },
+ {
+  "frame_id": 29,
+  "timestamp": "2026-12-10T02:09:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "garage",
+   "x_m": 39.5,
+   "y_m": -70.5,
+   "lat": 18.559366,
+   "lon": 73.900374,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 5.3,
+   "heading_deg": 355
+  }
+ },
+ {
+  "frame_id": 30,
+  "timestamp": "2026-12-10T02:10:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "garage",
+   "x_m": 38.8,
+   "y_m": -76.3,
+   "lat": 18.559315,
+   "lon": 73.900367,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 3.7,
+   "heading_deg": 255
+  }
+ },
+ {
+  "frame_id": 31,
+  "timestamp": "2026-12-10T02:11:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "garage",
+   "x_m": 36.3,
+   "y_m": -69.2,
+   "lat": 18.559379,
+   "lon": 73.900344,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 3.5,
+   "heading_deg": 70
+  }
+ },
+ {
+  "frame_id": 32,
+  "timestamp": "2026-12-10T02:12:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol B",
+   "zone": "perimeter_east",
+   "x_m": 146.2,
+   "y_m": 15.2,
+   "lat": 18.560137,
+   "lon": 73.901385,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 4.0,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 33,
+  "timestamp": "2026-12-10T04:00:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -19.6,
+   "y_m": -23.6,
+   "lat": 18.559788,
+   "lon": 73.899814,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 2.2,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 34,
+  "timestamp": "2026-12-10T04:01:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -29.2,
+   "y_m": -28.0,
+   "lat": 18.559749,
+   "lon": 73.899723,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 3.2,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 35,
+  "timestamp": "2026-12-10T04:02:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -29.5,
+   "y_m": -20.8,
+   "lat": 18.559813,
+   "lon": 73.89972,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 5.5,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 36,
+  "timestamp": "2026-12-10T04:03:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "parking_lot",
+   "x_m": -60.2,
+   "y_m": -65.0,
+   "lat": 18.559416,
+   "lon": 73.89943,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 2.4,
+   "heading_deg": 215
+  }
+ },
+ {
+  "frame_id": 37,
+  "timestamp": "2026-12-10T04:04:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "parking_lot",
+   "x_m": -60.3,
+   "y_m": -57.7,
+   "lat": 18.559482,
+   "lon": 73.899429,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 3.8,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 38,
+  "timestamp": "2026-12-10T04:05:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "parking_lot",
+   "x_m": -64.2,
+   "y_m": -59.5,
+   "lat": 18.559466,
+   "lon": 73.899391,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 2.1,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 39,
+  "timestamp": "2026-12-10T04:06:00",
+  "description": "Office entrance lights on, door closed, no people visible",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -27.4,
+   "y_m": -23.3,
+   "lat": 18.559791,
+   "lon": 73.89974,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 2.3,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 40,
+  "timestamp": "2026-12-10T04:07:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "main_gate",
+   "x_m": -121.6,
+   "y_m": -84.0,
+   "lat": 18.559245,
+   "lon": 73.898848,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 4.7,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 41,
+  "timestamp": "2026-12-10T04:08:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "main_gate",
+   "x_m": -116.7,
+   "y_m": -82.0,
+   "lat": 18.559263,
+   "lon": 73.898895,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 2.8,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 42,
+  "timestamp": "2026-12-10T04:09:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -21.2,
+   "y_m": -22.1,
+   "lat": 18.559801,
+   "lon": 73.899799,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 2.8,
+   "heading_deg": 330
+  }
+ },
+ {
+  "frame_id": 43,
+  "timestamp": "2026-12-10T04:10:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Night patrol C",
+   "zone": "office_entrance",
+   "x_m": -26.7,
+   "y_m": -30.7,
+   "lat": 18.559725,
+   "lon": 73.899747,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 2.1,
+   "heading_deg": 175
+  }
+ },
+ {
+  "frame_id": 44,
+  "timestamp": "2026-12-10T06:30:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -122.9,
+   "y_m": -77.7,
+   "lat": 18.559302,
+   "lon": 73.898836,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 5.3,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 45,
+  "timestamp": "2026-12-10T06:31:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -114.1,
+   "y_m": -74.5,
+   "lat": 18.55933,
+   "lon": 73.898918,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 3.3,
+   "heading_deg": 140
+  }
+ },
+ {
+  "frame_id": 46,
+  "timestamp": "2026-12-10T06:32:00",
+  "description": "Security guard in uniform opening the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -124.8,
+   "y_m": -80.4,
+   "lat": 18.559278,
+   "lon": 73.898818,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 3.2,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 47,
+  "timestamp": "2026-12-10T06:33:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -60.2,
+   "y_m": -58.2,
+   "lat": 18.559478,
+   "lon": 73.899429,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.8,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 48,
+  "timestamp": "2026-12-10T06:34:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -55.1,
+   "y_m": -56.6,
+   "lat": 18.559491,
+   "lon": 73.899478,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 4.6,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 49,
+  "timestamp": "2026-12-10T06:35:00",
+  "description": "White Tata Ace van entering through the main gate, plate MH12KT4401",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -115.3,
+   "y_m": -80.8,
+   "lat": 18.559274,
+   "lon": 73.898907,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 4.2,
+   "heading_deg": 55
+  }
+ },
+ {
+  "frame_id": 50,
+  "timestamp": "2026-12-10T06:36:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -25.4,
+   "y_m": -22.1,
+   "lat": 18.559802,
+   "lon": 73.899759,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 2.3,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 51,
+  "timestamp": "2026-12-10T06:37:00",
+  "description": "White Tata Ace van parked in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -64.0,
+   "y_m": -64.5,
+   "lat": 18.559421,
+   "lon": 73.899394,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 2.5,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 52,
+  "timestamp": "2026-12-10T06:38:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -23.7,
+   "y_m": -23.8,
+   "lat": 18.559786,
+   "lon": 73.899776,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 3.7,
+   "heading_deg": 220
+  }
+ },
+ {
+  "frame_id": 53,
+  "timestamp": "2026-12-10T06:39:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -119.4,
+   "y_m": -84.4,
+   "lat": 18.559242,
+   "lon": 73.898868,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 2.0,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 54,
+  "timestamp": "2026-12-10T06:40:00",
+  "description": "Two staff in orange hi-vis vests walking to the office entrance",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -24.7,
+   "y_m": -19.8,
+   "lat": 18.559822,
+   "lon": 73.899766,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 3.5,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 55,
+  "timestamp": "2026-12-10T06:41:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -125.7,
+   "y_m": -83.4,
+   "lat": 18.55925,
+   "lon": 73.898809,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 3.8,
+   "heading_deg": 205
+  }
+ },
+ {
+  "frame_id": 56,
+  "timestamp": "2026-12-10T06:42:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -59.5,
+   "y_m": -56.0,
+   "lat": 18.559497,
+   "lon": 73.899436,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 2.2,
+   "heading_deg": 225
+  }
+ },
+ {
+  "frame_id": 57,
+  "timestamp": "2026-12-10T06:43:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -58.1,
+   "y_m": -56.2,
+   "lat": 18.559495,
+   "lon": 73.89945,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 3.8,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 58,
+  "timestamp": "2026-12-10T06:44:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "parking_lot",
+   "x_m": -59.6,
+   "y_m": -59.7,
+   "lat": 18.559464,
+   "lon": 73.899435,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 2.1,
+   "heading_deg": 280
+  }
+ },
+ {
+  "frame_id": 59,
+  "timestamp": "2026-12-10T06:45:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -23.7,
+   "y_m": -21.7,
+   "lat": 18.559805,
+   "lon": 73.899775,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 2.5,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 60,
+  "timestamp": "2026-12-10T06:46:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -23.6,
+   "y_m": -29.6,
+   "lat": 18.559734,
+   "lon": 73.899777,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 2.2,
+   "heading_deg": 330
+  }
+ },
+ {
+  "frame_id": 61,
+  "timestamp": "2026-12-10T06:47:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "office_entrance",
+   "x_m": -21.6,
+   "y_m": -29.7,
+   "lat": 18.559733,
+   "lon": 73.899795,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 4.0,
+   "heading_deg": 155
+  }
+ },
+ {
+  "frame_id": 62,
+  "timestamp": "2026-12-10T06:48:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -122.7,
+   "y_m": -76.7,
+   "lat": 18.559311,
+   "lon": 73.898838,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 3.8,
+   "heading_deg": 355
+  }
+ },
+ {
+  "frame_id": 63,
+  "timestamp": "2026-12-10T06:49:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -116.9,
+   "y_m": -75.1,
+   "lat": 18.559326,
+   "lon": 73.898892,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 3.6,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 64,
+  "timestamp": "2026-12-10T06:50:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Morning patrol",
+   "zone": "main_gate",
+   "x_m": -119.9,
+   "y_m": -77.7,
+   "lat": 18.559302,
+   "lon": 73.898864,
+   "alt_m": 45,
+   "battery_pct": 80.0,
+   "wind_mps": 3.6,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 65,
+  "timestamp": "2026-12-10T08:50:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -119.9,
+   "y_m": -83.0,
+   "lat": 18.559254,
+   "lon": 73.898864,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 3.8,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 66,
+  "timestamp": "2026-12-10T08:51:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -115.3,
+   "y_m": -83.6,
+   "lat": 18.559249,
+   "lon": 73.898908,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 3.6,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 67,
+  "timestamp": "2026-12-10T08:52:00",
+  "description": "Silver Toyota Corolla entering through the main gate, plate MH14CX2290",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -124.5,
+   "y_m": -80.7,
+   "lat": 18.559275,
+   "lon": 73.89882,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 2.3,
+   "heading_deg": 150
+  }
+ },
+ {
+  "frame_id": 68,
+  "timestamp": "2026-12-10T08:53:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -65.1,
+   "y_m": -58.0,
+   "lat": 18.559479,
+   "lon": 73.899383,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.7,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 69,
+  "timestamp": "2026-12-10T08:54:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -64.3,
+   "y_m": -55.4,
+   "lat": 18.559502,
+   "lon": 73.899391,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 5.4,
+   "heading_deg": 140
+  }
+ },
+ {
+  "frame_id": 70,
+  "timestamp": "2026-12-10T08:55:00",
+  "description": "Silver Toyota Corolla parked in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -57.0,
+   "y_m": -64.9,
+   "lat": 18.559417,
+   "lon": 73.899459,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 5.1,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 71,
+  "timestamp": "2026-12-10T08:56:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 65.9,
+   "y_m": -20.8,
+   "lat": 18.559813,
+   "lon": 73.900625,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 3.8,
+   "heading_deg": 215
+  }
+ },
+ {
+  "frame_id": 72,
+  "timestamp": "2026-12-10T08:57:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 66.3,
+   "y_m": -22.2,
+   "lat": 18.559801,
+   "lon": 73.900629,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 4.5,
+   "heading_deg": 10
+  }
+ },
+ {
+  "frame_id": 73,
+  "timestamp": "2026-12-10T08:58:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 70.6,
+   "y_m": -20.7,
+   "lat": 18.559814,
+   "lon": 73.900669,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 2.1,
+   "heading_deg": 210
+  }
+ },
+ {
+  "frame_id": 74,
+  "timestamp": "2026-12-10T08:59:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -118.5,
+   "y_m": -79.9,
+   "lat": 18.559283,
+   "lon": 73.898877,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 2.2,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 75,
+  "timestamp": "2026-12-10T09:00:00",
+  "description": "Red Honda Civic entering through the main gate, plate MH12RD7781",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -114.3,
+   "y_m": -84.7,
+   "lat": 18.559239,
+   "lon": 73.898917,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 2.9,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 76,
+  "timestamp": "2026-12-10T09:01:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -122.8,
+   "y_m": -84.4,
+   "lat": 18.559241,
+   "lon": 73.898837,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 3.5,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 77,
+  "timestamp": "2026-12-10T09:02:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -64.2,
+   "y_m": -55.0,
+   "lat": 18.559506,
+   "lon": 73.899392,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 4.0,
+   "heading_deg": 205
+  }
+ },
+ {
+  "frame_id": 78,
+  "timestamp": "2026-12-10T09:03:00",
+  "description": "Red Honda Civic parked; driver walking to the office",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -64.9,
+   "y_m": -65.3,
+   "lat": 18.559413,
+   "lon": 73.899385,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 4.4,
+   "heading_deg": 270
+  }
+ },
+ {
+  "frame_id": 79,
+  "timestamp": "2026-12-10T09:04:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -62.8,
+   "y_m": -65.8,
+   "lat": 18.559409,
+   "lon": 73.899405,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 2.3,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 80,
+  "timestamp": "2026-12-10T09:05:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 71.3,
+   "y_m": -23.3,
+   "lat": 18.55979,
+   "lon": 73.900676,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 2.9,
+   "heading_deg": 75
+  }
+ },
+ {
+  "frame_id": 81,
+  "timestamp": "2026-12-10T09:06:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 64.1,
+   "y_m": -14.1,
+   "lat": 18.559874,
+   "lon": 73.900608,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 3.5,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 82,
+  "timestamp": "2026-12-10T09:07:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 64.5,
+   "y_m": -17.5,
+   "lat": 18.559843,
+   "lon": 73.900611,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 5.3,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 83,
+  "timestamp": "2026-12-10T09:08:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -125.4,
+   "y_m": -83.6,
+   "lat": 18.559249,
+   "lon": 73.898812,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 3.1,
+   "heading_deg": 195
+  }
+ },
+ {
+  "frame_id": 84,
+  "timestamp": "2026-12-10T09:09:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -116.9,
+   "y_m": -82.5,
+   "lat": 18.559259,
+   "lon": 73.898892,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 3.8,
+   "heading_deg": 110
+  }
+ },
+ {
+  "frame_id": 85,
+  "timestamp": "2026-12-10T09:10:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -121.8,
+   "y_m": -85.8,
+   "lat": 18.559229,
+   "lon": 73.898845,
+   "alt_m": 45,
+   "battery_pct": 80.0,
+   "wind_mps": 2.9,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 86,
+  "timestamp": "2026-12-10T09:11:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -57.2,
+   "y_m": -59.4,
+   "lat": 18.559467,
+   "lon": 73.899458,
+   "alt_m": 45,
+   "battery_pct": 79.0,
+   "wind_mps": 2.7,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 87,
+  "timestamp": "2026-12-10T09:12:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -54.8,
+   "y_m": -64.7,
+   "lat": 18.559419,
+   "lon": 73.899481,
+   "alt_m": 45,
+   "battery_pct": 78.0,
+   "wind_mps": 4.9,
+   "heading_deg": 275
+  }
+ },
+ {
+  "frame_id": 88,
+  "timestamp": "2026-12-10T09:13:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -59.4,
+   "y_m": -55.3,
+   "lat": 18.559503,
+   "lon": 73.899437,
+   "alt_m": 45,
+   "battery_pct": 77.0,
+   "wind_mps": 5.4,
+   "heading_deg": 195
+  }
+ },
+ {
+  "frame_id": 89,
+  "timestamp": "2026-12-10T09:14:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 75.8,
+   "y_m": -21.9,
+   "lat": 18.559803,
+   "lon": 73.900718,
+   "alt_m": 45,
+   "battery_pct": 76.0,
+   "wind_mps": 4.9,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 90,
+  "timestamp": "2026-12-10T09:15:00",
+  "description": "Blue Ford F150 pickup truck entering through the main gate, plate MH12FB1501",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -121.1,
+   "y_m": -81.8,
+   "lat": 18.559265,
+   "lon": 73.898852,
+   "alt_m": 45,
+   "battery_pct": 75.0,
+   "wind_mps": 2.2,
+   "heading_deg": 80
+  }
+ },
+ {
+  "frame_id": 91,
+  "timestamp": "2026-12-10T09:16:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 64.8,
+   "y_m": -17.1,
+   "lat": 18.559846,
+   "lon": 73.900615,
+   "alt_m": 45,
+   "battery_pct": 74.0,
+   "wind_mps": 2.9,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 92,
+  "timestamp": "2026-12-10T09:17:00",
+  "description": "Blue Ford F150 pickup truck parked at the loading dock",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 64.7,
+   "y_m": -18.0,
+   "lat": 18.559838,
+   "lon": 73.900613,
+   "alt_m": 45,
+   "battery_pct": 73.0,
+   "wind_mps": 3.3,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 93,
+  "timestamp": "2026-12-10T09:18:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -114.3,
+   "y_m": -78.8,
+   "lat": 18.559292,
+   "lon": 73.898916,
+   "alt_m": 45,
+   "battery_pct": 72.0,
+   "wind_mps": 4.4,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 94,
+  "timestamp": "2026-12-10T09:19:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -123.8,
+   "y_m": -82.8,
+   "lat": 18.559256,
+   "lon": 73.898827,
+   "alt_m": 45,
+   "battery_pct": 71.0,
+   "wind_mps": 2.0,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 95,
+  "timestamp": "2026-12-10T09:20:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -54.3,
+   "y_m": -59.4,
+   "lat": 18.559466,
+   "lon": 73.899485,
+   "alt_m": 45,
+   "battery_pct": 70.0,
+   "wind_mps": 2.9,
+   "heading_deg": 195
+  }
+ },
+ {
+  "frame_id": 96,
+  "timestamp": "2026-12-10T09:21:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -61.7,
+   "y_m": -66.0,
+   "lat": 18.559407,
+   "lon": 73.899415,
+   "alt_m": 45,
+   "battery_pct": 69.0,
+   "wind_mps": 3.3,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 97,
+  "timestamp": "2026-12-10T09:22:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -60.0,
+   "y_m": -63.6,
+   "lat": 18.559429,
+   "lon": 73.899432,
+   "alt_m": 45,
+   "battery_pct": 68.0,
+   "wind_mps": 3.8,
+   "heading_deg": 0
+  }
+ },
+ {
+  "frame_id": 98,
+  "timestamp": "2026-12-10T09:23:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 67.2,
+   "y_m": -24.9,
+   "lat": 18.559776,
+   "lon": 73.900636,
+   "alt_m": 45,
+   "battery_pct": 67.0,
+   "wind_mps": 3.4,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 99,
+  "timestamp": "2026-12-10T09:24:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 64.3,
+   "y_m": -22.3,
+   "lat": 18.559799,
+   "lon": 73.900609,
+   "alt_m": 45,
+   "battery_pct": 66.0,
+   "wind_mps": 2.8,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 100,
+  "timestamp": "2026-12-10T09:25:00",
+  "description": "Two workers in orange hi-vis vests unloading crates from the blue Ford F150 pickup truck",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "loading_dock",
+   "x_m": 74.2,
+   "y_m": -24.1,
+   "lat": 18.559783,
+   "lon": 73.900703,
+   "alt_m": 45,
+   "battery_pct": 65.0,
+   "wind_mps": 5.1,
+   "heading_deg": 245
+  }
+ },
+ {
+  "frame_id": 101,
+  "timestamp": "2026-12-10T09:26:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -117.4,
+   "y_m": -80.1,
+   "lat": 18.559281,
+   "lon": 73.898888,
+   "alt_m": 45,
+   "battery_pct": 64.0,
+   "wind_mps": 3.0,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 102,
+  "timestamp": "2026-12-10T09:27:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -116.1,
+   "y_m": -77.4,
+   "lat": 18.559305,
+   "lon": 73.8989,
+   "alt_m": 45,
+   "battery_pct": 63.0,
+   "wind_mps": 3.8,
+   "heading_deg": 270
+  }
+ },
+ {
+  "frame_id": 103,
+  "timestamp": "2026-12-10T09:28:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "main_gate",
+   "x_m": -117.6,
+   "y_m": -79.9,
+   "lat": 18.559282,
+   "lon": 73.898886,
+   "alt_m": 45,
+   "battery_pct": 62.0,
+   "wind_mps": 5.2,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 104,
+  "timestamp": "2026-12-10T09:29:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -56.1,
+   "y_m": -59.0,
+   "lat": 18.55947,
+   "lon": 73.899469,
+   "alt_m": 45,
+   "battery_pct": 61.0,
+   "wind_mps": 5.1,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 105,
+  "timestamp": "2026-12-10T09:30:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Arrivals watch",
+   "zone": "parking_lot",
+   "x_m": -65.6,
+   "y_m": -64.4,
+   "lat": 18.559421,
+   "lon": 73.899378,
+   "alt_m": 45,
+   "battery_pct": 60.0,
+   "wind_mps": 3.3,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 106,
+  "timestamp": "2026-12-10T10:00:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -116.0,
+   "y_m": -79.3,
+   "lat": 18.559288,
+   "lon": 73.898901,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 4.2,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 107,
+  "timestamp": "2026-12-10T10:01:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -123.1,
+   "y_m": -82.8,
+   "lat": 18.559256,
+   "lon": 73.898834,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 3.6,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 108,
+  "timestamp": "2026-12-10T10:02:00",
+  "description": "White box truck with FastFreight logo entering through the main gate, plate KA01FF3321",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -117.0,
+   "y_m": -80.0,
+   "lat": 18.559282,
+   "lon": 73.898891,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 3.9,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 109,
+  "timestamp": "2026-12-10T10:03:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 72.9,
+   "y_m": -20.3,
+   "lat": 18.559818,
+   "lon": 73.900691,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.8,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 110,
+  "timestamp": "2026-12-10T10:04:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 72.8,
+   "y_m": -23.5,
+   "lat": 18.559789,
+   "lon": 73.900689,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 4.6,
+   "heading_deg": 290
+  }
+ },
+ {
+  "frame_id": 111,
+  "timestamp": "2026-12-10T10:05:00",
+  "description": "White box truck reversing into the loading dock",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 69.9,
+   "y_m": -21.4,
+   "lat": 18.559808,
+   "lon": 73.900663,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 3.7,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 112,
+  "timestamp": "2026-12-10T10:06:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 41.4,
+   "y_m": 26.7,
+   "lat": 18.56024,
+   "lon": 73.900392,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 2.3,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 113,
+  "timestamp": "2026-12-10T10:07:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 37.0,
+   "y_m": 27.9,
+   "lat": 18.560251,
+   "lon": 73.900351,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 3.1,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 114,
+  "timestamp": "2026-12-10T10:08:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 39.8,
+   "y_m": 24.8,
+   "lat": 18.560223,
+   "lon": 73.900377,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 5.4,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 115,
+  "timestamp": "2026-12-10T10:09:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -123.4,
+   "y_m": -80.1,
+   "lat": 18.55928,
+   "lon": 73.898831,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 4.5,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 116,
+  "timestamp": "2026-12-10T10:10:00",
+  "description": "White box truck parked at the loading dock; forklift unloading pallets",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 69.6,
+   "y_m": -20.4,
+   "lat": 18.559817,
+   "lon": 73.900659,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 2.4,
+   "heading_deg": 350
+  }
+ },
+ {
+  "frame_id": 117,
+  "timestamp": "2026-12-10T10:11:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -122.3,
+   "y_m": -85.0,
+   "lat": 18.559237,
+   "lon": 73.898841,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 3.7,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 118,
+  "timestamp": "2026-12-10T10:12:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 64.9,
+   "y_m": -19.9,
+   "lat": 18.559821,
+   "lon": 73.900615,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 5.5,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 119,
+  "timestamp": "2026-12-10T10:13:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 66.5,
+   "y_m": -14.7,
+   "lat": 18.559868,
+   "lon": 73.90063,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 2.7,
+   "heading_deg": 55
+  }
+ },
+ {
+  "frame_id": 120,
+  "timestamp": "2026-12-10T10:14:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 73.0,
+   "y_m": -22.9,
+   "lat": 18.559795,
+   "lon": 73.900691,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 3.3,
+   "heading_deg": 325
+  }
+ },
+ {
+  "frame_id": 121,
+  "timestamp": "2026-12-10T10:15:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 44.6,
+   "y_m": 27.4,
+   "lat": 18.560246,
+   "lon": 73.900423,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 2.8,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 122,
+  "timestamp": "2026-12-10T10:16:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 34.3,
+   "y_m": 19.0,
+   "lat": 18.560171,
+   "lon": 73.900325,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 3.7,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 123,
+  "timestamp": "2026-12-10T10:17:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 37.6,
+   "y_m": 20.7,
+   "lat": 18.560186,
+   "lon": 73.900357,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 3.2,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 124,
+  "timestamp": "2026-12-10T10:18:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -115.9,
+   "y_m": -86.0,
+   "lat": 18.559228,
+   "lon": 73.898902,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 4.6,
+   "heading_deg": 250
+  }
+ },
+ {
+  "frame_id": 125,
+  "timestamp": "2026-12-10T10:19:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -114.7,
+   "y_m": -83.7,
+   "lat": 18.559249,
+   "lon": 73.898913,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 2.0,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 126,
+  "timestamp": "2026-12-10T10:20:00",
+  "description": "Worker in orange hi-vis vest on the warehouse roof without a safety harness, inspecting solar panels",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 37.0,
+   "y_m": 19.8,
+   "lat": 18.560178,
+   "lon": 73.900351,
+   "alt_m": 60,
+   "battery_pct": 80.0,
+   "wind_mps": 3.4,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 127,
+  "timestamp": "2026-12-10T10:21:00",
+  "description": "Worker in orange hi-vis vest on the warehouse roof without a safety harness, near the roof edge",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 38.3,
+   "y_m": 24.1,
+   "lat": 18.560217,
+   "lon": 73.900363,
+   "alt_m": 60,
+   "battery_pct": 79.0,
+   "wind_mps": 3.0,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 128,
+  "timestamp": "2026-12-10T10:22:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 65.2,
+   "y_m": -16.0,
+   "lat": 18.559856,
+   "lon": 73.900618,
+   "alt_m": 45,
+   "battery_pct": 78.0,
+   "wind_mps": 3.0,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 129,
+  "timestamp": "2026-12-10T10:23:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 75.7,
+   "y_m": -20.8,
+   "lat": 18.559813,
+   "lon": 73.900717,
+   "alt_m": 45,
+   "battery_pct": 77.0,
+   "wind_mps": 3.1,
+   "heading_deg": 235
+  }
+ },
+ {
+  "frame_id": 130,
+  "timestamp": "2026-12-10T10:24:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 44.6,
+   "y_m": 28.7,
+   "lat": 18.560258,
+   "lon": 73.900423,
+   "alt_m": 45,
+   "battery_pct": 76.0,
+   "wind_mps": 4.2,
+   "heading_deg": 350
+  }
+ },
+ {
+  "frame_id": 131,
+  "timestamp": "2026-12-10T10:25:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 42.6,
+   "y_m": 19.6,
+   "lat": 18.560176,
+   "lon": 73.900404,
+   "alt_m": 45,
+   "battery_pct": 75.0,
+   "wind_mps": 4.6,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 132,
+  "timestamp": "2026-12-10T10:26:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 41.7,
+   "y_m": 22.4,
+   "lat": 18.560202,
+   "lon": 73.900395,
+   "alt_m": 45,
+   "battery_pct": 74.0,
+   "wind_mps": 2.2,
+   "heading_deg": 350
+  }
+ },
+ {
+  "frame_id": 133,
+  "timestamp": "2026-12-10T10:27:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -124.0,
+   "y_m": -81.0,
+   "lat": 18.559272,
+   "lon": 73.898825,
+   "alt_m": 45,
+   "battery_pct": 73.0,
+   "wind_mps": 3.0,
+   "heading_deg": 160
+  }
+ },
+ {
+  "frame_id": 134,
+  "timestamp": "2026-12-10T10:28:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -117.1,
+   "y_m": -78.2,
+   "lat": 18.559298,
+   "lon": 73.89889,
+   "alt_m": 45,
+   "battery_pct": 72.0,
+   "wind_mps": 3.4,
+   "heading_deg": 150
+  }
+ },
+ {
+  "frame_id": 135,
+  "timestamp": "2026-12-10T10:29:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -120.2,
+   "y_m": -78.0,
+   "lat": 18.5593,
+   "lon": 73.898861,
+   "alt_m": 45,
+   "battery_pct": 71.0,
+   "wind_mps": 2.4,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 136,
+  "timestamp": "2026-12-10T10:30:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 66.5,
+   "y_m": -15.1,
+   "lat": 18.559864,
+   "lon": 73.90063,
+   "alt_m": 45,
+   "battery_pct": 70.0,
+   "wind_mps": 3.7,
+   "heading_deg": 140
+  }
+ },
+ {
+  "frame_id": 137,
+  "timestamp": "2026-12-10T10:31:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 74.9,
+   "y_m": -14.0,
+   "lat": 18.559874,
+   "lon": 73.90071,
+   "alt_m": 45,
+   "battery_pct": 69.0,
+   "wind_mps": 3.6,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 138,
+  "timestamp": "2026-12-10T10:32:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 66.9,
+   "y_m": -23.9,
+   "lat": 18.559785,
+   "lon": 73.900634,
+   "alt_m": 45,
+   "battery_pct": 68.0,
+   "wind_mps": 3.9,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 139,
+  "timestamp": "2026-12-10T10:33:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 38.4,
+   "y_m": 28.7,
+   "lat": 18.560258,
+   "lon": 73.900364,
+   "alt_m": 45,
+   "battery_pct": 67.0,
+   "wind_mps": 2.7,
+   "heading_deg": 10
+  }
+ },
+ {
+  "frame_id": 140,
+  "timestamp": "2026-12-10T10:34:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "warehouse_roof",
+   "x_m": 38.6,
+   "y_m": 28.0,
+   "lat": 18.560251,
+   "lon": 73.900366,
+   "alt_m": 45,
+   "battery_pct": 66.0,
+   "wind_mps": 2.7,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 141,
+  "timestamp": "2026-12-10T10:35:00",
+  "description": "White box truck exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -121.9,
+   "y_m": -85.3,
+   "lat": 18.559234,
+   "lon": 73.898844,
+   "alt_m": 45,
+   "battery_pct": 65.0,
+   "wind_mps": 3.0,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 142,
+  "timestamp": "2026-12-10T10:36:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -117.8,
+   "y_m": -79.6,
+   "lat": 18.559285,
+   "lon": 73.898884,
+   "alt_m": 45,
+   "battery_pct": 64.0,
+   "wind_mps": 4.8,
+   "heading_deg": 135
+  }
+ },
+ {
+  "frame_id": 143,
+  "timestamp": "2026-12-10T10:37:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -122.7,
+   "y_m": -83.0,
+   "lat": 18.559254,
+   "lon": 73.898837,
+   "alt_m": 45,
+   "battery_pct": 63.0,
+   "wind_mps": 3.4,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 144,
+  "timestamp": "2026-12-10T10:38:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "main_gate",
+   "x_m": -114.6,
+   "y_m": -75.8,
+   "lat": 18.559319,
+   "lon": 73.898915,
+   "alt_m": 45,
+   "battery_pct": 62.0,
+   "wind_mps": 5.1,
+   "heading_deg": 10
+  }
+ },
+ {
+  "frame_id": 145,
+  "timestamp": "2026-12-10T10:39:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 64.4,
+   "y_m": -17.5,
+   "lat": 18.559843,
+   "lon": 73.90061,
+   "alt_m": 45,
+   "battery_pct": 61.0,
+   "wind_mps": 5.1,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 146,
+  "timestamp": "2026-12-10T10:40:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Delivery watch",
+   "zone": "loading_dock",
+   "x_m": 64.0,
+   "y_m": -21.3,
+   "lat": 18.559809,
+   "lon": 73.900606,
+   "alt_m": 45,
+   "battery_pct": 60.0,
+   "wind_mps": 5.2,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 147,
+  "timestamp": "2026-12-10T11:55:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 45.7,
+   "y_m": -78.0,
+   "lat": 18.559299,
+   "lon": 73.900433,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 2.4,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 148,
+  "timestamp": "2026-12-10T11:56:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 40.3,
+   "y_m": -72.8,
+   "lat": 18.559346,
+   "lon": 73.900382,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 5.3,
+   "heading_deg": 290
+  }
+ },
+ {
+  "frame_id": 149,
+  "timestamp": "2026-12-10T11:57:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 40.6,
+   "y_m": -80.5,
+   "lat": 18.559277,
+   "lon": 73.900385,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 4.7,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 150,
+  "timestamp": "2026-12-10T11:58:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -58.3,
+   "y_m": -62.4,
+   "lat": 18.55944,
+   "lon": 73.899448,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 2.4,
+   "heading_deg": 160
+  }
+ },
+ {
+  "frame_id": 151,
+  "timestamp": "2026-12-10T11:59:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -57.6,
+   "y_m": -64.7,
+   "lat": 18.559419,
+   "lon": 73.899454,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 2.2,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 152,
+  "timestamp": "2026-12-10T12:00:00",
+  "description": "Blue Ford F150 pickup truck at the garage; driver inspecting a tyre",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 45.3,
+   "y_m": -78.7,
+   "lat": 18.559293,
+   "lon": 73.900429,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 2.9,
+   "heading_deg": 0
+  }
+ },
+ {
+  "frame_id": 153,
+  "timestamp": "2026-12-10T12:01:00",
+  "description": "Fire lane clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -9.6,
+   "y_m": 51.0,
+   "lat": 18.560458,
+   "lon": 73.89991,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 3.0,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 154,
+  "timestamp": "2026-12-10T12:02:00",
+  "description": "Fire lane clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -10.3,
+   "y_m": 41.8,
+   "lat": 18.560376,
+   "lon": 73.899902,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 2.9,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 155,
+  "timestamp": "2026-12-10T12:03:00",
+  "description": "Fire lane unobstructed",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -15.3,
+   "y_m": 41.3,
+   "lat": 18.560371,
+   "lon": 73.899855,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 5.1,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 156,
+  "timestamp": "2026-12-10T12:04:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -122.9,
+   "y_m": -78.0,
+   "lat": 18.559299,
+   "lon": 73.898835,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 5.2,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 157,
+  "timestamp": "2026-12-10T12:05:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -125.6,
+   "y_m": -81.9,
+   "lat": 18.559264,
+   "lon": 73.89881,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 3.5,
+   "heading_deg": 250
+  }
+ },
+ {
+  "frame_id": 158,
+  "timestamp": "2026-12-10T12:06:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -125.9,
+   "y_m": -82.5,
+   "lat": 18.559259,
+   "lon": 73.898807,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 5.0,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 159,
+  "timestamp": "2026-12-10T12:07:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 39.9,
+   "y_m": -78.6,
+   "lat": 18.559294,
+   "lon": 73.900379,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 4.7,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 160,
+  "timestamp": "2026-12-10T12:08:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 39.6,
+   "y_m": -77.8,
+   "lat": 18.559301,
+   "lon": 73.900375,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 5.1,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 161,
+  "timestamp": "2026-12-10T12:09:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 41.3,
+   "y_m": -70.2,
+   "lat": 18.559369,
+   "lon": 73.900392,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 3.7,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 162,
+  "timestamp": "2026-12-10T12:10:00",
+  "description": "Silver Toyota Corolla parked in the fire lane",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -4.6,
+   "y_m": 40.8,
+   "lat": 18.560366,
+   "lon": 73.899956,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 3.4,
+   "heading_deg": 135
+  }
+ },
+ {
+  "frame_id": 163,
+  "timestamp": "2026-12-10T12:11:00",
+  "description": "Silver Toyota Corolla still parked in the fire lane, no driver",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -15.7,
+   "y_m": 46.2,
+   "lat": 18.560415,
+   "lon": 73.899851,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 3.5,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 164,
+  "timestamp": "2026-12-10T12:12:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -61.3,
+   "y_m": -55.2,
+   "lat": 18.559504,
+   "lon": 73.899419,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 5.1,
+   "heading_deg": 70
+  }
+ },
+ {
+  "frame_id": 165,
+  "timestamp": "2026-12-10T12:13:00",
+  "description": "Fire lane clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -4.8,
+   "y_m": 43.0,
+   "lat": 18.560386,
+   "lon": 73.899954,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 2.6,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 166,
+  "timestamp": "2026-12-10T12:14:00",
+  "description": "Fire lane unobstructed",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -15.6,
+   "y_m": 47.0,
+   "lat": 18.560422,
+   "lon": 73.899852,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 3.3,
+   "heading_deg": 235
+  }
+ },
+ {
+  "frame_id": 167,
+  "timestamp": "2026-12-10T12:15:00",
+  "description": "Fire lane unobstructed",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -10.7,
+   "y_m": 40.3,
+   "lat": 18.560362,
+   "lon": 73.899899,
+   "alt_m": 45,
+   "battery_pct": 80.0,
+   "wind_mps": 2.3,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 168,
+  "timestamp": "2026-12-10T12:16:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -121.0,
+   "y_m": -75.4,
+   "lat": 18.559323,
+   "lon": 73.898854,
+   "alt_m": 45,
+   "battery_pct": 79.0,
+   "wind_mps": 4.0,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 169,
+  "timestamp": "2026-12-10T12:17:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -121.7,
+   "y_m": -76.1,
+   "lat": 18.559316,
+   "lon": 73.898847,
+   "alt_m": 45,
+   "battery_pct": 78.0,
+   "wind_mps": 4.9,
+   "heading_deg": 275
+  }
+ },
+ {
+  "frame_id": 170,
+  "timestamp": "2026-12-10T12:18:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -125.4,
+   "y_m": -80.3,
+   "lat": 18.559278,
+   "lon": 73.898812,
+   "alt_m": 45,
+   "battery_pct": 77.0,
+   "wind_mps": 3.3,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 171,
+  "timestamp": "2026-12-10T12:19:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 37.9,
+   "y_m": -72.2,
+   "lat": 18.559352,
+   "lon": 73.900359,
+   "alt_m": 45,
+   "battery_pct": 76.0,
+   "wind_mps": 3.7,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 172,
+  "timestamp": "2026-12-10T12:20:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 43.7,
+   "y_m": -71.8,
+   "lat": 18.559355,
+   "lon": 73.900414,
+   "alt_m": 45,
+   "battery_pct": 75.0,
+   "wind_mps": 2.1,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 173,
+  "timestamp": "2026-12-10T12:21:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 34.8,
+   "y_m": -70.0,
+   "lat": 18.559372,
+   "lon": 73.900329,
+   "alt_m": 45,
+   "battery_pct": 74.0,
+   "wind_mps": 2.9,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 174,
+  "timestamp": "2026-12-10T12:22:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -61.6,
+   "y_m": -62.0,
+   "lat": 18.559443,
+   "lon": 73.899416,
+   "alt_m": 45,
+   "battery_pct": 73.0,
+   "wind_mps": 5.3,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 175,
+  "timestamp": "2026-12-10T12:23:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -57.0,
+   "y_m": -57.7,
+   "lat": 18.559481,
+   "lon": 73.899459,
+   "alt_m": 45,
+   "battery_pct": 72.0,
+   "wind_mps": 5.2,
+   "heading_deg": 190
+  }
+ },
+ {
+  "frame_id": 176,
+  "timestamp": "2026-12-10T12:24:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -57.3,
+   "y_m": -58.9,
+   "lat": 18.559471,
+   "lon": 73.899457,
+   "alt_m": 45,
+   "battery_pct": 71.0,
+   "wind_mps": 4.8,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 177,
+  "timestamp": "2026-12-10T12:25:00",
+  "description": "Fire lane clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -6.1,
+   "y_m": 40.3,
+   "lat": 18.560362,
+   "lon": 73.899942,
+   "alt_m": 45,
+   "battery_pct": 70.0,
+   "wind_mps": 4.5,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 178,
+  "timestamp": "2026-12-10T12:26:00",
+  "description": "Fire lane unobstructed",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -6.5,
+   "y_m": 50.0,
+   "lat": 18.560449,
+   "lon": 73.899938,
+   "alt_m": 45,
+   "battery_pct": 69.0,
+   "wind_mps": 4.9,
+   "heading_deg": 80
+  }
+ },
+ {
+  "frame_id": 179,
+  "timestamp": "2026-12-10T12:27:00",
+  "description": "Fire lane unobstructed",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "fire_lane",
+   "x_m": -13.8,
+   "y_m": 48.6,
+   "lat": 18.560437,
+   "lon": 73.899869,
+   "alt_m": 45,
+   "battery_pct": 68.0,
+   "wind_mps": 4.6,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 180,
+  "timestamp": "2026-12-10T12:28:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -123.2,
+   "y_m": -75.7,
+   "lat": 18.55932,
+   "lon": 73.898833,
+   "alt_m": 45,
+   "battery_pct": 67.0,
+   "wind_mps": 3.6,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 181,
+  "timestamp": "2026-12-10T12:29:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -123.6,
+   "y_m": -77.0,
+   "lat": 18.559309,
+   "lon": 73.898828,
+   "alt_m": 45,
+   "battery_pct": 66.0,
+   "wind_mps": 2.9,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 182,
+  "timestamp": "2026-12-10T12:30:00",
+  "description": "Blue Ford F150 pickup truck exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "main_gate",
+   "x_m": -118.2,
+   "y_m": -80.2,
+   "lat": 18.559279,
+   "lon": 73.89888,
+   "alt_m": 45,
+   "battery_pct": 65.0,
+   "wind_mps": 3.9,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 183,
+  "timestamp": "2026-12-10T12:31:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 44.6,
+   "y_m": -69.1,
+   "lat": 18.559379,
+   "lon": 73.900423,
+   "alt_m": 45,
+   "battery_pct": 64.0,
+   "wind_mps": 2.9,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 184,
+  "timestamp": "2026-12-10T12:32:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 35.2,
+   "y_m": -75.0,
+   "lat": 18.559326,
+   "lon": 73.900333,
+   "alt_m": 45,
+   "battery_pct": 63.0,
+   "wind_mps": 4.5,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 185,
+  "timestamp": "2026-12-10T12:33:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "garage",
+   "x_m": 36.8,
+   "y_m": -76.0,
+   "lat": 18.559317,
+   "lon": 73.900349,
+   "alt_m": 45,
+   "battery_pct": 62.0,
+   "wind_mps": 4.2,
+   "heading_deg": 150
+  }
+ },
+ {
+  "frame_id": 186,
+  "timestamp": "2026-12-10T12:34:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -56.6,
+   "y_m": -62.5,
+   "lat": 18.559439,
+   "lon": 73.899463,
+   "alt_m": 45,
+   "battery_pct": 61.0,
+   "wind_mps": 3.0,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 187,
+  "timestamp": "2026-12-10T12:35:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midday patrol",
+   "zone": "parking_lot",
+   "x_m": -63.0,
+   "y_m": -62.9,
+   "lat": 18.559435,
+   "lon": 73.899403,
+   "alt_m": 45,
+   "battery_pct": 60.0,
+   "wind_mps": 3.5,
+   "heading_deg": 115
+  }
+ },
+ {
+  "frame_id": 188,
+  "timestamp": "2026-12-10T14:00:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -123.2,
+   "y_m": -82.6,
+   "lat": 18.559258,
+   "lon": 73.898833,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 5.2,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 189,
+  "timestamp": "2026-12-10T14:02:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -125.2,
+   "y_m": -83.0,
+   "lat": 18.559255,
+   "lon": 73.898813,
+   "alt_m": 45,
+   "battery_pct": 98.8,
+   "wind_mps": 2.9,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 190,
+  "timestamp": "2026-12-10T14:04:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 41.8,
+   "y_m": -79.8,
+   "lat": 18.559283,
+   "lon": 73.900396,
+   "alt_m": 45,
+   "battery_pct": 97.6,
+   "wind_mps": 3.6,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 191,
+  "timestamp": "2026-12-10T14:06:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 109.1,
+   "y_m": -80.4,
+   "lat": 18.559278,
+   "lon": 73.901033,
+   "alt_m": 45,
+   "battery_pct": 96.4,
+   "wind_mps": 2.8,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 192,
+  "timestamp": "2026-12-10T14:08:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 109.5,
+   "y_m": -87.5,
+   "lat": 18.559214,
+   "lon": 73.901037,
+   "alt_m": 45,
+   "battery_pct": 95.2,
+   "wind_mps": 2.4,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 193,
+  "timestamp": "2026-12-10T14:10:00",
+  "description": "Blue Ford F150 pickup truck entering through the main gate, plate MH12FB1501",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -118.8,
+   "y_m": -76.1,
+   "lat": 18.559317,
+   "lon": 73.898874,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 2.7,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 194,
+  "timestamp": "2026-12-10T14:12:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 145.2,
+   "y_m": 16.1,
+   "lat": 18.560145,
+   "lon": 73.901375,
+   "alt_m": 45,
+   "battery_pct": 92.8,
+   "wind_mps": 4.1,
+   "heading_deg": 0
+  }
+ },
+ {
+  "frame_id": 195,
+  "timestamp": "2026-12-10T14:14:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 146.6,
+   "y_m": 22.5,
+   "lat": 18.560202,
+   "lon": 73.90139,
+   "alt_m": 45,
+   "battery_pct": 91.6,
+   "wind_mps": 3.2,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 196,
+  "timestamp": "2026-12-10T14:16:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -1.9,
+   "y_m": 109.5,
+   "lat": 18.560984,
+   "lon": 73.899982,
+   "alt_m": 45,
+   "battery_pct": 90.4,
+   "wind_mps": 5.5,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 197,
+  "timestamp": "2026-12-10T14:18:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -117.2,
+   "y_m": -75.0,
+   "lat": 18.559326,
+   "lon": 73.898889,
+   "alt_m": 45,
+   "battery_pct": 89.2,
+   "wind_mps": 4.9,
+   "heading_deg": 205
+  }
+ },
+ {
+  "frame_id": 198,
+  "timestamp": "2026-12-10T14:20:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -117.9,
+   "y_m": -83.8,
+   "lat": 18.559247,
+   "lon": 73.898883,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 3.1,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 199,
+  "timestamp": "2026-12-10T14:22:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 43.5,
+   "y_m": -74.4,
+   "lat": 18.559331,
+   "lon": 73.900413,
+   "alt_m": 45,
+   "battery_pct": 86.8,
+   "wind_mps": 2.2,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 200,
+  "timestamp": "2026-12-10T14:24:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 117.0,
+   "y_m": -89.1,
+   "lat": 18.559199,
+   "lon": 73.901108,
+   "alt_m": 45,
+   "battery_pct": 85.6,
+   "wind_mps": 3.9,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 201,
+  "timestamp": "2026-12-10T14:26:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 117.3,
+   "y_m": -86.1,
+   "lat": 18.559227,
+   "lon": 73.901112,
+   "alt_m": 45,
+   "battery_pct": 84.4,
+   "wind_mps": 3.0,
+   "heading_deg": 195
+  }
+ },
+ {
+  "frame_id": 202,
+  "timestamp": "2026-12-10T14:28:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 75.4,
+   "y_m": -22.3,
+   "lat": 18.5598,
+   "lon": 73.900715,
+   "alt_m": 45,
+   "battery_pct": 83.2,
+   "wind_mps": 4.0,
+   "heading_deg": 225
+  }
+ },
+ {
+  "frame_id": 203,
+  "timestamp": "2026-12-10T14:30:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 144.0,
+   "y_m": 24.4,
+   "lat": 18.560219,
+   "lon": 73.901365,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 5.5,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 204,
+  "timestamp": "2026-12-10T14:32:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 143.7,
+   "y_m": 18.9,
+   "lat": 18.560169,
+   "lon": 73.901362,
+   "alt_m": 45,
+   "battery_pct": 80.8,
+   "wind_mps": 5.3,
+   "heading_deg": 275
+  }
+ },
+ {
+  "frame_id": 205,
+  "timestamp": "2026-12-10T14:34:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -0.9,
+   "y_m": 118.8,
+   "lat": 18.561068,
+   "lon": 73.899991,
+   "alt_m": 45,
+   "battery_pct": 79.6,
+   "wind_mps": 3.4,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 206,
+  "timestamp": "2026-12-10T14:36:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -116.7,
+   "y_m": -84.4,
+   "lat": 18.559241,
+   "lon": 73.898894,
+   "alt_m": 45,
+   "battery_pct": 78.4,
+   "wind_mps": 2.2,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 207,
+  "timestamp": "2026-12-10T14:38:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -116.3,
+   "y_m": -81.2,
+   "lat": 18.55927,
+   "lon": 73.898898,
+   "alt_m": 45,
+   "battery_pct": 77.2,
+   "wind_mps": 4.0,
+   "heading_deg": 235
+  }
+ },
+ {
+  "frame_id": 208,
+  "timestamp": "2026-12-10T14:40:00",
+  "description": "Blue Ford F150 pickup truck parked at the garage",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 42.8,
+   "y_m": -78.9,
+   "lat": 18.559291,
+   "lon": 73.900406,
+   "alt_m": 45,
+   "battery_pct": 76.0,
+   "wind_mps": 3.2,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 209,
+  "timestamp": "2026-12-10T14:42:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 120.1,
+   "y_m": -89.7,
+   "lat": 18.559194,
+   "lon": 73.901138,
+   "alt_m": 45,
+   "battery_pct": 74.8,
+   "wind_mps": 3.7,
+   "heading_deg": 125
+  }
+ },
+ {
+  "frame_id": 210,
+  "timestamp": "2026-12-10T14:44:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 110.5,
+   "y_m": -79.7,
+   "lat": 18.559284,
+   "lon": 73.901047,
+   "alt_m": 45,
+   "battery_pct": 73.6,
+   "wind_mps": 5.4,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 211,
+  "timestamp": "2026-12-10T14:46:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 64.6,
+   "y_m": -14.9,
+   "lat": 18.559866,
+   "lon": 73.900613,
+   "alt_m": 45,
+   "battery_pct": 72.4,
+   "wind_mps": 3.4,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 212,
+  "timestamp": "2026-12-10T14:48:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 146.5,
+   "y_m": 21.4,
+   "lat": 18.560192,
+   "lon": 73.901388,
+   "alt_m": 45,
+   "battery_pct": 71.2,
+   "wind_mps": 2.7,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 213,
+  "timestamp": "2026-12-10T14:50:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 145.8,
+   "y_m": 14.5,
+   "lat": 18.56013,
+   "lon": 73.901381,
+   "alt_m": 45,
+   "battery_pct": 70.0,
+   "wind_mps": 5.3,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 214,
+  "timestamp": "2026-12-10T14:52:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -1.7,
+   "y_m": 110.8,
+   "lat": 18.560995,
+   "lon": 73.899984,
+   "alt_m": 45,
+   "battery_pct": 68.8,
+   "wind_mps": 5.4,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 215,
+  "timestamp": "2026-12-10T14:54:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -115.4,
+   "y_m": -75.9,
+   "lat": 18.559318,
+   "lon": 73.898907,
+   "alt_m": 45,
+   "battery_pct": 67.6,
+   "wind_mps": 4.4,
+   "heading_deg": 205
+  }
+ },
+ {
+  "frame_id": 216,
+  "timestamp": "2026-12-10T14:56:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -121.3,
+   "y_m": -80.5,
+   "lat": 18.559277,
+   "lon": 73.89885,
+   "alt_m": 45,
+   "battery_pct": 66.4,
+   "wind_mps": 5.0,
+   "heading_deg": 195
+  }
+ },
+ {
+  "frame_id": 217,
+  "timestamp": "2026-12-10T14:58:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 37.7,
+   "y_m": -78.0,
+   "lat": 18.559299,
+   "lon": 73.900357,
+   "alt_m": 45,
+   "battery_pct": 65.2,
+   "wind_mps": 3.4,
+   "heading_deg": 235
+  }
+ },
+ {
+  "frame_id": 218,
+  "timestamp": "2026-12-10T15:00:00",
+  "description": "Blue Ford F150 pickup truck exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -120.6,
+   "y_m": -80.7,
+   "lat": 18.559275,
+   "lon": 73.898857,
+   "alt_m": 45,
+   "battery_pct": 64.0,
+   "wind_mps": 2.1,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 219,
+  "timestamp": "2026-12-10T15:02:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 111.8,
+   "y_m": -81.8,
+   "lat": 18.559265,
+   "lon": 73.90106,
+   "alt_m": 45,
+   "battery_pct": 62.8,
+   "wind_mps": 4.7,
+   "heading_deg": 290
+  }
+ },
+ {
+  "frame_id": 220,
+  "timestamp": "2026-12-10T15:04:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 73.7,
+   "y_m": -21.2,
+   "lat": 18.55981,
+   "lon": 73.900699,
+   "alt_m": 45,
+   "battery_pct": 61.6,
+   "wind_mps": 2.2,
+   "heading_deg": 225
+  }
+ },
+ {
+  "frame_id": 221,
+  "timestamp": "2026-12-10T15:06:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 143.4,
+   "y_m": 23.6,
+   "lat": 18.560212,
+   "lon": 73.901359,
+   "alt_m": 45,
+   "battery_pct": 60.4,
+   "wind_mps": 3.8,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 222,
+  "timestamp": "2026-12-10T15:08:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 146.6,
+   "y_m": 15.0,
+   "lat": 18.560135,
+   "lon": 73.90139,
+   "alt_m": 45,
+   "battery_pct": 59.2,
+   "wind_mps": 4.6,
+   "heading_deg": 325
+  }
+ },
+ {
+  "frame_id": 223,
+  "timestamp": "2026-12-10T15:10:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -5.3,
+   "y_m": 115.0,
+   "lat": 18.561033,
+   "lon": 73.899949,
+   "alt_m": 45,
+   "battery_pct": 58.0,
+   "wind_mps": 3.3,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 224,
+  "timestamp": "2026-12-10T15:12:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -115.7,
+   "y_m": -74.0,
+   "lat": 18.559335,
+   "lon": 73.898903,
+   "alt_m": 45,
+   "battery_pct": 56.8,
+   "wind_mps": 4.6,
+   "heading_deg": 70
+  }
+ },
+ {
+  "frame_id": 225,
+  "timestamp": "2026-12-10T15:14:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -124.4,
+   "y_m": -75.4,
+   "lat": 18.559323,
+   "lon": 73.898821,
+   "alt_m": 45,
+   "battery_pct": 55.6,
+   "wind_mps": 3.0,
+   "heading_deg": 105
+  }
+ },
+ {
+  "frame_id": 226,
+  "timestamp": "2026-12-10T15:16:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 34.8,
+   "y_m": -76.8,
+   "lat": 18.55931,
+   "lon": 73.90033,
+   "alt_m": 45,
+   "battery_pct": 54.4,
+   "wind_mps": 4.6,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 227,
+  "timestamp": "2026-12-10T15:18:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 119.8,
+   "y_m": -87.7,
+   "lat": 18.559212,
+   "lon": 73.901135,
+   "alt_m": 45,
+   "battery_pct": 53.2,
+   "wind_mps": 4.9,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 228,
+  "timestamp": "2026-12-10T15:20:00",
+  "description": "Thin grey smoke rising near the fuel storage tanks",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 112.0,
+   "y_m": -79.4,
+   "lat": 18.559286,
+   "lon": 73.901062,
+   "alt_m": 45,
+   "battery_pct": 52.0,
+   "wind_mps": 3.7,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 229,
+  "timestamp": "2026-12-10T15:21:00",
+  "description": "Smoke near the fuel storage tanks increasing, no people visible",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 116.4,
+   "y_m": -88.2,
+   "lat": 18.559208,
+   "lon": 73.901103,
+   "alt_m": 45,
+   "battery_pct": 51.4,
+   "wind_mps": 3.3,
+   "heading_deg": 125
+  }
+ },
+ {
+  "frame_id": 230,
+  "timestamp": "2026-12-10T15:22:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 68.8,
+   "y_m": -18.4,
+   "lat": 18.559835,
+   "lon": 73.900652,
+   "alt_m": 45,
+   "battery_pct": 50.8,
+   "wind_mps": 3.0,
+   "heading_deg": 205
+  }
+ },
+ {
+  "frame_id": 231,
+  "timestamp": "2026-12-10T15:24:00",
+  "description": "Worker in orange hi-vis vest using a fire extinguisher at the fuel storage tanks",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 119.7,
+   "y_m": -89.0,
+   "lat": 18.559201,
+   "lon": 73.901135,
+   "alt_m": 45,
+   "battery_pct": 49.6,
+   "wind_mps": 4.7,
+   "heading_deg": 70
+  }
+ },
+ {
+  "frame_id": 232,
+  "timestamp": "2026-12-10T15:26:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 146.6,
+   "y_m": 18.3,
+   "lat": 18.560165,
+   "lon": 73.90139,
+   "alt_m": 45,
+   "battery_pct": 48.4,
+   "wind_mps": 5.1,
+   "heading_deg": 355
+  }
+ },
+ {
+  "frame_id": 233,
+  "timestamp": "2026-12-10T15:28:00",
+  "description": "Fuel storage area clear, no smoke visible",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 115.3,
+   "y_m": -82.7,
+   "lat": 18.559257,
+   "lon": 73.901092,
+   "alt_m": 45,
+   "battery_pct": 47.2,
+   "wind_mps": 5.1,
+   "heading_deg": 160
+  }
+ },
+ {
+  "frame_id": 234,
+  "timestamp": "2026-12-10T15:30:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -118.4,
+   "y_m": -81.3,
+   "lat": 18.55927,
+   "lon": 73.898878,
+   "alt_m": 45,
+   "battery_pct": 46.0,
+   "wind_mps": 4.8,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 235,
+  "timestamp": "2026-12-10T15:32:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -114.1,
+   "y_m": -79.1,
+   "lat": 18.55929,
+   "lon": 73.898919,
+   "alt_m": 45,
+   "battery_pct": 44.8,
+   "wind_mps": 3.3,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 236,
+  "timestamp": "2026-12-10T15:34:00",
+  "description": "Garage forecourt empty",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 36.8,
+   "y_m": -73.6,
+   "lat": 18.559339,
+   "lon": 73.900348,
+   "alt_m": 45,
+   "battery_pct": 43.6,
+   "wind_mps": 5.4,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 237,
+  "timestamp": "2026-12-10T15:36:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 112.7,
+   "y_m": -79.4,
+   "lat": 18.559287,
+   "lon": 73.901068,
+   "alt_m": 45,
+   "battery_pct": 42.4,
+   "wind_mps": 5.0,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 238,
+  "timestamp": "2026-12-10T15:38:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 118.0,
+   "y_m": -88.3,
+   "lat": 18.559206,
+   "lon": 73.901118,
+   "alt_m": 45,
+   "battery_pct": 41.2,
+   "wind_mps": 3.0,
+   "heading_deg": 275
+  }
+ },
+ {
+  "frame_id": 239,
+  "timestamp": "2026-12-10T15:40:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 70.2,
+   "y_m": -15.3,
+   "lat": 18.559863,
+   "lon": 73.900665,
+   "alt_m": 45,
+   "battery_pct": 40.0,
+   "wind_mps": 2.5,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 240,
+  "timestamp": "2026-12-10T15:42:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 139.3,
+   "y_m": 14.0,
+   "lat": 18.560126,
+   "lon": 73.90132,
+   "alt_m": 45,
+   "battery_pct": 38.8,
+   "wind_mps": 3.2,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 241,
+  "timestamp": "2026-12-10T15:44:00",
+  "description": "East fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 145.4,
+   "y_m": 19.0,
+   "lat": 18.56017,
+   "lon": 73.901378,
+   "alt_m": 45,
+   "battery_pct": 37.6,
+   "wind_mps": 3.1,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 242,
+  "timestamp": "2026-12-10T15:46:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -1.6,
+   "y_m": 118.9,
+   "lat": 18.561068,
+   "lon": 73.899985,
+   "alt_m": 45,
+   "battery_pct": 36.4,
+   "wind_mps": 2.6,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 243,
+  "timestamp": "2026-12-10T15:48:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -117.5,
+   "y_m": -80.6,
+   "lat": 18.559276,
+   "lon": 73.898886,
+   "alt_m": 45,
+   "battery_pct": 35.2,
+   "wind_mps": 2.2,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 244,
+  "timestamp": "2026-12-10T15:50:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -116.6,
+   "y_m": -81.2,
+   "lat": 18.559271,
+   "lon": 73.898895,
+   "alt_m": 45,
+   "battery_pct": 34.0,
+   "wind_mps": 2.9,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 245,
+  "timestamp": "2026-12-10T15:52:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 41.7,
+   "y_m": -74.3,
+   "lat": 18.559333,
+   "lon": 73.900396,
+   "alt_m": 45,
+   "battery_pct": 32.8,
+   "wind_mps": 3.2,
+   "heading_deg": 280
+  }
+ },
+ {
+  "frame_id": 246,
+  "timestamp": "2026-12-10T15:54:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 112.0,
+   "y_m": -80.2,
+   "lat": 18.55928,
+   "lon": 73.901061,
+   "alt_m": 45,
+   "battery_pct": 31.6,
+   "wind_mps": 2.2,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 247,
+  "timestamp": "2026-12-10T15:56:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 113.9,
+   "y_m": -88.1,
+   "lat": 18.559208,
+   "lon": 73.901079,
+   "alt_m": 45,
+   "battery_pct": 30.4,
+   "wind_mps": 2.2,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 248,
+  "timestamp": "2026-12-10T15:58:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "loading_dock",
+   "x_m": 71.4,
+   "y_m": -18.1,
+   "lat": 18.559837,
+   "lon": 73.900676,
+   "alt_m": 45,
+   "battery_pct": 29.2,
+   "wind_mps": 2.7,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 249,
+  "timestamp": "2026-12-10T16:00:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 145.2,
+   "y_m": 21.7,
+   "lat": 18.560195,
+   "lon": 73.901376,
+   "alt_m": 45,
+   "battery_pct": 28.0,
+   "wind_mps": 4.3,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 250,
+  "timestamp": "2026-12-10T16:02:00",
+  "description": "East perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_east",
+   "x_m": 145.1,
+   "y_m": 14.8,
+   "lat": 18.560133,
+   "lon": 73.901375,
+   "alt_m": 45,
+   "battery_pct": 26.8,
+   "wind_mps": 4.2,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 251,
+  "timestamp": "2026-12-10T16:04:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "perimeter_north",
+   "x_m": -1.5,
+   "y_m": 114.2,
+   "lat": 18.561026,
+   "lon": 73.899986,
+   "alt_m": 45,
+   "battery_pct": 25.6,
+   "wind_mps": 5.2,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 252,
+  "timestamp": "2026-12-10T16:06:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -118.1,
+   "y_m": -83.9,
+   "lat": 18.559246,
+   "lon": 73.898881,
+   "alt_m": 45,
+   "battery_pct": 24.4,
+   "wind_mps": 5.5,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 253,
+  "timestamp": "2026-12-10T16:08:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "main_gate",
+   "x_m": -118.3,
+   "y_m": -84.5,
+   "lat": 18.559241,
+   "lon": 73.898879,
+   "alt_m": 45,
+   "battery_pct": 23.2,
+   "wind_mps": 5.1,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 254,
+  "timestamp": "2026-12-10T16:10:00",
+  "description": "Garage shutter closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "garage",
+   "x_m": 37.2,
+   "y_m": -74.4,
+   "lat": 18.559332,
+   "lon": 73.900352,
+   "alt_m": 45,
+   "battery_pct": 22.0,
+   "wind_mps": 3.5,
+   "heading_deg": 330
+  }
+ },
+ {
+  "frame_id": 255,
+  "timestamp": "2026-12-10T16:12:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 112.5,
+   "y_m": -79.9,
+   "lat": 18.559283,
+   "lon": 73.901066,
+   "alt_m": 45,
+   "battery_pct": 20.8,
+   "wind_mps": 5.1,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 256,
+  "timestamp": "2026-12-10T16:14:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "fuel_storage",
+   "x_m": 111.0,
+   "y_m": -80.1,
+   "lat": 18.55928,
+   "lon": 73.901052,
+   "alt_m": 45,
+   "battery_pct": 19.6,
+   "wind_mps": 4.9,
+   "heading_deg": 125
+  }
+ },
+ {
+  "frame_id": 257,
+  "timestamp": "2026-12-10T16:16:00",
+  "description": "Drone returning to dock on low battery",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Afternoon extended patrol",
+   "zone": "dock",
+   "x_m": 5.3,
+   "y_m": 3.0,
+   "lat": 18.560027,
+   "lon": 73.900051,
+   "alt_m": 8,
+   "battery_pct": 18.4,
+   "wind_mps": 3.1,
+   "heading_deg": 245
+  }
+ },
+ {
+  "frame_id": 258,
+  "timestamp": "2026-12-10T17:30:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -118.8,
+   "y_m": -81.4,
+   "lat": 18.559268,
+   "lon": 73.898874,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 5.0,
+   "heading_deg": 340
+  }
+ },
+ {
+  "frame_id": 259,
+  "timestamp": "2026-12-10T17:31:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -120.3,
+   "y_m": -79.6,
+   "lat": 18.559285,
+   "lon": 73.89886,
+   "alt_m": 45,
+   "battery_pct": 99.7,
+   "wind_mps": 2.0,
+   "heading_deg": 15
+  }
+ },
+ {
+  "frame_id": 260,
+  "timestamp": "2026-12-10T17:32:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -114.5,
+   "y_m": -83.2,
+   "lat": 18.559253,
+   "lon": 73.898915,
+   "alt_m": 45,
+   "battery_pct": 99.4,
+   "wind_mps": 5.1,
+   "heading_deg": 135
+  }
+ },
+ {
+  "frame_id": 261,
+  "timestamp": "2026-12-10T17:33:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -58.5,
+   "y_m": -65.1,
+   "lat": 18.559416,
+   "lon": 73.899445,
+   "alt_m": 45,
+   "battery_pct": 99.1,
+   "wind_mps": 5.2,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 262,
+  "timestamp": "2026-12-10T17:34:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -65.7,
+   "y_m": -64.7,
+   "lat": 18.559419,
+   "lon": 73.899378,
+   "alt_m": 45,
+   "battery_pct": 98.8,
+   "wind_mps": 5.3,
+   "heading_deg": 220
+  }
+ },
+ {
+  "frame_id": 263,
+  "timestamp": "2026-12-10T17:35:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -57.6,
+   "y_m": -65.6,
+   "lat": 18.55941,
+   "lon": 73.899454,
+   "alt_m": 45,
+   "battery_pct": 98.5,
+   "wind_mps": 2.5,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 264,
+  "timestamp": "2026-12-10T17:36:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 42.8,
+   "y_m": 19.8,
+   "lat": 18.560178,
+   "lon": 73.900406,
+   "alt_m": 45,
+   "battery_pct": 98.2,
+   "wind_mps": 4.1,
+   "heading_deg": 230
+  }
+ },
+ {
+  "frame_id": 265,
+  "timestamp": "2026-12-10T17:37:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 43.8,
+   "y_m": 28.8,
+   "lat": 18.560259,
+   "lon": 73.900415,
+   "alt_m": 45,
+   "battery_pct": 97.9,
+   "wind_mps": 5.1,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 266,
+  "timestamp": "2026-12-10T17:38:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 35.3,
+   "y_m": 21.5,
+   "lat": 18.560193,
+   "lon": 73.900334,
+   "alt_m": 45,
+   "battery_pct": 97.6,
+   "wind_mps": 2.4,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 267,
+  "timestamp": "2026-12-10T17:39:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 3.9,
+   "y_m": 116.6,
+   "lat": 18.561047,
+   "lon": 73.900037,
+   "alt_m": 45,
+   "battery_pct": 97.3,
+   "wind_mps": 3.0,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 268,
+  "timestamp": "2026-12-10T17:40:00",
+  "description": "Blue Ford F150 pickup truck entering through the main gate, plate MH12FB1501",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -124.4,
+   "y_m": -76.5,
+   "lat": 18.559313,
+   "lon": 73.898821,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.3,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 269,
+  "timestamp": "2026-12-10T17:41:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -2.0,
+   "y_m": 112.1,
+   "lat": 18.561007,
+   "lon": 73.899981,
+   "alt_m": 45,
+   "battery_pct": 96.7,
+   "wind_mps": 3.2,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 270,
+  "timestamp": "2026-12-10T17:42:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -117.4,
+   "y_m": -81.6,
+   "lat": 18.559267,
+   "lon": 73.898887,
+   "alt_m": 45,
+   "battery_pct": 96.4,
+   "wind_mps": 3.1,
+   "heading_deg": 320
+  }
+ },
+ {
+  "frame_id": 271,
+  "timestamp": "2026-12-10T17:43:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -115.8,
+   "y_m": -78.6,
+   "lat": 18.559294,
+   "lon": 73.898903,
+   "alt_m": 45,
+   "battery_pct": 96.1,
+   "wind_mps": 2.1,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 272,
+  "timestamp": "2026-12-10T17:44:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -120.8,
+   "y_m": -76.7,
+   "lat": 18.559311,
+   "lon": 73.898856,
+   "alt_m": 45,
+   "battery_pct": 95.8,
+   "wind_mps": 3.2,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 273,
+  "timestamp": "2026-12-10T17:45:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -57.4,
+   "y_m": -56.1,
+   "lat": 18.559496,
+   "lon": 73.899456,
+   "alt_m": 45,
+   "battery_pct": 95.5,
+   "wind_mps": 4.0,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 274,
+  "timestamp": "2026-12-10T17:46:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -60.8,
+   "y_m": -59.7,
+   "lat": 18.559464,
+   "lon": 73.899424,
+   "alt_m": 45,
+   "battery_pct": 95.2,
+   "wind_mps": 3.0,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 275,
+  "timestamp": "2026-12-10T17:47:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -61.8,
+   "y_m": -64.9,
+   "lat": 18.559417,
+   "lon": 73.899414,
+   "alt_m": 45,
+   "battery_pct": 94.9,
+   "wind_mps": 4.4,
+   "heading_deg": 115
+  }
+ },
+ {
+  "frame_id": 276,
+  "timestamp": "2026-12-10T17:48:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 41.1,
+   "y_m": 30.5,
+   "lat": 18.560274,
+   "lon": 73.90039,
+   "alt_m": 45,
+   "battery_pct": 94.6,
+   "wind_mps": 3.8,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 277,
+  "timestamp": "2026-12-10T17:49:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 43.8,
+   "y_m": 30.3,
+   "lat": 18.560272,
+   "lon": 73.900415,
+   "alt_m": 45,
+   "battery_pct": 94.3,
+   "wind_mps": 2.8,
+   "heading_deg": 105
+  }
+ },
+ {
+  "frame_id": 278,
+  "timestamp": "2026-12-10T17:50:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 45.3,
+   "y_m": 28.2,
+   "lat": 18.560253,
+   "lon": 73.900429,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 3.7,
+   "heading_deg": 355
+  }
+ },
+ {
+  "frame_id": 279,
+  "timestamp": "2026-12-10T17:51:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 1.5,
+   "y_m": 113.3,
+   "lat": 18.561017,
+   "lon": 73.900015,
+   "alt_m": 45,
+   "battery_pct": 93.7,
+   "wind_mps": 3.4,
+   "heading_deg": 250
+  }
+ },
+ {
+  "frame_id": 280,
+  "timestamp": "2026-12-10T17:52:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -0.9,
+   "y_m": 116.8,
+   "lat": 18.561049,
+   "lon": 73.899991,
+   "alt_m": 45,
+   "battery_pct": 93.4,
+   "wind_mps": 3.3,
+   "heading_deg": 190
+  }
+ },
+ {
+  "frame_id": 281,
+  "timestamp": "2026-12-10T17:53:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -0.9,
+   "y_m": 115.5,
+   "lat": 18.561038,
+   "lon": 73.899992,
+   "alt_m": 45,
+   "battery_pct": 93.1,
+   "wind_mps": 2.6,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 282,
+  "timestamp": "2026-12-10T17:54:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -124.5,
+   "y_m": -78.9,
+   "lat": 18.559291,
+   "lon": 73.89882,
+   "alt_m": 45,
+   "battery_pct": 92.8,
+   "wind_mps": 4.4,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 283,
+  "timestamp": "2026-12-10T17:55:00",
+  "description": "Red Honda Civic exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -121.8,
+   "y_m": -82.1,
+   "lat": 18.559263,
+   "lon": 73.898846,
+   "alt_m": 45,
+   "battery_pct": 92.5,
+   "wind_mps": 2.5,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 284,
+  "timestamp": "2026-12-10T17:56:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -119.4,
+   "y_m": -82.1,
+   "lat": 18.559262,
+   "lon": 73.898869,
+   "alt_m": 45,
+   "battery_pct": 92.2,
+   "wind_mps": 3.6,
+   "heading_deg": 160
+  }
+ },
+ {
+  "frame_id": 285,
+  "timestamp": "2026-12-10T17:57:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -64.5,
+   "y_m": -60.5,
+   "lat": 18.559457,
+   "lon": 73.899389,
+   "alt_m": 45,
+   "battery_pct": 91.9,
+   "wind_mps": 5.1,
+   "heading_deg": 150
+  }
+ },
+ {
+  "frame_id": 286,
+  "timestamp": "2026-12-10T17:58:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -62.8,
+   "y_m": -56.9,
+   "lat": 18.559488,
+   "lon": 73.899405,
+   "alt_m": 45,
+   "battery_pct": 91.6,
+   "wind_mps": 4.9,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 287,
+  "timestamp": "2026-12-10T17:59:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -54.3,
+   "y_m": -57.3,
+   "lat": 18.559485,
+   "lon": 73.899485,
+   "alt_m": 45,
+   "battery_pct": 91.3,
+   "wind_mps": 4.1,
+   "heading_deg": 220
+  }
+ },
+ {
+  "frame_id": 288,
+  "timestamp": "2026-12-10T18:00:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 36.8,
+   "y_m": 30.5,
+   "lat": 18.560274,
+   "lon": 73.900349,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 2.9,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 289,
+  "timestamp": "2026-12-10T18:01:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 45.5,
+   "y_m": 20.2,
+   "lat": 18.560182,
+   "lon": 73.900432,
+   "alt_m": 45,
+   "battery_pct": 90.7,
+   "wind_mps": 3.3,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 290,
+  "timestamp": "2026-12-10T18:02:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 42.8,
+   "y_m": 24.2,
+   "lat": 18.560218,
+   "lon": 73.900406,
+   "alt_m": 45,
+   "battery_pct": 90.4,
+   "wind_mps": 2.7,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 291,
+  "timestamp": "2026-12-10T18:03:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -3.5,
+   "y_m": 113.7,
+   "lat": 18.561021,
+   "lon": 73.899967,
+   "alt_m": 45,
+   "battery_pct": 90.1,
+   "wind_mps": 2.1,
+   "heading_deg": 255
+  }
+ },
+ {
+  "frame_id": 292,
+  "timestamp": "2026-12-10T18:04:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 2.3,
+   "y_m": 115.0,
+   "lat": 18.561033,
+   "lon": 73.900022,
+   "alt_m": 45,
+   "battery_pct": 89.8,
+   "wind_mps": 4.2,
+   "heading_deg": 295
+  }
+ },
+ {
+  "frame_id": 293,
+  "timestamp": "2026-12-10T18:05:00",
+  "description": "Silver Toyota Corolla exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -125.7,
+   "y_m": -82.9,
+   "lat": 18.559255,
+   "lon": 73.898809,
+   "alt_m": 45,
+   "battery_pct": 89.5,
+   "wind_mps": 4.6,
+   "heading_deg": 0
+  }
+ },
+ {
+  "frame_id": 294,
+  "timestamp": "2026-12-10T18:06:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -123.1,
+   "y_m": -75.8,
+   "lat": 18.559319,
+   "lon": 73.898834,
+   "alt_m": 45,
+   "battery_pct": 89.2,
+   "wind_mps": 4.5,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 295,
+  "timestamp": "2026-12-10T18:07:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -118.0,
+   "y_m": -78.2,
+   "lat": 18.559298,
+   "lon": 73.898882,
+   "alt_m": 45,
+   "battery_pct": 88.9,
+   "wind_mps": 5.1,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 296,
+  "timestamp": "2026-12-10T18:08:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -123.8,
+   "y_m": -84.5,
+   "lat": 18.559241,
+   "lon": 73.898827,
+   "alt_m": 45,
+   "battery_pct": 88.6,
+   "wind_mps": 3.5,
+   "heading_deg": 165
+  }
+ },
+ {
+  "frame_id": 297,
+  "timestamp": "2026-12-10T18:09:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -55.3,
+   "y_m": -63.1,
+   "lat": 18.559433,
+   "lon": 73.899476,
+   "alt_m": 45,
+   "battery_pct": 88.3,
+   "wind_mps": 3.4,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 298,
+  "timestamp": "2026-12-10T18:10:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -55.8,
+   "y_m": -60.2,
+   "lat": 18.559459,
+   "lon": 73.899471,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 2.1,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 299,
+  "timestamp": "2026-12-10T18:11:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -55.3,
+   "y_m": -62.1,
+   "lat": 18.559442,
+   "lon": 73.899476,
+   "alt_m": 45,
+   "battery_pct": 87.7,
+   "wind_mps": 2.0,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 300,
+  "timestamp": "2026-12-10T18:12:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 34.5,
+   "y_m": 25.5,
+   "lat": 18.560229,
+   "lon": 73.900327,
+   "alt_m": 45,
+   "battery_pct": 87.4,
+   "wind_mps": 2.6,
+   "heading_deg": 125
+  }
+ },
+ {
+  "frame_id": 301,
+  "timestamp": "2026-12-10T18:13:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 35.2,
+   "y_m": 25.9,
+   "lat": 18.560233,
+   "lon": 73.900334,
+   "alt_m": 45,
+   "battery_pct": 87.1,
+   "wind_mps": 3.9,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 302,
+  "timestamp": "2026-12-10T18:14:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 41.7,
+   "y_m": 28.9,
+   "lat": 18.56026,
+   "lon": 73.900395,
+   "alt_m": 45,
+   "battery_pct": 86.8,
+   "wind_mps": 3.8,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 303,
+  "timestamp": "2026-12-10T18:15:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -3.5,
+   "y_m": 117.2,
+   "lat": 18.561053,
+   "lon": 73.899967,
+   "alt_m": 45,
+   "battery_pct": 86.5,
+   "wind_mps": 3.4,
+   "heading_deg": 75
+  }
+ },
+ {
+  "frame_id": 304,
+  "timestamp": "2026-12-10T18:16:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 1.7,
+   "y_m": 112.0,
+   "lat": 18.561006,
+   "lon": 73.900016,
+   "alt_m": 45,
+   "battery_pct": 86.2,
+   "wind_mps": 3.3,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 305,
+  "timestamp": "2026-12-10T18:17:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -5.1,
+   "y_m": 120.0,
+   "lat": 18.561078,
+   "lon": 73.899952,
+   "alt_m": 45,
+   "battery_pct": 85.9,
+   "wind_mps": 4.2,
+   "heading_deg": 225
+  }
+ },
+ {
+  "frame_id": 306,
+  "timestamp": "2026-12-10T18:18:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -122.8,
+   "y_m": -83.3,
+   "lat": 18.559252,
+   "lon": 73.898836,
+   "alt_m": 45,
+   "battery_pct": 85.6,
+   "wind_mps": 4.6,
+   "heading_deg": 335
+  }
+ },
+ {
+  "frame_id": 307,
+  "timestamp": "2026-12-10T18:19:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -114.1,
+   "y_m": -74.5,
+   "lat": 18.559331,
+   "lon": 73.898919,
+   "alt_m": 45,
+   "battery_pct": 85.3,
+   "wind_mps": 3.6,
+   "heading_deg": 105
+  }
+ },
+ {
+  "frame_id": 308,
+  "timestamp": "2026-12-10T18:20:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -114.8,
+   "y_m": -85.2,
+   "lat": 18.559235,
+   "lon": 73.898912,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 4.8,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 309,
+  "timestamp": "2026-12-10T18:21:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -58.3,
+   "y_m": -57.4,
+   "lat": 18.559485,
+   "lon": 73.899448,
+   "alt_m": 45,
+   "battery_pct": 84.7,
+   "wind_mps": 4.9,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 310,
+  "timestamp": "2026-12-10T18:22:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -58.0,
+   "y_m": -56.0,
+   "lat": 18.559497,
+   "lon": 73.89945,
+   "alt_m": 45,
+   "battery_pct": 84.4,
+   "wind_mps": 4.8,
+   "heading_deg": 260
+  }
+ },
+ {
+  "frame_id": 311,
+  "timestamp": "2026-12-10T18:23:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -54.0,
+   "y_m": -56.9,
+   "lat": 18.559489,
+   "lon": 73.899488,
+   "alt_m": 45,
+   "battery_pct": 84.1,
+   "wind_mps": 4.3,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 312,
+  "timestamp": "2026-12-10T18:24:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 43.4,
+   "y_m": 21.8,
+   "lat": 18.560196,
+   "lon": 73.900411,
+   "alt_m": 45,
+   "battery_pct": 83.8,
+   "wind_mps": 4.5,
+   "heading_deg": 160
+  }
+ },
+ {
+  "frame_id": 313,
+  "timestamp": "2026-12-10T18:25:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 42.1,
+   "y_m": 24.8,
+   "lat": 18.560223,
+   "lon": 73.900399,
+   "alt_m": 45,
+   "battery_pct": 83.5,
+   "wind_mps": 4.8,
+   "heading_deg": 175
+  }
+ },
+ {
+  "frame_id": 314,
+  "timestamp": "2026-12-10T18:26:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 36.9,
+   "y_m": 22.6,
+   "lat": 18.560203,
+   "lon": 73.90035,
+   "alt_m": 45,
+   "battery_pct": 83.2,
+   "wind_mps": 3.7,
+   "heading_deg": 270
+  }
+ },
+ {
+  "frame_id": 315,
+  "timestamp": "2026-12-10T18:27:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 1.9,
+   "y_m": 113.3,
+   "lat": 18.561018,
+   "lon": 73.900018,
+   "alt_m": 45,
+   "battery_pct": 82.9,
+   "wind_mps": 5.3,
+   "heading_deg": 245
+  }
+ },
+ {
+  "frame_id": 316,
+  "timestamp": "2026-12-10T18:28:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -5.0,
+   "y_m": 115.8,
+   "lat": 18.56104,
+   "lon": 73.899953,
+   "alt_m": 45,
+   "battery_pct": 82.6,
+   "wind_mps": 3.1,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 317,
+  "timestamp": "2026-12-10T18:29:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 1.6,
+   "y_m": 109.2,
+   "lat": 18.560981,
+   "lon": 73.900015,
+   "alt_m": 45,
+   "battery_pct": 82.3,
+   "wind_mps": 2.0,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 318,
+  "timestamp": "2026-12-10T18:30:00",
+  "description": "Roof area clear, strong gusts moving loose sheeting",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 41.9,
+   "y_m": 22.0,
+   "lat": 18.560198,
+   "lon": 73.900397,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 13.5,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 319,
+  "timestamp": "2026-12-10T18:31:00",
+  "description": "Roof area clear, loose sheeting flapping in wind",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 44.3,
+   "y_m": 21.2,
+   "lat": 18.560191,
+   "lon": 73.900419,
+   "alt_m": 45,
+   "battery_pct": 81.7,
+   "wind_mps": 14.2,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 320,
+  "timestamp": "2026-12-10T18:32:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -3.5,
+   "y_m": 113.8,
+   "lat": 18.561023,
+   "lon": 73.899967,
+   "alt_m": 17,
+   "battery_pct": 81.4,
+   "wind_mps": 13.1,
+   "heading_deg": 55
+  }
+ },
+ {
+  "frame_id": 321,
+  "timestamp": "2026-12-10T18:33:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -63.6,
+   "y_m": -57.7,
+   "lat": 18.559482,
+   "lon": 73.899397,
+   "alt_m": 45,
+   "battery_pct": 81.1,
+   "wind_mps": 3.9,
+   "heading_deg": 280
+  }
+ },
+ {
+  "frame_id": 322,
+  "timestamp": "2026-12-10T18:34:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -59.3,
+   "y_m": -62.8,
+   "lat": 18.559436,
+   "lon": 73.899438,
+   "alt_m": 45,
+   "battery_pct": 80.8,
+   "wind_mps": 2.8,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 323,
+  "timestamp": "2026-12-10T18:35:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -60.1,
+   "y_m": -65.3,
+   "lat": 18.559413,
+   "lon": 73.899431,
+   "alt_m": 45,
+   "battery_pct": 80.5,
+   "wind_mps": 3.6,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 324,
+  "timestamp": "2026-12-10T18:36:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 37.0,
+   "y_m": 21.0,
+   "lat": 18.560188,
+   "lon": 73.90035,
+   "alt_m": 45,
+   "battery_pct": 80.2,
+   "wind_mps": 4.1,
+   "heading_deg": 0
+  }
+ },
+ {
+  "frame_id": 325,
+  "timestamp": "2026-12-10T18:37:00",
+  "description": "Warehouse roof clear, solar panels intact",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 44.1,
+   "y_m": 24.6,
+   "lat": 18.560221,
+   "lon": 73.900418,
+   "alt_m": 45,
+   "battery_pct": 79.9,
+   "wind_mps": 4.0,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 326,
+  "timestamp": "2026-12-10T18:38:00",
+  "description": "Roof area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "warehouse_roof",
+   "x_m": 38.5,
+   "y_m": 24.0,
+   "lat": 18.560216,
+   "lon": 73.900365,
+   "alt_m": 45,
+   "battery_pct": 79.6,
+   "wind_mps": 5.4,
+   "heading_deg": 45
+  }
+ },
+ {
+  "frame_id": 327,
+  "timestamp": "2026-12-10T18:39:00",
+  "description": "North perimeter fence intact, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": 1.6,
+   "y_m": 116.6,
+   "lat": 18.561048,
+   "lon": 73.900016,
+   "alt_m": 45,
+   "battery_pct": 79.3,
+   "wind_mps": 2.1,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 328,
+  "timestamp": "2026-12-10T18:40:00",
+  "description": "Blue Ford F150 pickup truck exiting through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -117.8,
+   "y_m": -74.8,
+   "lat": 18.559328,
+   "lon": 73.898884,
+   "alt_m": 45,
+   "battery_pct": 79.0,
+   "wind_mps": 3.2,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 329,
+  "timestamp": "2026-12-10T18:41:00",
+  "description": "North fence line clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "perimeter_north",
+   "x_m": -0.2,
+   "y_m": 119.8,
+   "lat": 18.561076,
+   "lon": 73.899998,
+   "alt_m": 45,
+   "battery_pct": 78.7,
+   "wind_mps": 2.1,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 330,
+  "timestamp": "2026-12-10T18:42:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -124.5,
+   "y_m": -84.9,
+   "lat": 18.559238,
+   "lon": 73.89882,
+   "alt_m": 45,
+   "battery_pct": 78.4,
+   "wind_mps": 4.3,
+   "heading_deg": 215
+  }
+ },
+ {
+  "frame_id": 331,
+  "timestamp": "2026-12-10T18:43:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -116.7,
+   "y_m": -79.4,
+   "lat": 18.559287,
+   "lon": 73.898895,
+   "alt_m": 45,
+   "battery_pct": 78.1,
+   "wind_mps": 5.2,
+   "heading_deg": 180
+  }
+ },
+ {
+  "frame_id": 332,
+  "timestamp": "2026-12-10T18:44:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "main_gate",
+   "x_m": -121.9,
+   "y_m": -83.0,
+   "lat": 18.559255,
+   "lon": 73.898845,
+   "alt_m": 45,
+   "battery_pct": 77.8,
+   "wind_mps": 2.2,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 333,
+  "timestamp": "2026-12-10T18:45:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Evening patrol",
+   "zone": "parking_lot",
+   "x_m": -61.7,
+   "y_m": -60.1,
+   "lat": 18.55946,
+   "lon": 73.899415,
+   "alt_m": 45,
+   "battery_pct": 77.5,
+   "wind_mps": 3.2,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 334,
+  "timestamp": "2026-12-10T22:00:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -121.9,
+   "y_m": -83.6,
+   "lat": 18.559249,
+   "lon": 73.898845,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 3.7,
+   "heading_deg": 75
+  }
+ },
+ {
+  "frame_id": 335,
+  "timestamp": "2026-12-10T22:01:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -123.7,
+   "y_m": -77.4,
+   "lat": 18.559304,
+   "lon": 73.898828,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 2.4,
+   "heading_deg": 55
+  }
+ },
+ {
+  "frame_id": 336,
+  "timestamp": "2026-12-10T22:02:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -121.2,
+   "y_m": -79.3,
+   "lat": 18.559287,
+   "lon": 73.898851,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 3.4,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 337,
+  "timestamp": "2026-12-10T22:03:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.4,
+   "y_m": -65.9,
+   "lat": 18.559408,
+   "lon": 73.899409,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 2.7,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 338,
+  "timestamp": "2026-12-10T22:04:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -56.5,
+   "y_m": -55.1,
+   "lat": 18.559505,
+   "lon": 73.899464,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 4.1,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 339,
+  "timestamp": "2026-12-10T22:05:00",
+  "description": "Main gate left open, no guard present",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -118.5,
+   "y_m": -77.6,
+   "lat": 18.559303,
+   "lon": 73.898877,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 4.1,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 340,
+  "timestamp": "2026-12-10T22:06:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -30.5,
+   "y_m": -23.4,
+   "lat": 18.55979,
+   "lon": 73.899711,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 4.2,
+   "heading_deg": 110
+  }
+ },
+ {
+  "frame_id": 341,
+  "timestamp": "2026-12-10T22:07:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -23.0,
+   "y_m": -20.6,
+   "lat": 18.559815,
+   "lon": 73.899782,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 3.5,
+   "heading_deg": 60
+  }
+ },
+ {
+  "frame_id": 342,
+  "timestamp": "2026-12-10T22:08:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -26.6,
+   "y_m": -21.1,
+   "lat": 18.55981,
+   "lon": 73.899748,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 4.8,
+   "heading_deg": 355
+  }
+ },
+ {
+  "frame_id": 343,
+  "timestamp": "2026-12-10T22:09:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -122.9,
+   "y_m": -82.4,
+   "lat": 18.55926,
+   "lon": 73.898835,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 3.5,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 344,
+  "timestamp": "2026-12-10T22:10:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -120.8,
+   "y_m": -78.3,
+   "lat": 18.559297,
+   "lon": 73.898855,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 5.3,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 345,
+  "timestamp": "2026-12-10T22:11:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -119.2,
+   "y_m": -85.5,
+   "lat": 18.559232,
+   "lon": 73.898871,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 2.4,
+   "heading_deg": 265
+  }
+ },
+ {
+  "frame_id": 346,
+  "timestamp": "2026-12-10T22:12:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -60.6,
+   "y_m": -65.8,
+   "lat": 18.559409,
+   "lon": 73.899425,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 3.4,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 347,
+  "timestamp": "2026-12-10T22:13:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -56.8,
+   "y_m": -59.4,
+   "lat": 18.559466,
+   "lon": 73.899462,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 2.3,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 348,
+  "timestamp": "2026-12-10T22:14:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -55.3,
+   "y_m": -58.5,
+   "lat": 18.559475,
+   "lon": 73.899476,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 3.5,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 349,
+  "timestamp": "2026-12-10T22:15:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -19.2,
+   "y_m": -20.7,
+   "lat": 18.559814,
+   "lon": 73.899818,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 2.8,
+   "heading_deg": 75
+  }
+ },
+ {
+  "frame_id": 350,
+  "timestamp": "2026-12-10T22:16:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -25.3,
+   "y_m": -27.7,
+   "lat": 18.559751,
+   "lon": 73.89976,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 4.0,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 351,
+  "timestamp": "2026-12-10T22:17:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -19.9,
+   "y_m": -26.6,
+   "lat": 18.559761,
+   "lon": 73.899811,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 4.6,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 352,
+  "timestamp": "2026-12-10T22:18:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -116.9,
+   "y_m": -82.5,
+   "lat": 18.559259,
+   "lon": 73.898892,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 4.0,
+   "heading_deg": 315
+  }
+ },
+ {
+  "frame_id": 353,
+  "timestamp": "2026-12-10T22:19:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -118.0,
+   "y_m": -75.3,
+   "lat": 18.559323,
+   "lon": 73.898882,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 5.2,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 354,
+  "timestamp": "2026-12-10T22:20:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -125.6,
+   "y_m": -85.3,
+   "lat": 18.559234,
+   "lon": 73.89881,
+   "alt_m": 45,
+   "battery_pct": 80.0,
+   "wind_mps": 5.1,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 355,
+  "timestamp": "2026-12-10T22:21:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.3,
+   "y_m": -57.2,
+   "lat": 18.559486,
+   "lon": 73.89941,
+   "alt_m": 45,
+   "battery_pct": 79.0,
+   "wind_mps": 2.6,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 356,
+  "timestamp": "2026-12-10T22:22:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.2,
+   "y_m": -54.6,
+   "lat": 18.559509,
+   "lon": 73.899411,
+   "alt_m": 45,
+   "battery_pct": 78.0,
+   "wind_mps": 4.5,
+   "heading_deg": 300
+  }
+ },
+ {
+  "frame_id": 357,
+  "timestamp": "2026-12-10T22:23:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -64.3,
+   "y_m": -56.4,
+   "lat": 18.559493,
+   "lon": 73.899391,
+   "alt_m": 45,
+   "battery_pct": 77.0,
+   "wind_mps": 3.3,
+   "heading_deg": 100
+  }
+ },
+ {
+  "frame_id": 358,
+  "timestamp": "2026-12-10T22:24:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -25.3,
+   "y_m": -21.7,
+   "lat": 18.559805,
+   "lon": 73.89976,
+   "alt_m": 45,
+   "battery_pct": 76.0,
+   "wind_mps": 3.6,
+   "heading_deg": 170
+  }
+ },
+ {
+  "frame_id": 359,
+  "timestamp": "2026-12-10T22:25:00",
+  "description": "Office entrance quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -27.5,
+   "y_m": -30.3,
+   "lat": 18.559728,
+   "lon": 73.899739,
+   "alt_m": 45,
+   "battery_pct": 75.0,
+   "wind_mps": 5.4,
+   "heading_deg": 210
+  }
+ },
+ {
+  "frame_id": 360,
+  "timestamp": "2026-12-10T22:26:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -21.0,
+   "y_m": -23.8,
+   "lat": 18.559786,
+   "lon": 73.899801,
+   "alt_m": 45,
+   "battery_pct": 74.0,
+   "wind_mps": 3.1,
+   "heading_deg": 270
+  }
+ },
+ {
+  "frame_id": 361,
+  "timestamp": "2026-12-10T22:27:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -121.5,
+   "y_m": -77.8,
+   "lat": 18.559301,
+   "lon": 73.898849,
+   "alt_m": 45,
+   "battery_pct": 73.0,
+   "wind_mps": 4.1,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 362,
+  "timestamp": "2026-12-10T22:28:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -122.6,
+   "y_m": -86.0,
+   "lat": 18.559228,
+   "lon": 73.898838,
+   "alt_m": 45,
+   "battery_pct": 72.0,
+   "wind_mps": 2.9,
+   "heading_deg": 270
+  }
+ },
+ {
+  "frame_id": 363,
+  "timestamp": "2026-12-10T22:29:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -119.0,
+   "y_m": -76.2,
+   "lat": 18.559315,
+   "lon": 73.898873,
+   "alt_m": 45,
+   "battery_pct": 71.0,
+   "wind_mps": 5.1,
+   "heading_deg": 25
+  }
+ },
+ {
+  "frame_id": 364,
+  "timestamp": "2026-12-10T22:30:00",
+  "description": "Black sedan with no number plate idling in the parking lot, headlights off",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.5,
+   "y_m": -64.3,
+   "lat": 18.559422,
+   "lon": 73.899407,
+   "alt_m": 45,
+   "battery_pct": 70.0,
+   "wind_mps": 5.1,
+   "heading_deg": 90
+  }
+ },
+ {
+  "frame_id": 365,
+  "timestamp": "2026-12-10T22:31:00",
+  "description": "Black sedan with no number plate idling in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.7,
+   "y_m": -55.8,
+   "lat": 18.559499,
+   "lon": 73.899406,
+   "alt_m": 45,
+   "battery_pct": 69.0,
+   "wind_mps": 4.8,
+   "heading_deg": 315
+  }
+ },
+ {
+  "frame_id": 366,
+  "timestamp": "2026-12-10T22:32:00",
+  "description": "Black sedan with no number plate idling in the parking lot, engine running",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -61.8,
+   "y_m": -65.0,
+   "lat": 18.559416,
+   "lon": 73.899414,
+   "alt_m": 45,
+   "battery_pct": 68.0,
+   "wind_mps": 3.9,
+   "heading_deg": 240
+  }
+ },
+ {
+  "frame_id": 367,
+  "timestamp": "2026-12-10T22:33:00",
+  "description": "Black sedan with no number plate idling in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -63.6,
+   "y_m": -57.0,
+   "lat": 18.559488,
+   "lon": 73.899397,
+   "alt_m": 45,
+   "battery_pct": 67.0,
+   "wind_mps": 5.3,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 368,
+  "timestamp": "2026-12-10T22:34:00",
+  "description": "Black sedan with no number plate idling in the parking lot, one occupant inside",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -62.3,
+   "y_m": -65.3,
+   "lat": 18.559413,
+   "lon": 73.89941,
+   "alt_m": 45,
+   "battery_pct": 66.0,
+   "wind_mps": 3.4,
+   "heading_deg": 130
+  }
+ },
+ {
+  "frame_id": 369,
+  "timestamp": "2026-12-10T22:35:00",
+  "description": "Black sedan with no number plate idling in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -54.9,
+   "y_m": -59.0,
+   "lat": 18.55947,
+   "lon": 73.89948,
+   "alt_m": 45,
+   "battery_pct": 65.0,
+   "wind_mps": 2.0,
+   "heading_deg": 245
+  }
+ },
+ {
+  "frame_id": 370,
+  "timestamp": "2026-12-10T22:36:00",
+  "description": "Black sedan with no number plate idling in the parking lot",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -60.5,
+   "y_m": -64.9,
+   "lat": 18.559417,
+   "lon": 73.899427,
+   "alt_m": 45,
+   "battery_pct": 64.0,
+   "wind_mps": 4.8,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 371,
+  "timestamp": "2026-12-10T22:37:00",
+  "description": "Black sedan with no number plate leaving through the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -123.2,
+   "y_m": -79.0,
+   "lat": 18.55929,
+   "lon": 73.898833,
+   "alt_m": 45,
+   "battery_pct": 63.0,
+   "wind_mps": 5.1,
+   "heading_deg": 330
+  }
+ },
+ {
+  "frame_id": 372,
+  "timestamp": "2026-12-10T22:38:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -120.3,
+   "y_m": -78.9,
+   "lat": 18.559291,
+   "lon": 73.89886,
+   "alt_m": 45,
+   "battery_pct": 62.0,
+   "wind_mps": 2.7,
+   "heading_deg": 120
+  }
+ },
+ {
+  "frame_id": 373,
+  "timestamp": "2026-12-10T22:39:00",
+  "description": "Parking lot quiet, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -63.8,
+   "y_m": -57.6,
+   "lat": 18.559483,
+   "lon": 73.899395,
+   "alt_m": 45,
+   "battery_pct": 61.0,
+   "wind_mps": 3.3,
+   "heading_deg": 225
+  }
+ },
+ {
+  "frame_id": 374,
+  "timestamp": "2026-12-10T22:40:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -56.6,
+   "y_m": -55.7,
+   "lat": 18.559499,
+   "lon": 73.899463,
+   "alt_m": 45,
+   "battery_pct": 60.0,
+   "wind_mps": 2.9,
+   "heading_deg": 315
+  }
+ },
+ {
+  "frame_id": 375,
+  "timestamp": "2026-12-10T22:41:00",
+  "description": "Rows of empty parking bays",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "parking_lot",
+   "x_m": -55.6,
+   "y_m": -61.5,
+   "lat": 18.559447,
+   "lon": 73.899473,
+   "alt_m": 45,
+   "battery_pct": 59.0,
+   "wind_mps": 3.6,
+   "heading_deg": 50
+  }
+ },
+ {
+  "frame_id": 376,
+  "timestamp": "2026-12-10T22:42:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -27.2,
+   "y_m": -30.6,
+   "lat": 18.559725,
+   "lon": 73.899742,
+   "alt_m": 45,
+   "battery_pct": 58.0,
+   "wind_mps": 3.0,
+   "heading_deg": 10
+  }
+ },
+ {
+  "frame_id": 377,
+  "timestamp": "2026-12-10T22:43:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -30.6,
+   "y_m": -19.1,
+   "lat": 18.559828,
+   "lon": 73.89971,
+   "alt_m": 45,
+   "battery_pct": 57.0,
+   "wind_mps": 5.0,
+   "heading_deg": 310
+  }
+ },
+ {
+  "frame_id": 378,
+  "timestamp": "2026-12-10T22:44:00",
+  "description": "Office entrance closed, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "office_entrance",
+   "x_m": -27.9,
+   "y_m": -21.6,
+   "lat": 18.559806,
+   "lon": 73.899736,
+   "alt_m": 45,
+   "battery_pct": 56.0,
+   "wind_mps": 3.5,
+   "heading_deg": 285
+  }
+ },
+ {
+  "frame_id": 379,
+  "timestamp": "2026-12-10T22:45:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Late night patrol",
+   "zone": "main_gate",
+   "x_m": -116.2,
+   "y_m": -74.4,
+   "lat": 18.559331,
+   "lon": 73.898899,
+   "alt_m": 45,
+   "battery_pct": 55.0,
+   "wind_mps": 2.9,
+   "heading_deg": 20
+  }
+ },
+ {
+  "frame_id": 380,
+  "timestamp": "2026-12-10T23:40:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 111.4,
+   "y_m": -88.8,
+   "lat": 18.559202,
+   "lon": 73.901056,
+   "alt_m": 45,
+   "battery_pct": 100.0,
+   "wind_mps": 2.3,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 381,
+  "timestamp": "2026-12-10T23:41:00",
+  "description": "Fuel storage tanks secure, area clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 115.7,
+   "y_m": -80.6,
+   "lat": 18.559276,
+   "lon": 73.901096,
+   "alt_m": 45,
+   "battery_pct": 99.0,
+   "wind_mps": 3.6,
+   "heading_deg": 40
+  }
+ },
+ {
+  "frame_id": 382,
+  "timestamp": "2026-12-10T23:42:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 120.1,
+   "y_m": -82.5,
+   "lat": 18.559259,
+   "lon": 73.901138,
+   "alt_m": 45,
+   "battery_pct": 98.0,
+   "wind_mps": 2.3,
+   "heading_deg": 200
+  }
+ },
+ {
+  "frame_id": 383,
+  "timestamp": "2026-12-10T23:43:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "loading_dock",
+   "x_m": 71.7,
+   "y_m": -14.5,
+   "lat": 18.55987,
+   "lon": 73.900679,
+   "alt_m": 45,
+   "battery_pct": 97.0,
+   "wind_mps": 4.3,
+   "heading_deg": 250
+  }
+ },
+ {
+  "frame_id": 384,
+  "timestamp": "2026-12-10T23:44:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "loading_dock",
+   "x_m": 69.4,
+   "y_m": -24.1,
+   "lat": 18.559784,
+   "lon": 73.900657,
+   "alt_m": 45,
+   "battery_pct": 96.0,
+   "wind_mps": 5.4,
+   "heading_deg": 140
+  }
+ },
+ {
+  "frame_id": 385,
+  "timestamp": "2026-12-10T23:45:00",
+  "description": "Person in red jacket walking near the fuel storage tanks, carrying a jerry can",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 111.1,
+   "y_m": -79.7,
+   "lat": 18.559284,
+   "lon": 73.901052,
+   "alt_m": 45,
+   "battery_pct": 95.0,
+   "wind_mps": 5.3,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 386,
+  "timestamp": "2026-12-10T23:46:00",
+  "description": "Person in red jacket standing at the fuel storage tanks, carrying a jerry can",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 119.8,
+   "y_m": -80.1,
+   "lat": 18.55928,
+   "lon": 73.901136,
+   "alt_m": 45,
+   "battery_pct": 94.0,
+   "wind_mps": 4.9,
+   "heading_deg": 30
+  }
+ },
+ {
+  "frame_id": 387,
+  "timestamp": "2026-12-10T23:47:00",
+  "description": "Security guard in uniform approaching the fuel storage; person in red jacket standing near the tanks",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 112.1,
+   "y_m": -84.8,
+   "lat": 18.559238,
+   "lon": 73.901062,
+   "alt_m": 45,
+   "battery_pct": 93.0,
+   "wind_mps": 4.6,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 388,
+  "timestamp": "2026-12-10T23:48:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "main_gate",
+   "x_m": -124.8,
+   "y_m": -82.2,
+   "lat": 18.559262,
+   "lon": 73.898818,
+   "alt_m": 45,
+   "battery_pct": 92.0,
+   "wind_mps": 2.0,
+   "heading_deg": 125
+  }
+ },
+ {
+  "frame_id": 389,
+  "timestamp": "2026-12-10T23:49:00",
+  "description": "Person in red jacket walking toward the main gate; security guard in uniform walking beside them",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "main_gate",
+   "x_m": -117.9,
+   "y_m": -82.4,
+   "lat": 18.55926,
+   "lon": 73.898883,
+   "alt_m": 45,
+   "battery_pct": 91.0,
+   "wind_mps": 4.1,
+   "heading_deg": 65
+  }
+ },
+ {
+  "frame_id": 390,
+  "timestamp": "2026-12-10T23:50:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 112.9,
+   "y_m": -87.9,
+   "lat": 18.55921,
+   "lon": 73.90107,
+   "alt_m": 45,
+   "battery_pct": 90.0,
+   "wind_mps": 2.4,
+   "heading_deg": 305
+  }
+ },
+ {
+  "frame_id": 391,
+  "timestamp": "2026-12-10T23:51:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 111.0,
+   "y_m": -88.1,
+   "lat": 18.559208,
+   "lon": 73.901052,
+   "alt_m": 45,
+   "battery_pct": 89.0,
+   "wind_mps": 2.5,
+   "heading_deg": 5
+  }
+ },
+ {
+  "frame_id": 392,
+  "timestamp": "2026-12-10T23:52:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "loading_dock",
+   "x_m": 72.6,
+   "y_m": -23.7,
+   "lat": 18.559787,
+   "lon": 73.900688,
+   "alt_m": 45,
+   "battery_pct": 88.0,
+   "wind_mps": 2.1,
+   "heading_deg": 140
+  }
+ },
+ {
+  "frame_id": 393,
+  "timestamp": "2026-12-10T23:53:00",
+  "description": "Loading dock bays closed, no activity",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "loading_dock",
+   "x_m": 75.2,
+   "y_m": -15.6,
+   "lat": 18.55986,
+   "lon": 73.900713,
+   "alt_m": 45,
+   "battery_pct": 87.0,
+   "wind_mps": 5.1,
+   "heading_deg": 85
+  }
+ },
+ {
+  "frame_id": 394,
+  "timestamp": "2026-12-10T23:54:00",
+  "description": "Loading dock clear",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "loading_dock",
+   "x_m": 75.5,
+   "y_m": -14.9,
+   "lat": 18.559866,
+   "lon": 73.900715,
+   "alt_m": 45,
+   "battery_pct": 86.0,
+   "wind_mps": 3.3,
+   "heading_deg": 10
+  }
+ },
+ {
+  "frame_id": 395,
+  "timestamp": "2026-12-10T23:55:00",
+  "description": "Empty road outside the main gate",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "main_gate",
+   "x_m": -125.1,
+   "y_m": -74.3,
+   "lat": 18.559332,
+   "lon": 73.898815,
+   "alt_m": 45,
+   "battery_pct": 85.0,
+   "wind_mps": 3.1,
+   "heading_deg": 145
+  }
+ },
+ {
+  "frame_id": 396,
+  "timestamp": "2026-12-10T23:56:00",
+  "description": "Main gate area clear, floodlight on",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "main_gate",
+   "x_m": -124.6,
+   "y_m": -81.6,
+   "lat": 18.559267,
+   "lon": 73.898819,
+   "alt_m": 45,
+   "battery_pct": 84.0,
+   "wind_mps": 3.2,
+   "heading_deg": 35
+  }
+ },
+ {
+  "frame_id": 397,
+  "timestamp": "2026-12-10T23:57:00",
+  "description": "Main gate closed, no movement",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "main_gate",
+   "x_m": -117.4,
+   "y_m": -79.4,
+   "lat": 18.559287,
+   "lon": 73.898887,
+   "alt_m": 45,
+   "battery_pct": 83.0,
+   "wind_mps": 2.5,
+   "heading_deg": 95
+  }
+ },
+ {
+  "frame_id": 398,
+  "timestamp": "2026-12-10T23:58:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 114.0,
+   "y_m": -88.0,
+   "lat": 18.559209,
+   "lon": 73.90108,
+   "alt_m": 45,
+   "battery_pct": 82.0,
+   "wind_mps": 2.1,
+   "heading_deg": 185
+  }
+ },
+ {
+  "frame_id": 399,
+  "timestamp": "2026-12-10T23:59:00",
+  "description": "Fuel storage area quiet",
+  "telemetry": {
+   "drone_id": "DOCK-01 / Drone-A",
+   "mission": "Midnight sweep",
+   "zone": "fuel_storage",
+   "x_m": 118.6,
+   "y_m": -87.9,
+   "lat": 18.559211,
+   "lon": 73.901124,
+   "alt_m": 45,
+   "battery_pct": 81.0,
+   "wind_mps": 2.4,
+   "heading_deg": 290
+  }
+ }
+]

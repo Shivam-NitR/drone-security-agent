@@ -40,6 +40,7 @@ st.markdown("""
   --tg-dark: linear-gradient(90deg,#5EEAD4,#A5B4FC); --tg-light: linear-gradient(90deg,#0E8C88,#4F46E5,#DB2777); }
 [data-testid="stMain"] {background: SPLITBG;}
 [data-testid="stHeader"] {background: transparent;}
+[data-testid="stToolbarActions"], .stToolbarActions {display: none !important;}
 .block-container {padding-top: 3.4rem; max-width: 1440px;}
 h1, h2, h3, h4 {font-family: var(--ui); letter-spacing: -.005em;}
 h4 {font-weight: 600; font-size: 1.12rem; color: var(--ink);}
@@ -279,14 +280,6 @@ with st.sidebar:
     with st.expander("Use your own Gemini key"):
         st.text_input("GEMINI_API_KEY", type="password", key="user_key",
                       help="Kept only in this browser session. Free key: aistudio.google.com")
-    st.divider()
-    st.markdown('<div class="side-note"><b style="color:#DCE6F0">How a frame flows</b><br>'
-                'Caption, then detection, memory, rules, index and the analyst agent.<br><br>'
-                'Frames are simulated text captions with telemetry, as the brief allows. The perception step can be '
-                'swapped for a vision model on real video.</div>', unsafe_allow_html=True)
-    st.write("")
-    st.download_button("Download the simulated day (frames.json)", json.dumps(build_frames(), indent=1),
-                       "frames.json", "application/json")
     if st.session_state["injected"]:
         st.warning(f"{len(st.session_state['injected'])} test frame(s) injected")
 

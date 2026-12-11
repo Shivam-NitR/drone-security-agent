@@ -174,6 +174,13 @@ section[data-testid="stSidebar"] .stDownloadButton > button:hover {border-color:
   text-decoration: none !important; font-weight: 500; font-size: .92rem; transition: border-color .15s, color .15s, background .15s;}
 .gh:hover {border-color: var(--mint); color: var(--mint) !important; background: rgba(94,234,212,0.08);}
 .gh:focus-visible {outline: 2px solid var(--mint); outline-offset: 2px;}
+/* pin the GitHub button to the bottom of the sidebar: the sidebar's content column becomes a full-height flex
+   column and the button's block takes the leftover space above it */
+[data-testid="stSidebarContent"] {display: flex; flex-direction: column;}
+[data-testid="stSidebarUserContent"] {flex: 1 0 auto; display: flex; flex-direction: column; padding-bottom: 28px;}
+[data-testid="stSidebarUserContent"] > div {flex: 1 0 auto; display: flex; flex-direction: column;}
+[data-testid="stSidebarUserContent"] > div > [data-testid="stVerticalBlock"] {flex: 1 0 auto;}
+[data-testid="stSidebarUserContent"] [data-testid="stElementContainer"]:has(.gh) {margin-top: auto;}
 .side-note {color: #A3BCCB; font-size: .84rem; line-height: 1.5;}
 .mode {border: 1px solid #24405C; border-left: 3px solid var(--c); border-radius: 0; padding: 8px 12px; font-size: .86rem;
   margin: 12px 0; background: rgba(255,255,255,0.05); color: #DCE8F0;}

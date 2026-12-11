@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 
 import requests
 
@@ -17,24 +18,52 @@ MODEL_CANDIDATES = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash
                     "gemini-flash-lite-latest", "gemini-2.5-flash"]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
+# Fail fast: a dashboard must never sit on a spinner waiting for a slow model.
+CONNECT_TIMEOUT = 5    # seconds to reach Google
+READ_TIMEOUT = 10      # seconds one model gets to answer before we try the next one
+CALL_BUDGET = 15       # seconds one chat() call may spend across all models
+COOLDOWN = 60          # after Gemini times out completely, skip it for this long
+
+# Shared by every LLM instance in the process (Streamlit builds a new client on each rerun):
+# which model answered last, and until when Gemini is being skipped.
+_state = {"good_model": None, "down_until": 0.0}
+
+
+def reset_state() -> None:
+    _state.update(good_model=None, down_until=0.0)
+
 
 class LLM:
     def __init__(self, api_key: str | None = None, model: str | None = None) -> None:
         self.api_key = api_key or os.getenv("GEMINI_API_KEY") or ""
         pinned = model or os.getenv("GEMINI_MODEL")
         self.candidates = [pinned] + MODEL_CANDIDATES if pinned else list(MODEL_CANDIDATES)
-        self.model = self.candidates[0]
+        good = _state["good_model"]
+        self.model = good if good in self.candidates else self.candidates[0]
         self.last_error: str | None = None
 
     @property
     def available(self) -> bool:
         return bool(self.api_key)
 
+    def _next_model(self) -> None:
+        self.model = self.candidates[(self.candidates.index(self.model) + 1) % len(self.candidates)]
+
+    def _give_up_slow(self, why: str) -> None:
+        _state["down_until"] = time.monotonic() + COOLDOWN
+        self.last_error = f"Gemini too slow ({why}); using the rule-based path for the next {COOLDOWN}s"
+
     def chat(self, messages: list[dict], system: str = "", json_mode: bool = False,
-             temperature: float = 0.2, timeout: int = 40) -> str | None:
+             temperature: float = 0.2) -> str | None:
         """messages: [{"role": "user"|"model", "text": "..."}]. Returns text or None on failure."""
         if not self.available:
             return None
+        start = time.monotonic()
+        if start < _state["down_until"]:
+            self.last_error = (f"Gemini was too slow a moment ago; skipping it for another "
+                               f"{int(_state['down_until'] - start)}s")
+            return None
+        deadline = start + CALL_BUDGET
         body = {
             "contents": [{"role": m["role"], "parts": [{"text": m["text"]}]} for m in messages],
             "generationConfig": {"temperature": temperature},
@@ -45,16 +74,28 @@ class LLM:
             body["generationConfig"]["responseMimeType"] = "application/json"
         tried = 0
         while True:
+            left = deadline - time.monotonic()
+            if left < 1:
+                self._give_up_slow(f"no reply within {CALL_BUDGET}s")
+                return None
             try:
-                r = requests.post(URL.format(model=self.model), json=body, timeout=timeout,
+                r = requests.post(URL.format(model=self.model), json=body,
+                                  timeout=(CONNECT_TIMEOUT, min(READ_TIMEOUT, left)),
                                   headers={"x-goog-api-key": self.api_key})
+            except requests.Timeout:
+                tried += 1
+                if tried < len(self.candidates):  # this model is slow right now -> try the next one
+                    self._next_model()
+                    continue
+                self._give_up_slow("every model timed out")
+                return None
             except Exception as e:  # network
                 self.last_error = str(e)[:200]
                 return None
             tried += 1
             # 404 = model retired for this key, 429 = quota, 5xx = overloaded -> try the next model
             if r.status_code in (404, 429, 500, 503) and tried < len(self.candidates):
-                self.model = self.candidates[(self.candidates.index(self.model) + 1) % len(self.candidates)]
+                self._next_model()
                 continue
             if r.status_code != 200:
                 self.last_error = f"HTTP {r.status_code} ({self.model}): {r.text[:160]}"
@@ -70,6 +111,7 @@ class LLM:
                 self.last_error = f"empty response from {self.model} (finishReason={cand.get('finishReason')})"
                 return None
             self.last_error = None
+            _state["good_model"] = self.model
             return text
 
     def chat_json(self, messages, system="") -> dict | None:

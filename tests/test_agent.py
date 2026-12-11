@@ -5,6 +5,7 @@ Groups: perception, memory/tracking, alert rules, dynamic & emergency inputs,
 false-positive control, index queries, analyst Q&A.
 """
 import os
+import time
 
 import pytest
 
@@ -304,3 +305,55 @@ def test_llm_client_retries_empty_reply_then_parses(monkeypatch):
 def test_fallback_always_explains_itself(day):
     r = Analyst(day, FakeLLM([None])).ask("What objects were in the video?")
     assert r["mode"] == "rules" and "rule-based router" in r["note"]
+
+
+@pytest.fixture(autouse=True)
+def _fresh_llm_state():
+    from agent import llm as llm_mod
+    llm_mod.reset_state()
+    yield
+    llm_mod.reset_state()
+
+
+def test_llm_client_fails_fast_when_gemini_hangs(monkeypatch):
+    """Seen on the live app: Gemini hung for 40 s per call. A slow model is skipped, the whole
+    call is capped, and after a full timeout Gemini is skipped for a minute (no repeated waits)."""
+    from agent import llm as llm_mod
+    seen = []
+
+    def hanging_post(url, **kw):
+        seen.append(kw["timeout"])
+        raise llm_mod.requests.Timeout("read timed out")
+
+    monkeypatch.setattr(llm_mod.requests, "post", hanging_post)
+    c = llm_mod.LLM(api_key="test")
+    assert c.chat([{"role": "user", "text": "hi"}]) is None
+    assert len(seen) == len(c.candidates)                       # tried every model once
+    assert all(ct <= llm_mod.CONNECT_TIMEOUT and rd <= llm_mod.READ_TIMEOUT for ct, rd in seen)
+    assert "too slow" in c.last_error
+
+    seen.clear()                                                  # next call: skipped instantly
+    t0 = time.monotonic()
+    assert llm_mod.LLM(api_key="test").chat([{"role": "user", "text": "again"}]) is None
+    assert seen == [] and time.monotonic() - t0 < 0.5
+
+
+def test_llm_client_skips_slow_model_and_remembers_good_one(monkeypatch):
+    from agent import llm as llm_mod
+
+    class Resp:
+        status_code, text = 200, ""
+        def json(self):
+            return {"candidates": [{"content": {"parts": [{"text": "OK"}]}}]}
+
+    calls = []
+
+    def post(url, **kw):
+        calls.append(url.split("/models/")[1].split(":")[0])
+        if len(calls) == 1:
+            raise llm_mod.requests.Timeout("slow")
+        return Resp()
+
+    monkeypatch.setattr(llm_mod.requests, "post", post)
+    assert llm_mod.LLM(api_key="test").chat([{"role": "user", "text": "hi"}]) == "OK"
+    assert llm_mod.LLM(api_key="test").model == calls[1]         # next client starts on the fast model

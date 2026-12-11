@@ -13,9 +13,11 @@ import time
 import requests
 
 # Tried in order. Google retires model names for new keys, so a 404 moves on to the next one
-# ("-latest" aliases track the current model).
-MODEL_CANDIDATES = ["gemini-flash-latest", "gemini-3.5-flash", "gemini-3.5-flash-lite",
-                    "gemini-flash-lite-latest", "gemini-2.5-flash"]
+# ("-latest" aliases track the current model). Lite models first: they answer in a few seconds,
+# which matters more for a live dashboard than the bigger models' extra reasoning (the tool
+# results already hold the facts).
+MODEL_CANDIDATES = ["gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-flash-latest",
+                    "gemini-3.5-flash", "gemini-2.5-flash"]
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 # Fail fast: a dashboard must never sit on a spinner waiting for a slow model.

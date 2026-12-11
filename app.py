@@ -108,14 +108,25 @@ h4 {font-weight: 600; font-size: 1.12rem; color: var(--ink);}
 
 /* ---------- the tab area: one frosted panel over the split ---------- */
 .stTabs {background: rgba(255,255,255,0.84); border: 1px solid rgba(20,27,61,0.10); border-radius: 16px;
-  padding: 6px 22px 22px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  padding: 6px 18px 22px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
   box-shadow: 0 18px 50px rgba(11,16,38,0.18);}
 .stTabs .stTabs {background: transparent; border: 0; box-shadow: none; padding: 0; backdrop-filter: none;}
-.stTabs [data-baseweb="tab-list"] {gap: 2px; border-bottom: 1px solid var(--rule);}
-.stTabs button[role="tab"] {padding: 10px 14px; color: var(--muted);}
-.stTabs button[role="tab"] p {font-size: .95rem; font-weight: 500;}
-.stTabs button[role="tab"][aria-selected="true"] {color: var(--ink);}
-.stTabs [data-baseweb="tab-highlight"] {background: linear-gradient(90deg,#0E8C88,#4F46E5); height: 2px;}
+/* menu: a ribbon that starts white and sinks into the midnight lagoon (3C); active tab = teal-to-indigo glow.
+   Selectors cover both the react-aria tabs (Streamlit 1.5x+) and the older baseweb tabs. */
+.stTabs [role="tablist"] {display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; gap: 1px; padding: 5px 8px 5px 5px; margin: 10px 0 6px; border-radius: 10px;
+  border: 1px solid rgba(20,27,61,0.10);
+  background: linear-gradient(90deg,#FFFFFF 0%,#E2F0FA 18%,#A9D3E0 36%,#2F6E7C 54%,#0D2A44 80%,#0B1026 100%);}
+.stTabs [role="tablist"]::before, .stTabs [role="tablist"]::after {display: none;}
+.stTabs .react-aria-SelectionIndicator, .stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"] {display: none !important;}
+.stTabs [role="tab"] {flex: 0 0 auto; white-space: nowrap; padding: 7px 6px; border-radius: 7px; color: #1E2A4A; height: auto; margin: 0; border: 0; cursor: pointer;
+  background: transparent; transition: background .15s, color .15s, box-shadow .15s;}
+.stTabs [role="tab"]:nth-of-type(n+6) {color: rgba(255,255,255,0.92);}
+.stTabs [role="tab"] p {font-size: .86rem; white-space: nowrap; font-weight: 500; color: inherit; margin: 0;}
+.stTabs [role="tab"] span[role="img"], .stTabs [role="tab"] [data-testid="stIconMaterial"] {color: inherit; font-size: 1.02rem; margin-right: 1px;}
+.stTabs [role="tab"]:hover {background: rgba(255,255,255,0.24);}
+.stTabs [role="tab"][aria-selected="true"] {background: linear-gradient(90deg,#0E8C88,#4F46E5); color: #FFFFFF;
+  box-shadow: 0 3px 12px rgba(79,70,229,0.45);}
+.stTabs [role="tab"]:focus-visible {outline: 2px solid #4F46E5; outline-offset: 2px;}
 
 /* ---------- cards inside the panel ---------- */
 .alert {background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 0;
@@ -365,8 +376,10 @@ worst alert as the sweep passes. <span class="gt-l">{n_zones_hit} of {len(ZONES)
 The diamond in the middle is the drone dock.</div></div></div>
 </div><div class="daycard">{day_strip_html()}</div></div>""", unsafe_allow_html=True)
 
-tabs = st.tabs(["Briefing", "Replay the day", "Alerts", "Event log", "Search frames",
-                "Agent memory", "Ask the agent", "Test a scenario", "How it works"])
+tabs = st.tabs([":material/dashboard: Briefing", ":material/play_circle: Replay the day", ":material/warning: Alerts",
+                ":material/list_alt: Event log", ":material/search: Search frames", ":material/psychology: Agent memory",
+                ":material/smart_toy: Ask the agent", ":material/science: Test a scenario",
+                ":material/account_tree: How it works"])
 
 # ============================================================ 1. briefing
 with tabs[0]:

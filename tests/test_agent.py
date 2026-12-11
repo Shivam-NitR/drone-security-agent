@@ -251,6 +251,31 @@ def test_llm_agent_calls_tools_then_answers(day):
     assert '"entries": 3' in fake.seen[1]                       # tool result was fed back to the model
 
 
+def test_llm_tool_args_under_other_key_names_are_used(day):
+    """Live bug: Gemini put its filters under "arguments", the agent read only "args", so it searched with
+    no filters, saw the first 25 frames after midnight, and wrongly said nobody was at the fuel storage at night."""
+    for out in ({"tool": "search_frames", "arguments": {"zone": "fuel storage", "start": "22:00", "end": "06:00"}},
+                {"tool": "search_frames", "parameters": '{"zone": "fuel storage", "start": "22:00", "end": "06:00"}'},
+                {"tool": "search_frames", "zone": "fuel storage", "start": "22:00", "end": "06:00"}):
+        fake = FakeLLM([out, {"answer": "Person in red jacket at 23:45.", "frames": [385]}])
+        r = Analyst(day, fake).ask("Who was near the fuel storage after 10 pm?")
+        assert r["trace"][0]["args"] == {"zone": "fuel storage", "start": "22:00", "end": "06:00"}
+        assert "red jacket" in fake.seen[1] and "23:45" in fake.seen[1]   # the right frames reached the model
+
+
+def test_truncated_search_tells_the_model_to_narrow_it(day):
+    fake = FakeLLM([{"tool": "search_frames", "args": {}}, {"answer": "x", "frames": []}])
+    Analyst(day, fake).ask("Who was near the fuel storage after 10 pm?")
+    assert "truncated" in fake.seen[1] and "399" in fake.seen[1]
+
+
+def test_repeated_identical_tool_call_is_not_rerun(day):
+    same = {"tool": "search_frames", "args": {"object": "truck"}}
+    fake = FakeLLM([same, same, {"answer": "x", "frames": []}])
+    r = Analyst(day, fake).ask("Show all truck events")
+    assert len(r["trace"]) == 1 and "already" in fake.seen[2].lower()
+
+
 def test_llm_failure_falls_back_to_rules(day):
     fake = FakeLLM([None])
     r = Analyst(day, fake).ask("What objects were in the video?")

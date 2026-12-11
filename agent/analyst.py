@@ -48,6 +48,23 @@ def _zone(z: str | None) -> str | None:
     return None
 
 
+_ARG_KEYS = ("args", "arguments", "parameters", "params", "input")
+
+
+def _tool_args(out: dict) -> dict:
+    """The model's tool arguments, wherever it put them."""
+    for k in _ARG_KEYS:
+        if k in out:
+            v = out[k]
+            if isinstance(v, str):
+                try:
+                    v = json.loads(v)
+                except json.JSONDecodeError:
+                    v = {}
+            return v if isinstance(v, dict) else {}
+    return {k: v for k, v in out.items() if k not in ("tool", "answer", "frames")}
+
+
 class Analyst:
     def __init__(self, agent: SecurityAgent, llm: LLM | None = None) -> None:
         self.agent, self.idx, self.world = agent, agent.index, agent.world
@@ -66,10 +83,14 @@ class Analyst:
     # ================================================================ tools
     def t_search_frames(self, object=None, start=None, end=None, zone=None, text=None, limit=25):
         rows = self.idx.frames(start, end, _zone(zone), object, text)
-        return {"total": len(rows), "frames": [
+        out = {"total": len(rows), "frames": [
             {"frame_id": r["frame_id"], "time": r["hhmm"], "zone": zone_label(r["zone"]),
              "caption": r["description"], "objects": r["objects"], "alert": r["max_severity"]}
             for r in rows[:limit]]}
+        if len(rows) > limit:
+            out["note"] = (f"Results truncated: showing the first {limit} of {len(rows)} frames in time order. "
+                           "Do not draw conclusions about frames not shown; add start/end, zone, object or text.")
+        return out
 
     def t_get_alerts(self, min_severity="low", start=None, end=None, category=None):
         rows = self.idx.alerts(min_severity if min_severity in SEV else "low", start, end, category)
@@ -123,6 +144,10 @@ Arguments: times are 24h "HH:MM" (a start later than end wraps past midnight, e.
 object can be a class (person, vehicle, animal), a type (truck, sedan, van), a description
 ("blue ford f150", "red jacket") or a plate. Zones: {zones}.
 
+Always filter: e.g. "who was near the fuel storage after 10 pm?" ->
+  {{"tool": "search_frames", "args": {{"zone": "fuel storage", "start": "22:00", "end": "06:00"}}}}
+If a result says it was truncated, narrow the search instead of answering from the partial list.
+
 Reply with JSON only, one of:
   {{"tool": "<tool name>", "args": {{...}}}}
   {{"answer": "<concise markdown answer>", "frames": [<frame ids you relied on>]}}
@@ -156,10 +181,14 @@ question is about risk, end with one practical recommendation."""
             if out.get("answer"):
                 return {"answer": str(out["answer"]), "frames": out.get("frames", []), "trace": trace, "mode": "llm"}
             if "tool" in out and len(trace) < 4:
-                result = self.call_tool(out["tool"], out.get("args", {}))
-                trace.append({"tool": out["tool"], "args": out.get("args", {}),
-                              "result": _preview(result)})
+                args = _tool_args(out)
                 msgs.append({"role": "model", "text": json.dumps(out)})
+                if any(t["tool"] == out["tool"] and t["args"] == args for t in trace):
+                    msgs.append({"role": "user", "text": "You already called that tool with those exact arguments. "
+                                 "Use different filters (start/end, zone, object, text) or give the final answer."})
+                    continue
+                result = self.call_tool(out["tool"], args)
+                trace.append({"tool": out["tool"], "args": args, "result": _preview(result)})
                 msgs.append({"role": "user", "text": f"TOOL RESULT {out['tool']}: {json.dumps(result, default=str)[:7000]}"})
             else:
                 msgs.append({"role": "user", "text": "Give the final answer JSON now."})

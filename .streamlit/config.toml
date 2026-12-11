@@ -1,12 +1,18 @@
 [theme]
-base = "dark"
-primaryColor = "#6EE7C8"
-backgroundColor = "#0B1622"
-secondaryBackgroundColor = "#112233"
-textColor = "#DCE6F0"
-borderColor = "#20384F"
+base = "light"
+primaryColor = "#0E8C88"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#EEF2F8"
+textColor = "#141B3D"
+borderColor = "#D6DEEA"
 font = "IBM Plex Sans Condensed:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap"
 codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#0B1026"
+secondaryBackgroundColor = "#13284A"
+textColor = "#E8F4F8"
+borderColor = "#24405C"
 
 [server]
 headless = true

@@ -22,72 +22,83 @@ from sim.scenario import build_frames
 
 st.set_page_config(page_title="Drone Security Analyst", page_icon="🛰️", layout="wide")
 
-SEV_COLOR = {"critical": "#FF5B5B", "high": "#FFA23A", "medium": "#E9CF4A", "low": "#5FA8FF", "info": "#8297AD"}
-KIND_COLOR = {"person": "#6EE7C8", "vehicle": "#A99BFF", "animal": "#9BD35A", "hazard": "#FF5B5B", "scene": "#E9CF4A"}
-INK, MUTED, RULE, PANEL, HULL, PHOSPHOR = "#DCE6F0", "#8297AD", "#20384F", "#112233", "#0B1622", "#6EE7C8"
+SEV_COLOR = {"critical": "#E03131", "high": "#E8780A", "medium": "#C99A00", "low": "#2F7FD1", "info": "#6B7A90"}
+KIND_COLOR = {"person": "#0E8C88", "vehicle": "#6D5BD0", "animal": "#4D8F1F", "hazard": "#E03131", "scene": "#C99A00"}
+INK, MUTED, RULE, PANEL, HULL, PHOSPHOR = "#141B3D", "#56627A", "#D6DEEA", "#FFFFFF", "#0B1026", "#5EEAD4"
+TEAL = "#0E8C88"
+# The page: M's midnight lagoon on the left melting (long blend) into Q's morning sky on the right.
+SPLIT = ("linear-gradient(90deg,#0B1026 0%,#0D2A44 24%,#0E4A4F 40%,#2F6E7C 46%,#A9D3E0 57%,"
+         "#E2F0FA 65%,#ECEBFD 82%,#FBE9F3 100%)")
+SPLIT_STACKED = SPLIT.replace("90deg", "180deg")
 
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap');
-:root { --hull:#0B1622; --panel:#112233; --panel2:#0E1C2B; --rule:#20384F; --ink:#DCE6F0; --muted:#8297AD;
-  --phos:#6EE7C8; --crit:#FF5B5B; --high:#FFA23A; --med:#E9CF4A; --low:#5FA8FF;
-  --ui:'IBM Plex Sans Condensed', system-ui, sans-serif; --mono:'IBM Plex Mono', ui-monospace, monospace; }
+:root { --ink:#141B3D; --muted:#56627A; --rule:#D6DEEA; --panel:#FFFFFF; --panel2:#F3F6FB; --teal:#0E8C88; --mint:#5EEAD4;
+  --crit:#E03131; --dink:#E8F4F8; --dmuted:#A3BCCB; --drule:rgba(255,255,255,0.16); --dglass:rgba(255,255,255,0.08);
+  --ui:'IBM Plex Sans Condensed', system-ui, sans-serif; --mono:'IBM Plex Mono', ui-monospace, monospace;
+  --tg-dark: linear-gradient(90deg,#5EEAD4,#A5B4FC); --tg-light: linear-gradient(90deg,#0E8C88,#4F46E5,#DB2777); }
+[data-testid="stMain"] {background: SPLITBG;}
+[data-testid="stHeader"] {background: transparent;}
 .block-container {padding-top: 3.4rem; max-width: 1440px;}
-.stApp {background: radial-gradient(1200px 600px at 85% -10%, #12304A55, transparent 60%), var(--hull);}
 h1, h2, h3, h4 {font-family: var(--ui); letter-spacing: -.005em;}
 h4 {font-weight: 600; font-size: 1.12rem; color: var(--ink);}
+.gt-d {background: var(--tg-dark); -webkit-background-clip: text; background-clip: text; color: transparent;}
+.gt-l {background: var(--tg-light); -webkit-background-clip: text; background-clip: text; color: transparent;}
 
-/* ---------- hero: the console header ---------- */
-.console {border: 1px solid var(--rule); border-radius: 6px; background: linear-gradient(180deg, #10233A, #0D1B2B);
-  padding: 14px 20px 16px; margin-bottom: 18px; position: relative; overflow: hidden;}
-.status {display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: .86rem; color: var(--muted);
-  padding-bottom: 10px; border-bottom: 1px solid var(--rule);}
-.status b {color: var(--ink); font-weight: 600;}
-.live {display: inline-flex; align-items: center; gap: 8px; color: var(--phos); font-weight: 600;}
-.live i {width: 9px; height: 9px; border-radius: 50%; background: var(--phos); box-shadow: 0 0 0 0 #6EE7C880;
-  animation: pulse 2s infinite;}
-.status .ai {margin-left: auto;}
-.status .ai.on {color: var(--phos);}
-.console-body {display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 28px; align-items: center; padding-top: 14px;}
-.headline {font-size: 1.42rem; line-height: 1.38; font-weight: 500; color: var(--ink); max-width: 64ch; margin: 0;}
-.byline {color: var(--muted); font-size: .82rem; margin-top: 8px;}
-.readouts {display: flex; flex-wrap: wrap; margin-top: 16px; border-top: 1px solid var(--rule);}
-.readouts div {padding: 10px 22px 0 0; margin-right: 22px; border-right: 1px solid var(--rule);}
-.readouts div:last-child {border-right: 0;}
-.readouts b {display: block; font-family: var(--mono); font-weight: 500; font-size: 1.55rem; color: var(--ink); line-height: 1.1;}
-.readouts b.hot {color: var(--crit);}
-.readouts span {font-size: .8rem; color: var(--muted);}
+/* ---------- header: dark half | light half ---------- */
+.console {margin-bottom: 20px;}
+.split {display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 110px;}
+.status {display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; font-size: .86rem; padding-bottom: 10px;}
+.half.dark .status {color: var(--dmuted); border-bottom: 1px solid var(--drule);}
+.half.dark .status b {color: var(--dink); font-weight: 600;}
+.half.light .status {color: var(--muted); border-bottom: 1px solid rgba(20,27,61,0.14);}
+.live {display: inline-flex; align-items: center; gap: 8px; color: var(--mint); font-weight: 600;}
+.live i {width: 9px; height: 9px; border-radius: 50%; background: var(--mint); animation: pulse 2s infinite;}
+.status .ai {margin-left: auto; font-weight: 600;}
+.headline {font-size: 1.36rem; line-height: 1.42; font-weight: 500; color: var(--dink); margin: 16px 0 0; max-width: 58ch;}
+.byline {color: var(--dmuted); font-size: .82rem; margin-top: 8px;}
+.readouts {display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px;}
+.readouts div {padding: 8px 12px; border-radius: 8px; background: var(--dglass); border: 1px solid var(--drule);}
+.readouts b {display: block; font-family: var(--mono); font-weight: 500; font-size: 1.5rem; line-height: 1.1;
+  background: var(--tg-dark); -webkit-background-clip: text; background-clip: text; color: transparent;}
+.readouts b.hot {background: none; color: #FF6B6B;}
+.readouts span {font-size: .8rem; color: var(--dmuted);}
+.radar-row {display: flex; align-items: center; gap: 26px; padding-top: 18px;}
+.radar-note {color: var(--muted); font-size: .9rem; line-height: 1.5; max-width: 30ch;}
+.radar-note b {color: var(--ink); font-weight: 600; font-size: 1rem;}
+.radar-note .gt-l {font-weight: 600;}
 
 /* radar scope */
-.radar {position: relative; width: 230px; height: 230px; border-radius: 50%;
-  background: radial-gradient(circle, #0F2A35 0%, #0B1A26 70%); border: 1px solid #2A5266;
-  box-shadow: inset 0 0 30px #00000080, 0 0 24px #6EE7C812;}
-.radar .ring {position: absolute; border: 1px solid #6EE7C824; border-radius: 50%; inset: 0; margin: auto;}
-.radar .cross {position: absolute; background: #6EE7C81f;}
+.radar {flex: none; position: relative; width: 220px; height: 220px; border-radius: 50%;
+  background: radial-gradient(circle, #10304A 0%, #0B1A2C 72%); border: 1px solid #2A5266;
+  box-shadow: 0 10px 30px rgba(11,16,38,0.28);}
+.radar .ring {position: absolute; border: 1px solid #5EEAD42a; border-radius: 50%; inset: 0; margin: auto;}
+.radar .cross {position: absolute; background: #5EEAD422;}
 .radar .sweep {position: absolute; inset: 0; border-radius: 50%;
-  background: conic-gradient(from 0deg, transparent 0deg, transparent 290deg, #6EE7C810 320deg, #6EE7C866 359deg, #6EE7C8 360deg);
+  background: conic-gradient(from 0deg, transparent 0deg, transparent 280deg, #C4B5FD22 315deg, #5EEAD488 358deg, #5EEAD4 360deg);
   animation: spin 6s linear infinite;}
-.radar .z {position: absolute; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: #8297AD80;}
+.radar .z {position: absolute; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: #A3BCCB80;}
 .radar .blip {position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%;
-  background: var(--c); box-shadow: 0 0 10px var(--c); opacity: .3; animation: blip 6s linear infinite; animation-delay: var(--d);}
-.radar .home {position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; transform: rotate(45deg);
-  border: 2px solid var(--phos);}
-.radar-cap {text-align: center; color: var(--muted); font-size: .76rem; margin-top: 6px;}
+  background: var(--c); box-shadow: 0 0 10px var(--c); opacity: .35; animation: blip 6s linear infinite; animation-delay: var(--d);}
+.radar .home {position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; transform: rotate(45deg); border: 2px solid var(--mint);}
 
-/* 24-hour strip */
-.day {position: relative; height: 80px; margin-top: 14px;}
-.day .track {position: absolute; left: 0; right: 0; top: 46px; height: 22px; background: #13283D; border-radius: 3px; overflow: hidden;}
-.day .night {position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, #0A1726 0 6px, #0D1D2F 6px 12px);}
+/* 24-hour strip, on a frosted card that spans both halves */
+.daycard {margin-top: 22px; padding: 10px 16px 10px; border-radius: 12px; background: rgba(255,255,255,0.62);
+  border: 1px solid rgba(20,27,61,0.12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);}
+.day {position: relative; height: 78px;}
+.day .track {position: absolute; left: 0; right: 0; top: 46px; height: 22px; background: #E3EAF4; border-radius: 3px; overflow: hidden;}
+.day .night {position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, #C9D4E4 0 6px, #D7E0EC 6px 12px);}
 .day .tick {position: absolute; top: 46px; width: 3px; margin-left: -1px; height: 22px; background: var(--c); border-radius: 1px;
   animation: reveal .35s ease-out both; animation-delay: var(--d);}
-.day .tick.critical {width: 4px; box-shadow: 0 0 8px var(--c); animation: reveal .35s ease-out both, glow 2.4s ease-in-out infinite 3s;}
-.day .scan {position: absolute; top: 40px; height: 34px; width: 2px; background: var(--phos); box-shadow: 0 0 12px var(--phos);
+.day .tick.critical {width: 4px; animation: reveal .35s ease-out both, glow 2.4s ease-in-out infinite 3s;}
+.day .scan {position: absolute; top: 40px; height: 34px; width: 2px; background: var(--teal); box-shadow: 0 0 12px var(--mint);
   left: 100%; opacity: 0; animation: scan 2.2s cubic-bezier(.4,.1,.3,1) .2s 1;}
 .day .flag {position: absolute; top: var(--row, 0px); font-size: .76rem; color: var(--ink); white-space: nowrap; transform: translateX(-4px);
   animation: reveal .4s ease-out both; animation-delay: var(--d);}
 .day .flag.end {transform: translateX(calc(-100% + 4px)); text-align: right;}
 .day .flag b {font-family: var(--mono); font-weight: 500; color: var(--crit); margin-right: 5px;}
-.day .flag::after {content: ""; position: absolute; left: 4px; top: 17px; width: 1px; height: var(--h, 29px); background: #FF5B5B80;}
+.day .flag::after {content: ""; position: absolute; left: 4px; top: 17px; width: 1px; height: var(--h, 29px); background: #E0313180;}
 .day .flag.end::after {left: auto; right: 4px;}
 .hours {position: relative; height: 16px; font-family: var(--mono); font-size: .7rem; color: var(--muted);}
 .hours span {position: absolute; transform: translateX(-50%);}
@@ -95,70 +106,78 @@ h4 {font-weight: 600; font-size: 1.12rem; color: var(--ink);}
 .legend {display: flex; flex-wrap: wrap; gap: 16px; font-size: .76rem; color: var(--muted); margin-top: 4px;}
 .legend i {display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px;}
 
-/* ---------- alert cards ---------- */
-.alert {background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 4px;
-  padding: 10px 14px; margin-bottom: 8px;}
+/* ---------- the tab area: one frosted panel over the split ---------- */
+.stTabs {background: rgba(255,255,255,0.84); border: 1px solid rgba(20,27,61,0.10); border-radius: 16px;
+  padding: 6px 22px 22px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 18px 50px rgba(11,16,38,0.18);}
+.stTabs .stTabs {background: transparent; border: 0; box-shadow: none; padding: 0; backdrop-filter: none;}
+.stTabs [data-baseweb="tab-list"] {gap: 2px; border-bottom: 1px solid var(--rule);}
+.stTabs button[role="tab"] {padding: 10px 14px; color: var(--muted);}
+.stTabs button[role="tab"] p {font-size: .95rem; font-weight: 500;}
+.stTabs button[role="tab"][aria-selected="true"] {color: var(--ink);}
+.stTabs [data-baseweb="tab-highlight"] {background: linear-gradient(90deg,#0E8C88,#4F46E5); height: 2px;}
+
+/* ---------- cards inside the panel ---------- */
+.alert {background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 0;
+  padding: 10px 14px; margin-bottom: 8px; box-shadow: 0 1px 2px rgba(20,27,61,0.04);}
 .alert.critical {animation: edge 2.4s ease-in-out infinite;}
 .a-head {display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; font-size: .82rem; color: var(--muted);}
 .a-time {font-family: var(--mono); font-size: .95rem; color: var(--ink);}
 .a-sev {color: var(--c); font-weight: 600;}
 .alert .m {font-size: .97rem; margin: 4px 0 2px; color: var(--ink);}
-.alert .r {color: #AFC0D2; font-size: .87rem;}
+.alert .r {color: #45506A; font-size: .87rem;}
 .alert .r b {color: var(--ink); font-weight: 600;}
 .prio {font-family: var(--mono); font-size: .8rem; color: var(--c); margin-right: 8px;}
-
-.card {background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 12px 16px; margin-bottom: 10px;}
-.chip {display: inline-block; background: var(--panel2); border: 1px solid var(--rule); border-radius: 3px; padding: 3px 9px;
-  margin: 2px 4px 2px 0; font-size: .84rem;}
+.card {background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px;}
+.chip {display: inline-block; background: var(--panel2); border: 1px solid var(--rule); border-radius: 4px; padding: 3px 9px;
+  margin: 2px 4px 2px 0; font-size: .84rem; color: var(--ink);}
 .chip b {font-family: var(--mono); font-weight: 500;}
-.caption {font-size: 1.12rem; border-left: 2px solid var(--phos); padding-left: 12px; margin: 8px 0 10px; color: var(--ink);}
+.caption {font-size: 1.12rem; border-left: 2px solid var(--teal); padding-left: 12px; margin: 8px 0 10px; color: var(--ink);}
 .muted {color: var(--muted); font-size: .85rem;}
 .tele {font-family: var(--mono); font-size: .8rem; color: var(--muted);}
-.clock {font-family: var(--mono); font-size: 1.9rem; font-weight: 500; color: var(--ink);}
+.clock {font-family: var(--mono); font-size: 1.9rem; font-weight: 500; background: var(--tg-light);
+  -webkit-background-clip: text; background-clip: text; color: transparent;}
 
 /* ---------- Streamlit chrome ---------- */
-.stTabs [data-baseweb="tab-list"] {gap: 2px; border-bottom: 1px solid var(--rule);}
-.stTabs button[role="tab"] {padding: 8px 14px; color: var(--muted);}
-.stTabs button[role="tab"] p {font-size: .95rem; font-weight: 500;}
-.stTabs button[role="tab"][aria-selected="true"] {color: var(--ink);}
-.stTabs [data-baseweb="tab-highlight"] {background: var(--phos); height: 2px;}
-.stButton > button, .stDownloadButton > button, .stFormSubmitButton > button {border-radius: 4px; border-color: var(--rule);
-  background: var(--panel); transition: border-color .15s, color .15s;}
-.stButton > button:hover, .stDownloadButton > button:hover {border-color: var(--phos); color: var(--phos);}
-.stFormSubmitButton > button[kind="primaryFormSubmit"] {background: var(--phos); color: #072019; border: 0; font-weight: 600;}
-[data-testid="stChatMessage"] {background: var(--panel); border: 1px solid var(--rule); border-radius: 6px;}
-[data-testid="stExpander"] details {border-color: var(--rule); border-radius: 4px;}
-[data-testid="stMultiSelectTagsContainer"] span[data-tag] {background: #163A43 !important; border: 1px solid #2C6B6A;}
-[data-testid="stMultiSelectTagsContainer"] span[data-tag], [data-testid="stMultiSelectTagsContainer"] span[data-tag] * {color: var(--phos) !important;}
-section[data-testid="stSidebar"] {background: #0A1420; border-right: 1px solid var(--rule);}
-.brand {font-size: 1.15rem; font-weight: 600; color: var(--ink); display: flex; align-items: center; gap: 10px;}
+.stButton > button, .stDownloadButton > button {border-radius: 6px; transition: border-color .15s, color .15s;}
+.stTabs .stButton > button:hover {border-color: var(--teal); color: var(--teal);}
+.stFormSubmitButton > button[kind="primaryFormSubmit"] {background: linear-gradient(90deg,#0E8C88,#4F46E5); color: #fff; border: 0; font-weight: 600;}
+[data-testid="stChatMessage"] {background: var(--panel); border: 1px solid var(--rule); border-radius: 10px;}
+[data-testid="stMultiSelectTagsContainer"] span[data-tag] {background: #E0F2F1 !important; border: 1px solid #A7D8D5;}
+[data-testid="stMultiSelectTagsContainer"] span[data-tag], [data-testid="stMultiSelectTagsContainer"] span[data-tag] * {color: #0B5F5C !important;}
+section[data-testid="stSidebar"] {background: linear-gradient(180deg, #0B1026 0%, #0D2340 100%); border-right: 1px solid #1B3350;}
+section[data-testid="stSidebar"] .stDownloadButton > button {background: rgba(255,255,255,0.06); border-color: #2A4A66; color: #E8F4F8;}
+section[data-testid="stSidebar"] .stDownloadButton > button:hover {border-color: var(--mint); color: var(--mint);}
+.brand {font-size: 1.15rem; font-weight: 600; color: #E8F4F8; display: flex; align-items: center; gap: 10px;}
 .brand svg {flex: none;}
-.side-note {color: var(--muted); font-size: .84rem; line-height: 1.5;}
-.mode {border: 1px solid var(--rule); border-left: 3px solid var(--c); border-radius: 4px; padding: 8px 12px; font-size: .86rem;
-  margin: 12px 0; background: var(--panel2);}
+.side-note {color: #A3BCCB; font-size: .84rem; line-height: 1.5;}
+.mode {border: 1px solid #24405C; border-left: 3px solid var(--c); border-radius: 0; padding: 8px 12px; font-size: .86rem;
+  margin: 12px 0; background: rgba(255,255,255,0.05); color: #DCE8F0;}
 
-@keyframes pulse {0% {box-shadow: 0 0 0 0 #6EE7C880;} 70% {box-shadow: 0 0 0 9px #6EE7C800;} 100% {box-shadow: 0 0 0 0 #6EE7C800;}}
+@keyframes pulse {0% {box-shadow: 0 0 0 0 #5EEAD480;} 70% {box-shadow: 0 0 0 9px #5EEAD400;} 100% {box-shadow: 0 0 0 0 #5EEAD400;}}
 @keyframes spin {to {transform: rotate(360deg);}}
-@keyframes blip {0% {opacity: 1; transform: scale(1.35);} 12% {transform: scale(1);} 75% {opacity: .28;} 100% {opacity: .28;}}
+@keyframes blip {0% {opacity: 1; transform: scale(1.35);} 12% {transform: scale(1);} 75% {opacity: .3;} 100% {opacity: .3;}}
 @keyframes reveal {from {opacity: 0; transform: translateY(4px);} to {opacity: 1;}}
 @keyframes scan {0% {left: 0; opacity: 1;} 92% {opacity: 1;} 100% {left: 100%; opacity: 0;}}
-@keyframes glow {0%, 100% {box-shadow: 0 0 4px var(--c);} 50% {box-shadow: 0 0 14px var(--c);}}
-@keyframes edge {0%, 100% {border-left-color: #FF5B5B;} 50% {border-left-color: #FF5B5B55;}}
-@media (max-width: 760px) {.console-body {grid-template-columns: 1fr;} .radar-wrap {display: none;} .headline {font-size: 1.18rem;}}
+@keyframes glow {0%, 100% {box-shadow: 0 0 3px var(--c);} 50% {box-shadow: 0 0 10px var(--c);}}
+@keyframes edge {0%, 100% {border-left-color: #E03131;} 50% {border-left-color: #E0313155;}}
+@media (max-width: 900px) {
+  [data-testid="stMain"] {background: SPLITSTACK;}
+  .split {grid-template-columns: 1fr; row-gap: 18px;} .radar {width: 170px; height: 170px;} .headline {font-size: 1.18rem;}}
 @media (prefers-reduced-motion: reduce) {
   .live i, .radar .sweep, .radar .blip, .day .tick, .day .tick.critical, .day .flag, .day .scan, .alert.critical {animation: none !important;}
   .radar .blip {opacity: 1;} .day .scan {display: none;}}
-</style>""", unsafe_allow_html=True)
+</style>""".replace("SPLITBG", SPLIT).replace("SPLITSTACK", SPLIT_STACKED), unsafe_allow_html=True)
 
 
 def style_fig(fig, height=None):
-    """One chart style for the whole console."""
+    """One chart style for the light panel."""
     fig.update_layout(font=dict(family="IBM Plex Sans Condensed, sans-serif", color=MUTED, size=12),
                       paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-                      hoverlabel=dict(bgcolor=PANEL, bordercolor=RULE, font=dict(color=INK, family="IBM Plex Sans Condensed")),
+                      hoverlabel=dict(bgcolor="#FFFFFF", bordercolor=RULE, font=dict(color=INK, family="IBM Plex Sans Condensed")),
                       legend=dict(font=dict(color=MUTED)))
-    fig.update_xaxes(gridcolor="#1A2F45", zerolinecolor="#1A2F45", linecolor=RULE)
-    fig.update_yaxes(gridcolor="#1A2F45", zerolinecolor="#1A2F45", linecolor=RULE)
+    fig.update_xaxes(gridcolor="#E3E9F2", zerolinecolor="#E3E9F2", linecolor=RULE)
+    fig.update_yaxes(gridcolor="#E3E9F2", zerolinecolor="#E3E9F2", linecolor=RULE)
     if height:
         fig.update_layout(height=height)
     return fig
@@ -297,8 +316,7 @@ def radar_html() -> str:
                          f'--c:{SEV_COLOR[hit[0]]};--d:{ang / 360 * SWEEP_S:.2f}s"></div>')
         else:
             parts.append(f'<div class="z" style="left:{left:.1f}%;top:{top:.1f}%" title="{z["label"]}"></div>')
-    return (f'<div class="radar-wrap"><div class="radar">{"".join(parts)}</div>'
-            f'<div class="radar-cap">Site zones, lit by their worst alert today</div></div>')
+    return f'<div class="radar">{"".join(parts)}</div>'
 
 
 def day_strip_html() -> str:
@@ -323,7 +341,7 @@ def day_strip_html() -> str:
     hours = "".join(f'<span style="left:{h / 24 * 100:.3f}%">{h:02d}:00</span>' for h in (0, 6, 12, 18, 24))
     legend = "".join(f'<span><i style="background:{SEV_COLOR[k]}"></i>{k.capitalize()}</span>'
                      for k in ("critical", "high", "medium", "low"))
-    legend += ('<span><i style="background:repeating-linear-gradient(135deg,#0A1726 0 3px,#1A3550 3px 6px)"></i>'
+    legend += ('<span><i style="background:repeating-linear-gradient(135deg,#C9D4E4 0 3px,#AEBBD0 3px 6px)"></i>'
                'After hours (22:00 to 06:00)</span>')
     return (f'<div class="day"><div class="track">{night}</div>{"".join(ticks)}{"".join(flags)}<div class="scan"></div></div>'
             f'<div class="hours">{hours}</div><div class="legend">{legend}</div>')
@@ -331,18 +349,21 @@ def day_strip_html() -> str:
 
 by = ("Written by Gemini from today's indexed frames." if summ["mode"] == "llm"
       else "Generated from the index by rules (Gemini unavailable right now).")
-ai = (f'<span class="ai on">Gemini connected</span>' if KEY else '<span class="ai">Rule-based mode</span>')
+ai = ('<span class="ai gt-l">Gemini connected</span>' if KEY else '<span class="ai">Rule-based mode</span>')
 readouts = [(STATS["frames"], "frames analysed"), (STATS["objects"], "objects remembered"),
             (STATS["vehicles"], "vehicles"), (STATS["people"], "people"), (STATS["alerts"], "alerts"),
             (STATS["critical"], "critical")]
 ro = "".join(f'<div><b class="{"hot" if l == "critical" and v else ""}">{v}</b><span>{l}</span></div>' for v, l in readouts)
-st.markdown(f"""<div class="console">
-<div class="status"><span class="live"><i></i>DOCK-01 patrol log</span><span><b>{SITE_NAME}</b></span>
-<span>Replay of {DAY}, {STATS['first_ts']} to {STATS['last_ts']}</span>{ai}</div>
-<div class="console-body"><div><p class="headline">{html.escape(summ['text'])}</p><div class="byline">{by}</div>
-<div class="readouts">{ro}</div></div>{radar_html()}</div>
-{day_strip_html()}
-</div>""", unsafe_allow_html=True)
+n_zones_hit = len({a["zone"] for a in ALERTS})
+st.markdown(f"""<div class="console"><div class="split">
+<div class="half dark"><div class="status"><span class="live"><i></i>DOCK-01 patrol log</span><span><b>{SITE_NAME}</b></span></div>
+<p class="headline">{html.escape(summ['text'])}</p><div class="byline">{by}</div>
+<div class="readouts">{ro}</div></div>
+<div class="half light"><div class="status"><span>Replay of {DAY}, {STATS['first_ts']} to {STATS['last_ts']}</span>{ai}</div>
+<div class="radar-row">{radar_html()}<div class="radar-note"><b>Site radar</b><br>Each zone lights up in the colour of its
+worst alert as the sweep passes. <span class="gt-l">{n_zones_hit} of {len(ZONES) - 1} zones</span> raised an alert today.<br><br>
+The diamond in the middle is the drone dock.</div></div></div>
+</div><div class="daycard">{day_strip_html()}</div></div>""", unsafe_allow_html=True)
 
 tabs = st.tabs(["Briefing", "Replay the day", "Alerts", "Event log", "Search frames",
                 "Agent memory", "Ask the agent", "Test a scenario", "How it works"])
@@ -391,7 +412,7 @@ def site_map(upto: list[dict], current: dict, alerts_upto: list[dict], key: str)
         restricted = zk in RESTRICTED_ZONES
         fig.add_trace(go.Scatter(
             x=[z["x"]], y=[z["y"]], mode="markers+text", text=[z["label"]], textposition="top center",
-            textfont=dict(size=11, color="#FF8F8F" if restricted else MUTED),
+            textfont=dict(size=11, color="#FF9B9B" if restricted else "#A9BBCF"),
             marker=dict(size=16 if zk == "dock" else 12, symbol="star" if zk == "dock" else "square",
                         color=PHOSPHOR if zk == "dock" else ("#FF5B5B44" if restricted else "#1C3550"),
                         line=dict(color="#FF5B5B" if restricted else "#3B5C7A", width=1)),
@@ -587,7 +608,7 @@ with tabs[5]:
         fig.update_layout(margin=dict(l=10, r=10, t=36, b=10), title=dict(text="Who was seen when (◆ is an alert)",
                           font=dict(color=INK, size=15)), xaxis=dict(tickformat="%H:%M"), legend=dict(orientation="h", y=-0.12))
         style_fig(fig, 520)
-        fig.update_layout(plot_bgcolor="#0D1D2E")
+        fig.update_layout(plot_bgcolor="#F7F9FC")
         st.plotly_chart(fig, use_container_width=True, key="timeline")
 
 # ============================================================ 7. chat

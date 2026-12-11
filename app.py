@@ -66,9 +66,23 @@ def build_agent(injected_json: str) -> SecurityAgent:
     return SecurityAgent().run(build_frames() + json.loads(injected_json))
 
 
+class _NoLLMSummary(Exception):
+    pass
+
+
 @st.cache_data(show_spinner=False, ttl=3600)
+def _llm_summary(injected_json: str, key: str) -> dict:
+    s = Analyst(build_agent(injected_json), LLM(api_key=key)).summary()
+    if s["mode"] != "llm":
+        raise _NoLLMSummary  # never cache a fallback: retry the AI summary on the next visit
+    return s
+
+
 def cached_summary(injected_json: str, key: str) -> dict:
-    return Analyst(build_agent(injected_json), LLM(api_key=key)).summary()
+    try:
+        return _llm_summary(injected_json, key)
+    except _NoLLMSummary:
+        return Analyst(build_agent(injected_json), LLM(api_key="")).summary()
 
 
 st.session_state.setdefault("injected", [])

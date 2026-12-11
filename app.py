@@ -26,6 +26,13 @@ SEV_COLOR = {"critical": "#E03131", "high": "#E8780A", "medium": "#C99A00", "low
 KIND_COLOR = {"person": "#0E8C88", "vehicle": "#6D5BD0", "animal": "#4D8F1F", "hazard": "#E03131", "scene": "#C99A00"}
 INK, MUTED, RULE, PANEL, HULL, PHOSPHOR = "#141B3D", "#56627A", "#D6DEEA", "#FFFFFF", "#0B1026", "#5EEAD4"
 TEAL = "#0E8C88"
+REPO_URL = "https://github.com/Shivam-NitR/drone-security-agent"
+GITHUB_SVG = ('<svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 '
+              '3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94'
+              '-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89'
+              '-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 '
+              '1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 '
+              '1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>')
 # The page: M's midnight lagoon on the left melting (long blend) into Q's morning sky on the right.
 SPLIT = ("linear-gradient(90deg,#0B1026 0%,#0D2A44 24%,#0E4A4F 40%,#2F6E7C 46%,#A9D3E0 57%,"
          "#E2F0FA 65%,#ECEBFD 82%,#FBE9F3 100%)")
@@ -162,6 +169,11 @@ section[data-testid="stSidebar"] .stDownloadButton > button {background: rgba(25
 section[data-testid="stSidebar"] .stDownloadButton > button:hover {border-color: var(--mint); color: var(--mint);}
 .brand {font-size: 1.15rem; font-weight: 600; color: #E8F4F8; display: flex; align-items: center; gap: 10px;}
 .brand svg {flex: none;}
+.gh {display: flex; align-items: center; justify-content: center; gap: 9px; margin-top: 10px; padding: 9px 12px;
+  border-radius: 8px; border: 1px solid #2A4A66; background: rgba(255,255,255,0.06); color: #E8F4F8 !important;
+  text-decoration: none !important; font-weight: 500; font-size: .92rem; transition: border-color .15s, color .15s, background .15s;}
+.gh:hover {border-color: var(--mint); color: var(--mint) !important; background: rgba(94,234,212,0.08);}
+.gh:focus-visible {outline: 2px solid var(--mint); outline-offset: 2px;}
 .side-note {color: #A3BCCB; font-size: .84rem; line-height: 1.5;}
 .mode {border: 1px solid #24405C; border-left: 3px solid var(--c); border-radius: 0; padding: 8px 12px; font-size: .86rem;
   margin: 12px 0; background: rgba(255,255,255,0.05); color: #DCE8F0;}
@@ -280,6 +292,8 @@ with st.sidebar:
     with st.expander("Use your own Gemini key"):
         st.text_input("GEMINI_API_KEY", type="password", key="user_key",
                       help="Kept only in this browser session. Free key: aistudio.google.com")
+    st.markdown(f'<a class="gh" href="{REPO_URL}" target="_blank" rel="noopener noreferrer">{GITHUB_SVG}'
+                '<span>View the code on GitHub</span></a>', unsafe_allow_html=True)
     if st.session_state["injected"]:
         st.warning(f"{len(st.session_state['injected'])} test frame(s) injected")
 

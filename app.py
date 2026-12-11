@@ -22,31 +22,146 @@ from sim.scenario import build_frames
 
 st.set_page_config(page_title="Drone Security Analyst", page_icon="🛰️", layout="wide")
 
-SEV_COLOR = {"critical": "#ff4d4f", "high": "#ff8c1a", "medium": "#f5c518", "low": "#3fa7ff", "info": "#8b98a5"}
-KIND_COLOR = {"person": "#2dd4bf", "vehicle": "#a78bfa", "animal": "#84cc16", "hazard": "#ff4d4f", "scene": "#f5c518"}
+SEV_COLOR = {"critical": "#FF5B5B", "high": "#FFA23A", "medium": "#E9CF4A", "low": "#5FA8FF", "info": "#8297AD"}
+KIND_COLOR = {"person": "#6EE7C8", "vehicle": "#A99BFF", "animal": "#9BD35A", "hazard": "#FF5B5B", "scene": "#E9CF4A"}
+INK, MUTED, RULE, PANEL, HULL, PHOSPHOR = "#DCE6F0", "#8297AD", "#20384F", "#112233", "#0B1622", "#6EE7C8"
 
 st.markdown("""
 <style>
-.block-container {padding-top: 1.6rem; max-width: 1400px;}
-.hero {background: linear-gradient(120deg,#0f2a2a 0%,#131a22 60%); border:1px solid #1f3a3a; border-radius:14px;
-       padding:18px 22px; margin-bottom:14px;}
-.hero h1 {font-size:1.7rem; margin:0 0 2px 0;}
-.hero .sub {color:#8b98a5; font-size:.92rem;}
-.summary {font-size:1.05rem; line-height:1.55; margin-top:10px;}
-.badge {display:inline-block; padding:2px 9px; border-radius:999px; font-size:.72rem; font-weight:600;
-        letter-spacing:.03em; margin-right:6px; vertical-align:middle;}
-.kpi {background:#131a22; border:1px solid #243041; border-radius:12px; padding:12px 14px;}
-.kpi .v {font-size:1.6rem; font-weight:700;} .kpi .l {color:#8b98a5; font-size:.8rem;}
-.card {background:#131a22; border:1px solid #243041; border-radius:12px; padding:12px 14px; margin-bottom:10px;}
-.alert {background:#131a22; border:1px solid #243041; border-left:5px solid; border-radius:10px;
-        padding:10px 14px; margin-bottom:8px;}
-.alert .t {color:#8b98a5; font-size:.8rem;} .alert .m {font-size:.95rem; margin:3px 0;}
-.alert .r {color:#b6c2cf; font-size:.85rem;}
-.chip {display:inline-block; background:#1b2430; border:1px solid #2b3a4d; border-radius:8px; padding:3px 9px;
-       margin:2px 4px 2px 0; font-size:.82rem;}
-.caption {font-size:1.1rem; border-left:3px solid #2dd4bf; padding-left:10px; margin:6px 0 10px 0;}
-.muted {color:#8b98a5; font-size:.85rem;}
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap');
+:root { --hull:#0B1622; --panel:#112233; --panel2:#0E1C2B; --rule:#20384F; --ink:#DCE6F0; --muted:#8297AD;
+  --phos:#6EE7C8; --crit:#FF5B5B; --high:#FFA23A; --med:#E9CF4A; --low:#5FA8FF;
+  --ui:'IBM Plex Sans Condensed', system-ui, sans-serif; --mono:'IBM Plex Mono', ui-monospace, monospace; }
+.block-container {padding-top: 3.4rem; max-width: 1440px;}
+.stApp {background: radial-gradient(1200px 600px at 85% -10%, #12304A55, transparent 60%), var(--hull);}
+h1, h2, h3, h4 {font-family: var(--ui); letter-spacing: -.005em;}
+h4 {font-weight: 600; font-size: 1.12rem; color: var(--ink);}
+
+/* ---------- hero: the console header ---------- */
+.console {border: 1px solid var(--rule); border-radius: 6px; background: linear-gradient(180deg, #10233A, #0D1B2B);
+  padding: 14px 20px 16px; margin-bottom: 18px; position: relative; overflow: hidden;}
+.status {display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: center; font-size: .86rem; color: var(--muted);
+  padding-bottom: 10px; border-bottom: 1px solid var(--rule);}
+.status b {color: var(--ink); font-weight: 600;}
+.live {display: inline-flex; align-items: center; gap: 8px; color: var(--phos); font-weight: 600;}
+.live i {width: 9px; height: 9px; border-radius: 50%; background: var(--phos); box-shadow: 0 0 0 0 #6EE7C880;
+  animation: pulse 2s infinite;}
+.status .ai {margin-left: auto;}
+.status .ai.on {color: var(--phos);}
+.console-body {display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 28px; align-items: center; padding-top: 14px;}
+.headline {font-size: 1.42rem; line-height: 1.38; font-weight: 500; color: var(--ink); max-width: 64ch; margin: 0;}
+.byline {color: var(--muted); font-size: .82rem; margin-top: 8px;}
+.readouts {display: flex; flex-wrap: wrap; margin-top: 16px; border-top: 1px solid var(--rule);}
+.readouts div {padding: 10px 22px 0 0; margin-right: 22px; border-right: 1px solid var(--rule);}
+.readouts div:last-child {border-right: 0;}
+.readouts b {display: block; font-family: var(--mono); font-weight: 500; font-size: 1.55rem; color: var(--ink); line-height: 1.1;}
+.readouts b.hot {color: var(--crit);}
+.readouts span {font-size: .8rem; color: var(--muted);}
+
+/* radar scope */
+.radar {position: relative; width: 230px; height: 230px; border-radius: 50%;
+  background: radial-gradient(circle, #0F2A35 0%, #0B1A26 70%); border: 1px solid #2A5266;
+  box-shadow: inset 0 0 30px #00000080, 0 0 24px #6EE7C812;}
+.radar .ring {position: absolute; border: 1px solid #6EE7C824; border-radius: 50%; inset: 0; margin: auto;}
+.radar .cross {position: absolute; background: #6EE7C81f;}
+.radar .sweep {position: absolute; inset: 0; border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0deg, transparent 290deg, #6EE7C810 320deg, #6EE7C866 359deg, #6EE7C8 360deg);
+  animation: spin 6s linear infinite;}
+.radar .z {position: absolute; width: 4px; height: 4px; margin: -2px 0 0 -2px; border-radius: 50%; background: #8297AD80;}
+.radar .blip {position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%;
+  background: var(--c); box-shadow: 0 0 10px var(--c); opacity: .3; animation: blip 6s linear infinite; animation-delay: var(--d);}
+.radar .home {position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; transform: rotate(45deg);
+  border: 2px solid var(--phos);}
+.radar-cap {text-align: center; color: var(--muted); font-size: .76rem; margin-top: 6px;}
+
+/* 24-hour strip */
+.day {position: relative; height: 80px; margin-top: 14px;}
+.day .track {position: absolute; left: 0; right: 0; top: 46px; height: 22px; background: #13283D; border-radius: 3px; overflow: hidden;}
+.day .night {position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, #0A1726 0 6px, #0D1D2F 6px 12px);}
+.day .tick {position: absolute; top: 46px; width: 3px; margin-left: -1px; height: 22px; background: var(--c); border-radius: 1px;
+  animation: reveal .35s ease-out both; animation-delay: var(--d);}
+.day .tick.critical {width: 4px; box-shadow: 0 0 8px var(--c); animation: reveal .35s ease-out both, glow 2.4s ease-in-out infinite 3s;}
+.day .scan {position: absolute; top: 40px; height: 34px; width: 2px; background: var(--phos); box-shadow: 0 0 12px var(--phos);
+  left: 100%; opacity: 0; animation: scan 2.2s cubic-bezier(.4,.1,.3,1) .2s 1;}
+.day .flag {position: absolute; top: var(--row, 0px); font-size: .76rem; color: var(--ink); white-space: nowrap; transform: translateX(-4px);
+  animation: reveal .4s ease-out both; animation-delay: var(--d);}
+.day .flag.end {transform: translateX(calc(-100% + 4px)); text-align: right;}
+.day .flag b {font-family: var(--mono); font-weight: 500; color: var(--crit); margin-right: 5px;}
+.day .flag::after {content: ""; position: absolute; left: 4px; top: 17px; width: 1px; height: var(--h, 29px); background: #FF5B5B80;}
+.day .flag.end::after {left: auto; right: 4px;}
+.hours {position: relative; height: 16px; font-family: var(--mono); font-size: .7rem; color: var(--muted);}
+.hours span {position: absolute; transform: translateX(-50%);}
+.hours span:first-child {transform: none;} .hours span:last-child {transform: translateX(-100%);}
+.legend {display: flex; flex-wrap: wrap; gap: 16px; font-size: .76rem; color: var(--muted); margin-top: 4px;}
+.legend i {display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px;}
+
+/* ---------- alert cards ---------- */
+.alert {background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 4px;
+  padding: 10px 14px; margin-bottom: 8px;}
+.alert.critical {animation: edge 2.4s ease-in-out infinite;}
+.a-head {display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; font-size: .82rem; color: var(--muted);}
+.a-time {font-family: var(--mono); font-size: .95rem; color: var(--ink);}
+.a-sev {color: var(--c); font-weight: 600;}
+.alert .m {font-size: .97rem; margin: 4px 0 2px; color: var(--ink);}
+.alert .r {color: #AFC0D2; font-size: .87rem;}
+.alert .r b {color: var(--ink); font-weight: 600;}
+.prio {font-family: var(--mono); font-size: .8rem; color: var(--c); margin-right: 8px;}
+
+.card {background: var(--panel); border: 1px solid var(--rule); border-radius: 4px; padding: 12px 16px; margin-bottom: 10px;}
+.chip {display: inline-block; background: var(--panel2); border: 1px solid var(--rule); border-radius: 3px; padding: 3px 9px;
+  margin: 2px 4px 2px 0; font-size: .84rem;}
+.chip b {font-family: var(--mono); font-weight: 500;}
+.caption {font-size: 1.12rem; border-left: 2px solid var(--phos); padding-left: 12px; margin: 8px 0 10px; color: var(--ink);}
+.muted {color: var(--muted); font-size: .85rem;}
+.tele {font-family: var(--mono); font-size: .8rem; color: var(--muted);}
+.clock {font-family: var(--mono); font-size: 1.9rem; font-weight: 500; color: var(--ink);}
+
+/* ---------- Streamlit chrome ---------- */
+.stTabs [data-baseweb="tab-list"] {gap: 2px; border-bottom: 1px solid var(--rule);}
+.stTabs button[role="tab"] {padding: 8px 14px; color: var(--muted);}
+.stTabs button[role="tab"] p {font-size: .95rem; font-weight: 500;}
+.stTabs button[role="tab"][aria-selected="true"] {color: var(--ink);}
+.stTabs [data-baseweb="tab-highlight"] {background: var(--phos); height: 2px;}
+.stButton > button, .stDownloadButton > button, .stFormSubmitButton > button {border-radius: 4px; border-color: var(--rule);
+  background: var(--panel); transition: border-color .15s, color .15s;}
+.stButton > button:hover, .stDownloadButton > button:hover {border-color: var(--phos); color: var(--phos);}
+.stFormSubmitButton > button[kind="primaryFormSubmit"] {background: var(--phos); color: #072019; border: 0; font-weight: 600;}
+[data-testid="stChatMessage"] {background: var(--panel); border: 1px solid var(--rule); border-radius: 6px;}
+[data-testid="stExpander"] details {border-color: var(--rule); border-radius: 4px;}
+[data-testid="stMultiSelectTagsContainer"] span[data-tag] {background: #163A43 !important; border: 1px solid #2C6B6A;}
+[data-testid="stMultiSelectTagsContainer"] span[data-tag], [data-testid="stMultiSelectTagsContainer"] span[data-tag] * {color: var(--phos) !important;}
+section[data-testid="stSidebar"] {background: #0A1420; border-right: 1px solid var(--rule);}
+.brand {font-size: 1.15rem; font-weight: 600; color: var(--ink); display: flex; align-items: center; gap: 10px;}
+.brand svg {flex: none;}
+.side-note {color: var(--muted); font-size: .84rem; line-height: 1.5;}
+.mode {border: 1px solid var(--rule); border-left: 3px solid var(--c); border-radius: 4px; padding: 8px 12px; font-size: .86rem;
+  margin: 12px 0; background: var(--panel2);}
+
+@keyframes pulse {0% {box-shadow: 0 0 0 0 #6EE7C880;} 70% {box-shadow: 0 0 0 9px #6EE7C800;} 100% {box-shadow: 0 0 0 0 #6EE7C800;}}
+@keyframes spin {to {transform: rotate(360deg);}}
+@keyframes blip {0% {opacity: 1; transform: scale(1.35);} 12% {transform: scale(1);} 75% {opacity: .28;} 100% {opacity: .28;}}
+@keyframes reveal {from {opacity: 0; transform: translateY(4px);} to {opacity: 1;}}
+@keyframes scan {0% {left: 0; opacity: 1;} 92% {opacity: 1;} 100% {left: 100%; opacity: 0;}}
+@keyframes glow {0%, 100% {box-shadow: 0 0 4px var(--c);} 50% {box-shadow: 0 0 14px var(--c);}}
+@keyframes edge {0%, 100% {border-left-color: #FF5B5B;} 50% {border-left-color: #FF5B5B55;}}
+@media (max-width: 760px) {.console-body {grid-template-columns: 1fr;} .radar-wrap {display: none;} .headline {font-size: 1.18rem;}}
+@media (prefers-reduced-motion: reduce) {
+  .live i, .radar .sweep, .radar .blip, .day .tick, .day .tick.critical, .day .flag, .day .scan, .alert.critical {animation: none !important;}
+  .radar .blip {opacity: 1;} .day .scan {display: none;}}
 </style>""", unsafe_allow_html=True)
+
+
+def style_fig(fig, height=None):
+    """One chart style for the whole console."""
+    fig.update_layout(font=dict(family="IBM Plex Sans Condensed, sans-serif", color=MUTED, size=12),
+                      paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+                      hoverlabel=dict(bgcolor=PANEL, bordercolor=RULE, font=dict(color=INK, family="IBM Plex Sans Condensed")),
+                      legend=dict(font=dict(color=MUTED)))
+    fig.update_xaxes(gridcolor="#1A2F45", zerolinecolor="#1A2F45", linecolor=RULE)
+    fig.update_yaxes(gridcolor="#1A2F45", zerolinecolor="#1A2F45", linecolor=RULE)
+    if height:
+        fig.update_layout(height=height)
+    return fig
 
 
 # ============================================================ state & data
@@ -98,16 +213,13 @@ ALERTS = IDX.alerts("low")
 STATS = IDX.stats()
 
 
-def sev_badge(sev: str) -> str:
-    return f'<span class="badge" style="background:{SEV_COLOR[sev]}22;color:{SEV_COLOR[sev]};' \
-           f'border:1px solid {SEV_COLOR[sev]}66">{sev.upper()}</span>'
-
-
 def alert_card(a: dict, show_rec: bool = True) -> str:
-    rec = f'<div class="r">→ {html.escape(a["recommendation"])}</div>' if show_rec else ""
-    return (f'<div class="alert" style="border-left-color:{SEV_COLOR[a["severity"]]}">'
-            f'<div class="t">{sev_badge(a["severity"])}{a["ts"][11:16]} · {html.escape(a["rule"])} · '
-            f'{html.escape(a["zone"] or "")} · frame #{a["frame_id"]}</div>'
+    sev = a["severity"]
+    rec = f'<div class="r"><b>Next step:</b> {html.escape(a["recommendation"])}</div>' if show_rec else ""
+    where = html.escape(a["zone"] or "")
+    return (f'<div class="alert {sev}" style="--c:{SEV_COLOR[sev]}"><div class="a-head">'
+            f'<span class="a-time">{a["ts"][11:16]}</span><span class="a-sev">{sev.capitalize()}</span>'
+            f'<span>{html.escape(a["rule"])}</span><span>{where}, frame {a["frame_id"]}</span></div>'
             f'<div class="m">{html.escape(a["message"])}</div>{rec}</div>')
 
 
@@ -119,48 +231,121 @@ def frames_by_id(ids: list[int]) -> list[dict]:
 
 
 # ============================================================ sidebar
+DRONE_SVG = ('<svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="#6EE7C8" stroke-width="1.6">'
+             '<circle cx="7" cy="7" r="4"/><circle cx="25" cy="7" r="4"/><circle cx="7" cy="25" r="4"/>'
+             '<circle cx="25" cy="25" r="4"/><path d="M10 10l12 12M22 10L10 22"/><rect x="13" y="13" width="6" height="6" '
+             'rx="1.5" fill="#6EE7C8"/></svg>')
+
 with st.sidebar:
-    st.markdown("### 🛰️ Drone Security Analyst")
-    st.caption(f"{SITE_NAME}\n\nDay replayed: **{DAY}** · Drone: DOCK-01")
+    st.markdown(f'<div class="brand">{DRONE_SVG}Drone Security Analyst</div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="side-note" style="margin-top:8px">{SITE_NAME}<br>Replaying {DAY} from drone DOCK&#8209;01</div>',
+                unsafe_allow_html=True)
     if KEY:
-        st.success("AI mode: Gemini LLM connected", icon="🧠")
+        st.markdown(f'<div class="mode" style="--c:{PHOSPHOR}"><b>Gemini connected.</b> The summary and the chat '
+                    f'agent use the LLM; alerts never wait for it.</div>', unsafe_allow_html=True)
     else:
-        st.info("AI mode: rule-based (no LLM key). Detection, alerts and search work fully. "
-                "Add a Gemini key to enable the LLM summary and the tool-using chat agent.", icon="⚙️")
+        st.markdown(f'<div class="mode" style="--c:{MUTED}"><b>Rule-based mode.</b> Detection, alerts and search work '
+                    f'fully. Add a Gemini key below for the AI summary and chat agent.</div>', unsafe_allow_html=True)
     with st.expander("Use your own Gemini key"):
         st.text_input("GEMINI_API_KEY", type="password", key="user_key",
                       help="Kept only in this browser session. Free key: aistudio.google.com")
     st.divider()
-    st.markdown("**Pipeline**  \nCaption → Detect → Track (memory) → Rules → Index → Agent")
-    st.caption("Frames are simulated text captions + telemetry, as the brief allows. "
-               "The perception step is swappable for a VLM on real video.")
-    st.download_button("⬇ Simulated dataset (frames.json)", json.dumps(build_frames(), indent=1),
+    st.markdown('<div class="side-note"><b style="color:#DCE6F0">How a frame flows</b><br>'
+                'Caption, then detection, memory, rules, index and the analyst agent.<br><br>'
+                'Frames are simulated text captions with telemetry, as the brief allows. The perception step can be '
+                'swapped for a vision model on real video.</div>', unsafe_allow_html=True)
+    st.write("")
+    st.download_button("Download the simulated day (frames.json)", json.dumps(build_frames(), indent=1),
                        "frames.json", "application/json")
     if st.session_state["injected"]:
         st.warning(f"{len(st.session_state['injected'])} test frame(s) injected")
 
 
-# ============================================================ header
+# ============================================================ header: console + radar + day strip
+import math  # noqa: E402
+
 summ = cached_summary(INJ, KEY)
-mode = ('<span class="badge" style="background:#2dd4bf22;color:#2dd4bf;border:1px solid #2dd4bf66">AI SUMMARY</span>'
-        if summ["mode"] == "llm" else
-        '<span class="badge" style="background:#8b98a522;color:#b6c2cf;border:1px solid #8b98a566">AUTO SUMMARY</span>')
-st.markdown(f"""<div class="hero"><h1>🛰️ Drone Security Analyst Agent</h1>
-<div class="sub">{SITE_NAME} · {DAY} · {STATS['frames']} frames indexed ({STATS['first_ts']}–{STATS['last_ts']})</div>
-<div class="summary">{mode}{html.escape(summ['text'])}</div></div>""", unsafe_allow_html=True)
+SWEEP_S, SCAN_S = 6.0, 2.2
 
-kpis = [(STATS["frames"], "frames processed"), (STATS["objects"], "objects tracked"),
-        (STATS["vehicles"], "unique vehicles"), (STATS["people"], "unique people"),
-        (STATS["alerts"], "alerts raised"), (STATS["critical"], "critical alerts")]
-tiles = "".join(
-    f'<div class="kpi"><div class="v" style="color:{"#ff4d4f" if "critical" in l and v else "#e6edf3"}">{v}</div>'
-    f'<div class="l">{l}</div></div>' for v, l in kpis)
-# CSS grid wraps tiles onto new rows on narrow screens instead of squeezing the digits
-st.markdown(f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;'
-            f'margin-bottom:14px">{tiles}</div>', unsafe_allow_html=True)
 
-tabs = st.tabs(["📋 Briefing", "🎞️ Live replay", "🚨 Alerts", "📜 Event log", "🗂️ Frame index",
-                "🧠 Agent memory", "💬 Ask the agent", "🧪 Test a scenario", "📐 How it works"])
+def _mins(ts: str) -> int:
+    return int(ts[11:13]) * 60 + int(ts[14:16])
+
+
+def radar_html() -> str:
+    xs = [z["x"] for z in ZONES.values()]
+    ys = [z["y"] for z in ZONES.values()]
+    cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
+    reach = max(math.hypot(z["x"] - cx, z["y"] - cy) for z in ZONES.values()) or 1
+    worst = {}
+    for a in ALERTS:
+        if a["sev_rank"] > worst.get(a["zone"], ("", -1))[1]:
+            worst[a["zone"]] = (a["severity"], a["sev_rank"])
+    parts = ['<div class="ring" style="width:33%;height:33%"></div>', '<div class="ring" style="width:66%;height:66%"></div>',
+             '<div class="cross" style="left:50%;top:6%;bottom:6%;width:1px"></div>',
+             '<div class="cross" style="top:50%;left:6%;right:6%;height:1px"></div>', '<div class="sweep"></div>']
+    for zk, z in ZONES.items():
+        dx, dy = (z["x"] - cx) / reach, (z["y"] - cy) / reach
+        left, top = 50 + dx * 40, 50 - dy * 40
+        if zk == "dock":
+            parts.append(f'<div class="home" style="left:{left:.1f}%;top:{top:.1f}%" title="Drone dock"></div>')
+            continue
+        hit = worst.get(z["label"])
+        if hit:
+            ang = (math.degrees(math.atan2(dx, dy)) + 360) % 360  # clockwise from north, like the sweep
+            parts.append(f'<div class="blip" title="{z["label"]}: worst alert {hit[0]}" style="left:{left:.1f}%;top:{top:.1f}%;'
+                         f'--c:{SEV_COLOR[hit[0]]};--d:{ang / 360 * SWEEP_S:.2f}s"></div>')
+        else:
+            parts.append(f'<div class="z" style="left:{left:.1f}%;top:{top:.1f}%" title="{z["label"]}"></div>')
+    return (f'<div class="radar-wrap"><div class="radar">{"".join(parts)}</div>'
+            f'<div class="radar-cap">Site zones, lit by their worst alert today</div></div>')
+
+
+def day_strip_html() -> str:
+    night = ('<div class="night" style="left:0;width:25%"></div>'
+             '<div class="night" style="left:91.667%;width:8.333%"></div>')
+    ticks, flags, seen, last = [], [], set(), [-99.0, -99.0]  # two label rows; last label position per row
+    for a in ALERTS:
+        pos = _mins(a["ts"]) / 1440 * 100
+        d = 0.2 + pos / 100 * SCAN_S
+        ticks.append(f'<i class="tick {a["severity"]}" style="left:{pos:.2f}%;--c:{SEV_COLOR[a["severity"]]};--d:{d:.2f}s" '
+                     f'title="{a["ts"][11:16]} {html.escape(a["rule"])}"></i>')
+        if a["severity"] == "critical" and a["rule"] not in seen:
+            seen.add(a["rule"])
+            end = " end" if pos > 75 else ""
+            row = len(flags) % 2  # alternate rows so neighbouring labels never collide at any width
+            if pos - last[row] < 9:
+                continue  # too crowded to label; the tick and its tooltip still show it
+            last[row] = pos
+            geo = "--row:0px;--h:29px" if row == 0 else "--row:16px;--h:13px"
+            flags.append(f'<div class="flag{end}" style="left:{pos:.2f}%;--d:{d:.2f}s;{geo}"><b>{a["ts"][11:16]}</b>'
+                         f'{html.escape(a["rule"])}</div>')
+    hours = "".join(f'<span style="left:{h / 24 * 100:.3f}%">{h:02d}:00</span>' for h in (0, 6, 12, 18, 24))
+    legend = "".join(f'<span><i style="background:{SEV_COLOR[k]}"></i>{k.capitalize()}</span>'
+                     for k in ("critical", "high", "medium", "low"))
+    legend += ('<span><i style="background:repeating-linear-gradient(135deg,#0A1726 0 3px,#1A3550 3px 6px)"></i>'
+               'After hours (22:00 to 06:00)</span>')
+    return (f'<div class="day"><div class="track">{night}</div>{"".join(ticks)}{"".join(flags)}<div class="scan"></div></div>'
+            f'<div class="hours">{hours}</div><div class="legend">{legend}</div>')
+
+
+by = ("Written by Gemini from today's indexed frames." if summ["mode"] == "llm"
+      else "Generated from the index by rules (Gemini unavailable right now).")
+ai = (f'<span class="ai on">Gemini connected</span>' if KEY else '<span class="ai">Rule-based mode</span>')
+readouts = [(STATS["frames"], "frames analysed"), (STATS["objects"], "objects remembered"),
+            (STATS["vehicles"], "vehicles"), (STATS["people"], "people"), (STATS["alerts"], "alerts"),
+            (STATS["critical"], "critical")]
+ro = "".join(f'<div><b class="{"hot" if l == "critical" and v else ""}">{v}</b><span>{l}</span></div>' for v, l in readouts)
+st.markdown(f"""<div class="console">
+<div class="status"><span class="live"><i></i>DOCK-01 patrol log</span><span><b>{SITE_NAME}</b></span>
+<span>Replay of {DAY}, {STATS['first_ts']} to {STATS['last_ts']}</span>{ai}</div>
+<div class="console-body"><div><p class="headline">{html.escape(summ['text'])}</p><div class="byline">{by}</div>
+<div class="readouts">{ro}</div></div>{radar_html()}</div>
+{day_strip_html()}
+</div>""", unsafe_allow_html=True)
+
+tabs = st.tabs(["Briefing", "Replay the day", "Alerts", "Event log", "Search frames",
+                "Agent memory", "Ask the agent", "Test a scenario", "How it works"])
 
 # ============================================================ 1. briefing
 with tabs[0]:
@@ -168,9 +353,9 @@ with tabs[0]:
     with c1:
         st.markdown("#### Recommended actions")
         for r in ANALYST.recommendations():
-            color = {"P1": "#ff4d4f", "P2": "#ff8c1a", "P3": "#3fa7ff"}[r["priority"]]
-            st.markdown(f'<div class="alert" style="border-left-color:{color}"><div class="m"><b>{r["priority"]} · '
-                        f'{html.escape(r["title"])}</b></div><div class="r">{html.escape(r["detail"])}</div></div>',
+            color = {"P1": SEV_COLOR["critical"], "P2": SEV_COLOR["high"], "P3": SEV_COLOR["low"]}[r["priority"]]
+            st.markdown(f'<div class="alert" style="--c:{color}"><div class="m"><span class="prio">{r["priority"]}</span>'
+                        f'<b>{html.escape(r["title"])}</b></div><div class="r">{html.escape(r["detail"])}</div></div>',
                         unsafe_allow_html=True)
     with c2:
         st.markdown("#### Alerts across the day")
@@ -181,12 +366,12 @@ with tabs[0]:
             for sev in ["low", "medium", "high", "critical"]:
                 d = df[df.severity == sev].groupby("hour").size().reindex(range(24), fill_value=0)
                 fig.add_bar(x=list(range(24)), y=d.values, name=sev, marker_color=SEV_COLOR[sev])
-            fig.update_layout(barmode="stack", height=260, margin=dict(l=10, r=10, t=10, b=10),
-                              paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
-                              xaxis=dict(title="hour of day", dtick=2, gridcolor="#1f2a37"),
-                              yaxis=dict(title="alerts", gridcolor="#1f2a37"), legend=dict(orientation="h", y=1.15))
-            fig.add_vrect(x0=-0.5, x1=5.5, fillcolor="#3fa7ff", opacity=0.06, line_width=0)
-            fig.add_vrect(x0=21.5, x1=23.5, fillcolor="#3fa7ff", opacity=0.06, line_width=0)
+            fig.update_layout(barmode="stack", margin=dict(l=10, r=10, t=10, b=10), bargap=.25,
+                              xaxis=dict(title="Hour of day", dtick=2), yaxis=dict(title="Alerts"),
+                              legend=dict(orientation="h", y=1.15))
+            style_fig(fig, 260)
+            fig.add_vrect(x0=-0.5, x1=5.5, fillcolor="#5FA8FF", opacity=0.07, line_width=0)
+            fig.add_vrect(x0=21.5, x1=23.5, fillcolor="#5FA8FF", opacity=0.07, line_width=0)
             st.plotly_chart(fig, use_container_width=True, key="alerts_by_hour")
             st.caption("Shaded = after-hours window (22:00–06:00).")
         st.markdown("#### Most serious incidents")
@@ -197,33 +382,38 @@ with tabs[0]:
 # ============================================================ 2. live replay
 def site_map(upto: list[dict], current: dict, alerts_upto: list[dict], key: str):
     fig = go.Figure()
-    fig.add_shape(type="rect", x0=-150, y0=-105, x1=165, y1=135, line=dict(color="#2b3a4d", dash="dot"))
+    for gx in range(-150, 170, 25):  # survey grid, 25 m
+        fig.add_shape(type="line", x0=gx, x1=gx, y0=-105, y1=135, line=dict(color="#16293C", width=1), layer="below")
+    for gy in range(-100, 140, 25):
+        fig.add_shape(type="line", x0=-150, x1=165, y0=gy, y1=gy, line=dict(color="#16293C", width=1), layer="below")
+    fig.add_shape(type="rect", x0=-150, y0=-105, x1=165, y1=135, line=dict(color="#2A4A66", dash="dot"))
     for zk, z in ZONES.items():
         restricted = zk in RESTRICTED_ZONES
         fig.add_trace(go.Scatter(
             x=[z["x"]], y=[z["y"]], mode="markers+text", text=[z["label"]], textposition="top center",
-            textfont=dict(size=11, color="#ff8c8c" if restricted else "#8b98a5"),
+            textfont=dict(size=11, color="#FF8F8F" if restricted else MUTED),
             marker=dict(size=16 if zk == "dock" else 12, symbol="star" if zk == "dock" else "square",
-                        color="#2dd4bf" if zk == "dock" else ("#ff4d4f55" if restricted else "#2b3a4d"),
-                        line=dict(color="#ff4d4f" if restricted else "#3d4f66", width=1)),
+                        color=PHOSPHOR if zk == "dock" else ("#FF5B5B44" if restricted else "#1C3550"),
+                        line=dict(color="#FF5B5B" if restricted else "#3B5C7A", width=1)),
             hoverinfo="text", hovertext=f"{z['label']}{' (restricted)' if restricted else ''}", showlegend=False))
     mission = [f for f in upto if f["mission"] == current["mission"]]
     if mission:
         fig.add_trace(go.Scatter(x=[f["x"] for f in mission], y=[f["y"] for f in mission], mode="lines",
-                                 line=dict(color="#2dd4bf", width=2), opacity=.55, showlegend=False,
+                                 line=dict(color=PHOSPHOR, width=2, dash="dot"), opacity=.7, showlegend=False,
                                  hoverinfo="skip"))
     for a in alerts_upto[-12:]:
         z = next((zz for zk, zz in ZONES.items() if zz["label"] == a["zone"]), None)
         if z:
             fig.add_trace(go.Scatter(x=[z["x"] + 7], y=[z["y"] - 7], mode="markers", showlegend=False,
                                      marker=dict(size=13, color=SEV_COLOR[a["severity"]], symbol="diamond",
-                                                 line=dict(color="#0b0f14", width=1)),
+                                                 line=dict(color=HULL, width=1)),
                                      hovertext=f"{a['ts'][11:16]} {a['message']}", hoverinfo="text"))
     fig.add_trace(go.Scatter(x=[current["x"]], y=[current["y"]], mode="markers", showlegend=False,
-                             marker=dict(size=20, color="#2dd4bf", symbol="circle-open", line=dict(width=3)),
+                             marker=dict(size=22, color=PHOSPHOR, symbol="circle-open", line=dict(width=3)),
                              hovertext="drone", hoverinfo="text"))
-    fig.update_layout(height=440, margin=dict(l=0, r=0, t=0, b=0), paper_bgcolor="rgba(0,0,0,0)",
-                      plot_bgcolor="#0f151c", xaxis=dict(visible=False, range=[-165, 185]),
+    style_fig(fig, 440)
+    fig.update_layout(margin=dict(l=0, r=0, t=0, b=0), plot_bgcolor="#0D1D2E",
+                      xaxis=dict(visible=False, range=[-165, 185]),
                       yaxis=dict(visible=False, scaleanchor="x", range=[-120, 150]))
     st.plotly_chart(fig, use_container_width=True, key=key, config={"displayModeBar": False})
 
@@ -237,14 +427,14 @@ def render_frame(i: int, key: str) -> None:
                   (f["frame_id"],))
     left, right = st.columns([1, 1.05])
     with left:
-        st.markdown(f'<div class="card"><div class="muted">FRAME #{f["frame_id"]} · {f["mission"]}</div>'
-                    f'<div style="font-size:1.6rem;font-weight:700">{f["hhmm"]} '
-                    f'<span class="muted" style="font-size:1rem">@ {zone_label(f["zone"])}</span></div>'
+        st.markdown(f'<div class="card"><div class="muted">Frame {f["frame_id"]}, {html.escape(f["mission"])}</div>'
+                    f'<div><span class="clock">{f["hhmm"]}</span> '
+                    f'<span class="muted" style="font-size:1rem">over the {zone_label(f["zone"])}</span></div>'
                     f'<div class="caption">“{html.escape(f["description"])}”</div>'
-                    f'<div class="muted">alt {f["alt"]} m · battery {f["battery"]:.0f}% · wind {f["wind"]} m/s · '
+                    f'<div class="tele">ALT {f["alt"]} m &nbsp; BAT {f["battery"]:.0f}% &nbsp; WIND {f["wind"]} m/s &nbsp; '
                     f'{f["lat"]:.5f}, {f["lon"]:.5f}</div></div>', unsafe_allow_html=True)
         if dets:
-            chips = "".join(f'<span class="chip" style="border-color:{KIND_COLOR.get(d["obj_class"], "#2b3a4d")}">'
+            chips = "".join(f'<span class="chip" style="border-color:{KIND_COLOR.get(d["obj_class"], RULE)}">'
                             f'{html.escape(d["label"])} · {d["activity"]} · <b>{d["entity_id"]}</b></span>' for d in dets)
             st.markdown(f"**Detected:** {chips}", unsafe_allow_html=True)
         else:
@@ -285,7 +475,7 @@ with tabs[1]:
                          help="Each step is one frame, processed in arrival order.")
     with c3:
         st.write("")
-        play = st.button("▶ Play 25", use_container_width=True)
+        play = st.button("Play next 25 frames", use_container_width=True)
     ph = st.empty()
     if play:
         start = st.session_state["ri"]
@@ -297,8 +487,8 @@ with tabs[1]:
     else:
         with ph.container():
             render_frame(st.session_state["ri"], key="map_main")
-    st.caption("Diamonds on the map = alerts raised so far · teal line = this mission's flight path · "
-               "red squares = restricted zones.")
+    st.caption("Diamonds are alerts raised so far. The dotted mint line is this mission's flight path. "
+               "Red squares are restricted zones. Grid squares are 25 m.")
 
 # ============================================================ 3. alerts
 with tabs[2]:
@@ -341,12 +531,12 @@ with tabs[4]:
         st.session_state.update(q_obj=obj, q_from=fr, q_to=to, q_zone=zone, q_text=text)
 
     b = st.columns(5)
-    b[0].button("🚚 All truck events", on_click=preset, kwargs=dict(obj="truck"), use_container_width=True)
-    b[1].button("🧍 People at night", on_click=preset, kwargs=dict(obj="person", fr="22:00", to="06:00"),
+    b[0].button("All truck events", on_click=preset, kwargs=dict(obj="truck"), use_container_width=True)
+    b[1].button("People at night", on_click=preset, kwargs=dict(obj="person", fr="22:00", to="06:00"),
                 use_container_width=True)
-    b[2].button("⛽ Fuel storage", on_click=preset, kwargs=dict(zone="fuel_storage"), use_container_width=True)
-    b[3].button("🔢 Plate MH12FB1501", on_click=preset, kwargs=dict(obj="MH12FB1501"), use_container_width=True)
-    b[4].button("🔎 Text: 'smoke'", on_click=preset, kwargs=dict(text="smoke"), use_container_width=True)
+    b[2].button("Fuel storage", on_click=preset, kwargs=dict(zone="fuel_storage"), use_container_width=True)
+    b[3].button("Plate MH12FB1501", on_click=preset, kwargs=dict(obj="MH12FB1501"), use_container_width=True)
+    b[4].button("Text: smoke", on_click=preset, kwargs=dict(text="smoke"), use_container_width=True)
     c = st.columns([1.4, .8, .8, 1.2, 1.4])
     c[0].text_input("Object", key="q_obj", placeholder="truck, person, blue ford, red jacket, V-004")
     c[1].text_input("From (HH:MM)", key="q_from")
@@ -394,10 +584,10 @@ with tabs[5]:
         fig.add_trace(go.Scatter(x=pd.to_datetime(al.ts), y=al.entity_id.map(names), mode="markers", name="alert",
                                  marker=dict(size=12, symbol="diamond", color=[SEV_COLOR[s_] for s_ in al.severity]),
                                  hovertext=al.message, hoverinfo="text"))
-        fig.update_layout(height=520, margin=dict(l=10, r=10, t=30, b=10), paper_bgcolor="rgba(0,0,0,0)",
-                          plot_bgcolor="#0f151c", title="Who was seen when (◆ = alert)",
-                          xaxis=dict(gridcolor="#1f2a37", tickformat="%H:%M"), yaxis=dict(gridcolor="#1f2a37"),
-                          legend=dict(orientation="h", y=-0.12))
+        fig.update_layout(margin=dict(l=10, r=10, t=36, b=10), title=dict(text="Who was seen when (◆ is an alert)",
+                          font=dict(color=INK, size=15)), xaxis=dict(tickformat="%H:%M"), legend=dict(orientation="h", y=-0.12))
+        style_fig(fig, 520)
+        fig.update_layout(plot_bgcolor="#0D1D2E")
         st.plotly_chart(fig, use_container_width=True, key="timeline")
 
 # ============================================================ 7. chat
@@ -413,11 +603,11 @@ with tabs[6]:
     for m in st.session_state["chat"]:
         with st.chat_message("user"):
             st.markdown(m["q"])
-        with st.chat_message("assistant", avatar="🛰️"):
+        with st.chat_message("assistant", avatar=":material/flight:"):
             st.markdown(m["a"])
             if m.get("note"):
                 st.caption(m["note"])
-            with st.expander(f"🔧 How I answered · {'LLM agent' if m['mode'] == 'llm' else 'rule-based router'}"
+            with st.expander(f"How I answered · {'LLM agent' if m['mode'] == 'llm' else 'rule-based router'}"
                              f" · {len(m['trace'])} tool call(s)"):
                 for t in m["trace"]:
                     st.code(f"{t['tool']}({json.dumps(t['args'])})\n→ {t['result'][:400]}", language="text")
@@ -470,7 +660,7 @@ with tabs[7]:
         c[3].number_input("Wind m/s", 0.0, 40.0, key="in_wind")
         c[4].number_input("Altitude m", 0, 200, key="in_alt")
         st.text_area("Frame caption (what the camera sees)", key="in_desc", height=80)
-        go_ = st.form_submit_button("▶ Process frame", type="primary")
+        go_ = st.form_submit_button("Process frame", type="primary")
     if go_:
         s = st.session_state
         try:
@@ -520,7 +710,7 @@ with tabs[7]:
                 else:
                     st.success("No alert - the agent judged this frame normal.")
     if st.session_state["injected"]:
-        if st.button("↺ Remove all test frames"):
+        if st.button("Remove all test frames"):
             st.session_state["injected"] = []
             st.session_state.pop("last_injected", None)
             st.rerun()
@@ -530,17 +720,17 @@ with tabs[8]:
     st.markdown("#### Architecture")
     st.graphviz_chart("""
 digraph G { rankdir=LR; bgcolor="transparent";
- node [shape=box style="rounded,filled" fillcolor="#131a22" color="#2dd4bf" fontcolor="#e6edf3" fontname="Helvetica" fontsize=11];
- edge [color="#5b6b7d" fontcolor="#8b98a5" fontsize=9 fontname="Helvetica"];
- drone [label="Docked drone\\nvideo + telemetry" fillcolor="#0f2a2a"];
+ node [shape=box style="rounded,filled" fillcolor="#112233" color="#6EE7C8" fontcolor="#DCE6F0" fontname="IBM Plex Sans Condensed" fontsize=11];
+ edge [color="#3B5C7A" fontcolor="#8297AD" fontsize=9 fontname="IBM Plex Sans Condensed"];
+ drone [label="Docked drone\\nvideo + telemetry" fillcolor="#0F2A35"];
  ingest [label="Ingest\\n(frame stream, in order)"];
  perc [label="Perception\\ncaption → objects\\n(VLM in production)"];
  mem [label="World model / memory\\nre-ID, visits, dwell"];
  rules [label="Rule engine\\ncooldown · escalation\\ncontext linking"];
  idx [label="Frame index\\nSQLite + FTS5"];
- alerts [label="Alerts\\n+ recommendations" fillcolor="#2a1414" color="#ff4d4f"];
+ alerts [label="Alerts\\n+ recommendations" fillcolor="#2A1418" color="#FF5B5B"];
  agent [label="Analyst agent (LLM)\\ntool calls over index\\nsummary · Q&A"];
- ui [label="Dashboard" fillcolor="#0f2a2a"];
+ ui [label="Dashboard" fillcolor="#0F2A35"];
  drone -> ingest -> perc -> mem -> rules -> alerts -> ui;
  perc -> idx; mem -> idx; rules -> idx [label="logs"];
  idx -> agent [label="search_frames\\nget_alerts…"]; agent -> ui;

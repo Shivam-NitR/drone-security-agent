@@ -21,7 +21,7 @@ frame (caption + telemetry)
 
 ```bash
 pip install -r requirements.txt
-python -m pytest -q            # 40 behaviour tests
+python -m pytest -q            # 43 behaviour tests
 streamlit run app.py
 ```
 
